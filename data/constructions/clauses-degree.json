@@ -1,0 +1,427 @@
+{
+  "id": "clauses-degree",
+  "section": "2.22",
+  "title": "So… that, such… that, the… the",
+  "why": "Tak bardzo, że…; im więcej, tym lepiej; tak samo jak.",
+  "pattern": "so + przymiotnik + that. such (a) + przymiotnik + rzeczownik + that. the + stopień wyższy, the + stopień wyższy",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Tak gorąca, że…",
+        "scene": "goracaZupa",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The soup is",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "hot",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "eat",
+            "role": "verb"
+          },
+          {
+            "id": "r3",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zupa jest tak gorąca, że nie może jej jeść.",
+        "caption": "So + sam przymiotnik albo przysłówek."
+      },
+      {
+        "title": "Taki zabawny film, że…",
+        "scene": "smiesznyFilm",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "such",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "a funny film",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is crying.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To taki zabawny film, że aż płacze ze śmiechu.",
+        "caption": "Such, gdy po przymiotniku jest rzeczownik (film)."
+      },
+      {
+        "title": "Im więcej, tym lepiej",
+        "scene": "imWiecej",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "The more",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "practises,",
+            "role": "verb"
+          },
+          {
+            "id": "t2",
+            "text": "the better",
+            "role": "trigger"
+          },
+          {
+            "id": "s2",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v2",
+            "text": "plays.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Im więcej ćwiczy, tym lepiej gra.",
+        "caption": "Dwa razy „the” i stopień wyższy."
+      }
+    ]
+  },
+  "extra": {
+    "title": "So czy such?",
+    "steps": [
+      {
+        "title": "So + przymiotnik",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I was",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "tired",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "fell asleep.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Byłam tak zmęczona, że zasnęłam.",
+        "caption": "Po „tired” nie ma rzeczownika."
+      },
+      {
+        "title": "Such a + rzeczownik",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It was",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "such a",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "long day",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "fell asleep.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To był tak długi dzień, że zasnęłam.",
+        "caption": "Jest „day”, więc such a."
+      },
+      {
+        "title": "Such bez a",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It was",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "such",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "bad weather",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "stayed",
+            "role": "verb"
+          },
+          {
+            "id": "r3",
+            "text": "in.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Była tak brzydka pogoda, że zostaliśmy w domu.",
+        "caption": "Niepoliczalne (weather) i liczba mnoga: bez „a”."
+      },
+      {
+        "title": "So many, so much",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There were",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so many",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "people",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "left.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Było tylu ludzi, że wyszliśmy.",
+        "caption": "Z many i much zawsze „so”, nigdy „such”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Trzy wzory",
+      "items": [
+        {
+          "label": "Tak…, że",
+          "words": [
+            {
+              "en": "so good that",
+              "pl": "tak dobry, że"
+            },
+            {
+              "en": "so fast that",
+              "pl": "tak szybko, że"
+            },
+            {
+              "en": "such a good book that",
+              "pl": "tak dobra książka, że"
+            },
+            {
+              "en": "such nice people that",
+              "pl": "tacy mili ludzie, że"
+            }
+          ]
+        },
+        {
+          "label": "Im…, tym",
+          "words": [
+            {
+              "en": "the sooner, the better",
+              "pl": "im szybciej, tym lepiej"
+            },
+            {
+              "en": "the older, the wiser",
+              "pl": "im starszy, tym mądrzejszy"
+            }
+          ]
+        },
+        {
+          "label": "Tak samo jak",
+          "words": [
+            {
+              "en": "as good as it looks",
+              "pl": "tak dobre, na jakie wygląda"
+            },
+            {
+              "en": "not as easy as I thought",
+              "pl": "nie tak łatwe, jak myślałam"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "The sooner, the better.",
+          "pl": "Im szybciej, tym lepiej.",
+          "example": "When shall we start? The sooner, the better."
+        },
+        {
+          "en": "The more, the merrier.",
+          "pl": "Im więcej osób, tym weselej.",
+          "example": "Can I bring a friend? Sure! The more, the merrier."
+        },
+        {
+          "en": "It’s such a shame!",
+          "pl": "Jaka szkoda!",
+          "example": "You can’t come? It’s such a shame!"
+        },
+        {
+          "en": "so much better",
+          "pl": "o wiele lepiej",
+          "example": "I feel so much better today."
+        },
+        {
+          "en": "It’s not as bad as it looks.",
+          "pl": "Nie jest tak źle, jak wygląda.",
+          "example": "Don’t worry, it’s not as bad as it looks."
+        }
+      ]
+    },
+    {
+      "label": "W opowiadaniu i rozprawce",
+      "items": [
+        {
+          "en": "I was so… that…",
+          "pl": "Byłam tak…, że…",
+          "example": "I was so scared that I couldn’t move."
+        },
+        {
+          "en": "It was such a… that…",
+          "pl": "To był taki…, że…",
+          "example": "It was such a strange sound that we stopped."
+        },
+        {
+          "en": "There were so many… that…",
+          "pl": "Było tyle…, że…",
+          "example": "There were so many people that I lost my friends."
+        },
+        {
+          "en": "The more we…, the more…",
+          "pl": "Im więcej…, tym więcej…",
+          "example": "The more we buy, the more rubbish we produce."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He’s such a good cook that I never eat out.",
+      "pl": "Tak dobrze gotuje, że nigdy nie jem na mieście."
+    },
+    {
+      "en": "The older I get, the more I read.",
+      "pl": "Im jestem starsza, tym więcej czytam."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It was so good film that I cried.",
+      "right": "It was such a good film that I cried.",
+      "why": "Jest rzeczownik „film”, więc such a."
+    },
+    {
+      "wrong": "More I sleep, more tired I am.",
+      "right": "The more I sleep, the more tired I am.",
+      "why": "Dwa razy „the”."
+    }
+  ]
+}

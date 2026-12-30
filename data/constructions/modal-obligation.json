@@ -1,0 +1,458 @@
+{
+  "id": "modal-obligation",
+  "section": "2.5",
+  "title": "Obowiązek: must, have to",
+  "why": "Co trzeba zrobić, czego nie wolno, a czego po prostu nie trzeba.",
+  "pattern": "must + czasownik. have to / need to + czasownik, z „do” w pytaniach",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Nakaz",
+        "scene": "kask",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "wear",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a helmet.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Musisz nosić kask.",
+        "caption": "Nakaz albo regulamin. Także własne postanowienie: I must study more."
+      },
+      {
+        "title": "Tak wynika z zasad",
+        "scene": "budzik",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "get up",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "at six.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Muszę wstawać o szóstej.",
+        "caption": "Zmusza cię coś z zewnątrz: szkoła, praca, prawo."
+      },
+      {
+        "title": "Nie wolno",
+        "scene": "zakaz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "mustn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "take",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "photos here.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie wolno tu robić zdjęć.",
+        "caption": "„Mustn’t” to zakaz, a nie „nie musisz”."
+      },
+      {
+        "title": "Nie trzeba",
+        "scene": "niedziela",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "don’t have to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "get up",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "early",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Sundays.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W niedziele nie muszę wcześnie wstawać.",
+        "caption": "Brak obowiązku. Tak samo: don’t need to, needn’t."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "has to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "work.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "doesn’t have to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "work.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Does",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "have to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "work?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "„Have to” zachowuje się jak zwykły czasownik. „Must” i „needn’t” nie potrzebują „do”.",
+  "extra": {
+    "title": "Przeszłość i przyszłość",
+    "steps": [
+      {
+        "title": "Musiałam",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "wait",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "for an hour.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Musiałam czekać godzinę.",
+        "caption": "„Must” nie ma formy przeszłej, więc „had to”."
+      },
+      {
+        "title": "Będę musiała",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "pay",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "for it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Będę musiała za to zapłacić.",
+        "caption": "W przyszłości „will have to”."
+      },
+      {
+        "title": "Nie było trzeba",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "didn’t need to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "water",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the garden.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie musiałam podlewać ogrodu.",
+        "caption": "Nie wiadomo, czy to zrobiłaś. O czymś zrobionym niepotrzebnie mówi „needn’t have done”."
+      },
+      {
+        "title": "Zrobiłam niepotrzebnie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "needn’t have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "watered",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the garden.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Niepotrzebnie podlałam ogród.",
+        "caption": "Podlałaś, a potem spadł deszcz: needn’t have + III forma."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Mustn’t czy don’t have to?",
+      "items": [
+        {
+          "label": "Nie wolno",
+          "words": [
+            {
+              "en": "you mustn’t tell her",
+              "pl": "nie wolno ci jej powiedzieć"
+            }
+          ]
+        },
+        {
+          "label": "Nie musisz, ale możesz",
+          "words": [
+            {
+              "en": "you don’t have to tell her",
+              "pl": "nie musisz jej mówić"
+            },
+            {
+              "en": "you needn’t tell her",
+              "pl": "nie musisz jej mówić"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Słowa, które często stoją obok",
+      "items": [
+        {
+          "label": "Zasady",
+          "words": [
+            {
+              "en": "it’s against the law",
+              "pl": "to niezgodne z prawem"
+            },
+            {
+              "en": "it’s compulsory",
+              "pl": "to obowiązkowe"
+            },
+            {
+              "en": "it’s necessary",
+              "pl": "to konieczne"
+            }
+          ]
+        },
+        {
+          "label": "Swoboda",
+          "words": [
+            {
+              "en": "it’s optional",
+              "pl": "to dobrowolne"
+            },
+            {
+              "en": "it’s up to you",
+              "pl": "to zależy od ciebie"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I have to go now.",
+          "pl": "Muszę już iść.",
+          "example": "It’s late. I have to go now."
+        },
+        {
+          "en": "You must be joking!",
+          "pl": "Chyba żartujesz!",
+          "example": "£50 for a coffee? You must be joking!"
+        },
+        {
+          "en": "You don’t have to…",
+          "pl": "Nie musisz…",
+          "example": "You don’t have to wait for me."
+        },
+        {
+          "en": "I must admit that…",
+          "pl": "Muszę przyznać, że…",
+          "example": "I must admit that you were right."
+        },
+        {
+          "en": "There’s no need to…",
+          "pl": "Nie ma potrzeby…",
+          "example": "There’s no need to shout."
+        },
+        {
+          "en": "Do I have to?",
+          "pl": "Czy muszę?",
+          "example": "Tidy your room, please. Do I have to?"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i na ustnej",
+      "items": [
+        {
+          "en": "We must take care of…",
+          "pl": "Musimy dbać o…",
+          "example": "We must take care of our planet."
+        },
+        {
+          "en": "Students are required to…",
+          "pl": "Uczniowie mają obowiązek…",
+          "example": "Students are required to wear a uniform."
+        },
+        {
+          "en": "It must be said that…",
+          "pl": "Trzeba powiedzieć, że…",
+          "example": "It must be said that not everyone agrees."
+        },
+        {
+          "en": "People are forced to…",
+          "pl": "Ludzie są zmuszeni…",
+          "example": "People are forced to look for work abroad."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Do you have to wear a uniform?",
+      "pl": "Musisz nosić mundurek?"
+    },
+    {
+      "en": "We had to cancel the trip.",
+      "pl": "Musieliśmy odwołać wycieczkę."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You mustn’t come if you’re tired.",
+      "right": "You don’t have to come if you’re tired.",
+      "why": "„Mustn’t” znaczyłoby, że przyjść nie wolno."
+    },
+    {
+      "wrong": "Yesterday I must stay at home.",
+      "right": "Yesterday I had to stay at home.",
+      "why": "„Must” nie ma formy przeszłej."
+    }
+  ]
+}

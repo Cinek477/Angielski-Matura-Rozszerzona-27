@@ -1,0 +1,309 @@
+{
+  "id": "tables-reported",
+  "section": "2.25",
+  "title": "Mowa zależna",
+  "why": "Co się dzieje z czasem, gdy powtarzasz czyjeś słowa po „said”, „told” i „asked”.",
+  "pattern": "czas cofa się o jeden krok: play → played, played → had played, will → would, can → could",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Present → Past",
+        "scene": "goracaZupa",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "He",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "said",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the soup",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r3",
+            "text": "too hot.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedział, że zupa jest za gorąca.",
+        "caption": "„The soup is too hot” → was."
+      },
+      {
+        "title": "Past → Past Perfect",
+        "scene": "uciekl",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "said",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "missed",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the bus.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedziała, że uciekł jej autobus.",
+        "caption": "„I missed the bus” → had missed."
+      },
+      {
+        "title": "Will → would",
+        "scene": "zadzwoniZDomu",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "said",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "call",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "me.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedziała, że do mnie zadzwoni.",
+        "caption": "„I’ll call you” → would call. Zmieniają się też osoby."
+      }
+    ]
+  },
+  "tables": [
+    {
+      "title": "Jak cofa się czas",
+      "head": [
+        "Ktoś mówi",
+        "Powtarzasz: She said…"
+      ],
+      "rows": [
+        [
+          "I *work*.",
+          "she *worked*."
+        ],
+        [
+          "I *am working*.",
+          "she *was working*."
+        ],
+        [
+          "I *worked*.",
+          "she *had worked*."
+        ],
+        [
+          "I *was working*.",
+          "she *had been working*."
+        ],
+        [
+          "I *have worked*.",
+          "she *had worked*."
+        ],
+        [
+          "I *have been working*.",
+          "she *had been working*."
+        ],
+        [
+          "I *had worked*.",
+          "she *had worked*."
+        ],
+        [
+          "I *will work*.",
+          "she *would work*."
+        ],
+        [
+          "I *will be working*.",
+          "she *would be working*."
+        ],
+        [
+          "I *will have worked*.",
+          "she *would have worked*."
+        ],
+        [
+          "I *am going to work*.",
+          "she *was going to work*."
+        ],
+        [
+          "I *can work*.",
+          "she *could work*."
+        ],
+        [
+          "I *must work*.",
+          "she *had to work*."
+        ]
+      ],
+      "look": "zmiana",
+      "link": "2.15/reported-statements"
+    },
+    {
+      "title": "Pytania, prośby, polecenia",
+      "head": [
+        "Ktoś mówi",
+        "Powtarzasz"
+      ],
+      "rows": [
+        [
+          "Do you work?",
+          "She asked *if I worked*."
+        ],
+        [
+          "Where do you work?",
+          "She asked *where I worked*."
+        ],
+        [
+          "Can you help me?",
+          "She asked me *to help* her."
+        ],
+        [
+          "Sit down!",
+          "She told me *to sit* down."
+        ],
+        [
+          "Don’t shout!",
+          "She told me *not to shout*."
+        ]
+      ],
+      "look": "zmiana",
+      "link": "2.15/reported-questions"
+    },
+    {
+      "title": "Słowa czasu i miejsca",
+      "head": [
+        "Ktoś mówi",
+        "Powtarzasz"
+      ],
+      "rows": [
+        [
+          "now",
+          "then"
+        ],
+        [
+          "today",
+          "that day"
+        ],
+        [
+          "yesterday",
+          "the day before"
+        ],
+        [
+          "tomorrow",
+          "the next day"
+        ],
+        [
+          "last week",
+          "the week before"
+        ],
+        [
+          "next week",
+          "the following week"
+        ],
+        [
+          "two days ago",
+          "two days before"
+        ],
+        [
+          "here",
+          "there"
+        ],
+        [
+          "this",
+          "that"
+        ]
+      ],
+      "look": "zmiana"
+    }
+  ],
+  "boxes": [
+    {
+      "title": "Say czy tell?",
+      "items": [
+        {
+          "label": "Komu?",
+          "words": [
+            {
+              "en": "She said that…",
+              "pl": "bez osoby"
+            },
+            {
+              "en": "She said to me that…",
+              "pl": "z „to”"
+            },
+            {
+              "en": "She told me that…",
+              "pl": "osoba od razu, bez „to”"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He asked me what time it was.",
+      "pl": "Zapytał mnie, która jest godzina."
+    },
+    {
+      "en": "She told us not to worry.",
+      "pl": "Powiedziała nam, żebyśmy się nie martwili."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He asked where was I.",
+      "right": "He asked where I was.",
+      "why": "Szyk jak w zwykłym zdaniu."
+    },
+    {
+      "wrong": "She said me the truth.",
+      "right": "She told me the truth.",
+      "why": "Przed osobą: tell."
+    }
+  ]
+}

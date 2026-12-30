@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b3c46">
+<meta name="robots" content="noindex">
+<title>Angielski do matury</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cg fill='%23f2b3c3'%3E%3Ccircle cy='-9' r='8'/%3E%3Ccircle cx='9' cy='-3' r='8'/%3E%3Ccircle cx='5' cy='8' r='8'/%3E%3Ccircle cx='-5' cy='8' r='8'/%3E%3Ccircle cx='-9' cy='-3' r='8'/%3E%3C/g%3E%3Ccircle r='4' fill='%23a63a5b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./css/fonts/fonts.css">
+<link rel="stylesheet" href="./css/app.css">
+<script type="module" src="./js/app.js"></script>
+</head>
+<body>
+<button class="pomin" type="button" data-pomin>Przejdź do treści</button>
+<nav class="menu" aria-label="Główne"></nav>
+<header class="belka">
+  <a class="belka-koniec guzik-belki" href="#/" hidden>Zakończ</a>
+  <button class="guzik-belki" type="button" role="switch" id="tlumacz" aria-label="Tłumacz słówek"></button>
+  <button class="guzik-belki ikona" type="button" id="motyw"></button>
+  <a class="guzik-belki ikona" href="#/ustawienia" aria-label="Ustawienia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></a>
+</header>
+<div id="komunikat" role="status"></div>
+<main id="main" tabindex="-1"><p class="wczytywanie">Wczytuję…</p></main>
+<div class="dymek" id="dymek" role="dialog" aria-label="Tłumaczenie" hidden></div>
+<noscript><p style="padding:24px">Ta strona potrzebuje JavaScriptu.</p></noscript>
+</body>
+</html>

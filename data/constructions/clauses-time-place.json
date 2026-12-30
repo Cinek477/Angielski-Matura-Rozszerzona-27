@@ -1,0 +1,411 @@
+{
+  "id": "clauses-time-place",
+  "section": "2.22",
+  "title": "Kiedy, gdzie i jak",
+  "why": "Spójniki, które mówią, kiedy, gdzie i w jaki sposób coś się dzieje.",
+  "pattern": "as soon as / when / until / by the time + Present Simple, will + czasownik. wherever. as if",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Czas: gdy tylko",
+        "scene": "zadzwoniZDomu",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "call",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "as soon as",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "I get home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zadzwonię, gdy tylko wrócę do domu.",
+        "caption": "Mowa o przyszłości, ale po „as soon as” Present Simple, bez „will”."
+      },
+      {
+        "title": "Miejsce: gdziekolwiek",
+        "scene": "piesZaNia",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The dog",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "follows",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "wherever",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "she goes.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pies chodzi za nią wszędzie, gdzie ona pójdzie.",
+        "caption": "Where: gdzie. Wherever: gdziekolwiek. Everywhere: wszędzie, gdzie."
+      },
+      {
+        "title": "Sposób: jakby",
+        "scene": "jakKrol",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "behaves",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "as if",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "he were a king.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zachowuje się, jakby był królem.",
+        "caption": "As if i as though znaczą to samo. „Were”, bo królem nie jest."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Na co uważać",
+    "steps": [
+      {
+        "title": "Pułapka: will",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I’ll call you",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "get",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po when, before, after, until, as soon as nie ma „will”."
+      },
+      {
+        "title": "Until: aż, dopóki nie",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Wait here",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "until",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "come",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "back.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Poczekaj tu, aż wrócę.",
+        "caption": "W polskim „dopóki nie” jest „nie”, a po angielsku go nie ma."
+      },
+      {
+        "title": "By the time: zanim",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By the time",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "we arrive, the film",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "will have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "started.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zanim dojedziemy, film już się zacznie.",
+        "caption": "Coś będzie już gotowe, więc często Future Perfect."
+      },
+      {
+        "title": "Whenever: za każdym razem",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Whenever",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "I see him,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is smiling.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Za każdym razem, gdy go widzę, uśmiecha się.",
+        "caption": "To samo znaczy „every time”, pisane osobno."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Kiedy?",
+      "items": [
+        {
+          "label": "Spójniki czasu",
+          "words": [
+            {
+              "en": "when",
+              "pl": "kiedy"
+            },
+            {
+              "en": "before",
+              "pl": "zanim"
+            },
+            {
+              "en": "after",
+              "pl": "po tym, jak"
+            },
+            {
+              "en": "until, till",
+              "pl": "aż, dopóki nie"
+            },
+            {
+              "en": "as soon as",
+              "pl": "gdy tylko"
+            },
+            {
+              "en": "once",
+              "pl": "jak już, gdy tylko"
+            },
+            {
+              "en": "the moment",
+              "pl": "w chwili, gdy"
+            },
+            {
+              "en": "by the time",
+              "pl": "zanim, do czasu gdy"
+            },
+            {
+              "en": "whenever",
+              "pl": "zawsze, gdy"
+            },
+            {
+              "en": "while",
+              "pl": "podczas gdy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gdzie i jak?",
+      "items": [
+        {
+          "label": "Miejsce",
+          "words": [
+            {
+              "en": "where",
+              "pl": "gdzie"
+            },
+            {
+              "en": "wherever",
+              "pl": "gdziekolwiek"
+            },
+            {
+              "en": "everywhere",
+              "pl": "wszędzie, gdzie"
+            }
+          ]
+        },
+        {
+          "label": "Sposób",
+          "words": [
+            {
+              "en": "as",
+              "pl": "tak jak"
+            },
+            {
+              "en": "as if, as though",
+              "pl": "jak gdyby, jakby"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "as soon as possible",
+          "pl": "jak najszybciej",
+          "example": "Call me as soon as possible."
+        },
+        {
+          "en": "whenever you like",
+          "pl": "kiedy tylko chcesz",
+          "example": "You can visit us whenever you like."
+        },
+        {
+          "en": "wherever you want",
+          "pl": "gdzie tylko chcesz",
+          "example": "Sit wherever you want."
+        },
+        {
+          "en": "Wait until you see it!",
+          "pl": "Poczekaj, aż to zobaczysz!",
+          "example": "The house is amazing. Wait until you see it!"
+        },
+        {
+          "en": "You look as if…",
+          "pl": "Wyglądasz, jakbyś…",
+          "example": "You look as if you need some sleep."
+        },
+        {
+          "en": "once you get used to it",
+          "pl": "jak już się przyzwyczaisz",
+          "example": "It’s easy once you get used to it."
+        }
+      ]
+    },
+    {
+      "label": "W opowiadaniu",
+      "items": [
+        {
+          "en": "the moment I saw…",
+          "pl": "w chwili, gdy zobaczyłam…",
+          "example": "The moment I saw him, I knew something was wrong."
+        },
+        {
+          "en": "by the time we got there",
+          "pl": "zanim tam dotarliśmy",
+          "example": "By the time we got there, everyone had left."
+        },
+        {
+          "en": "as if nothing had happened",
+          "pl": "jak gdyby nic się nie stało",
+          "example": "She smiled as if nothing had happened."
+        },
+        {
+          "en": "not until",
+          "pl": "dopiero",
+          "example": "We didn’t leave until midnight."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Don’t open it until she comes.",
+      "pl": "Nie otwieraj tego, dopóki nie przyjdzie."
+    },
+    {
+      "en": "Do it as I showed you.",
+      "pl": "Zrób to tak, jak ci pokazałam."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I’ll tell him when I’ll see him.",
+      "right": "I’ll tell him when I see him.",
+      "why": "Po „when” o przyszłości Present Simple."
+    },
+    {
+      "wrong": "Wait until he doesn’t come.",
+      "right": "Wait until he comes.",
+      "why": "Po „until” bez „not”."
+    }
+  ]
+}

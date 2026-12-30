@@ -1,0 +1,401 @@
+{
+  "id": "reflexive",
+  "section": "2.23",
+  "title": "Myself, yourself, each other",
+  "why": "Siebie, się, samodzielnie. I osobno: nawzajem.",
+  "pattern": "I → myself, you → yourself / yourselves, he → himself, she → herself, it → itself, we → ourselves, they → themselves. nawzajem → each other",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Siebie, się",
+        "scene": "skaleczyl",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "cut",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "himself.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Skaleczył się.",
+        "caption": "Robi to on i dotyczy to jego: himself."
+      },
+      {
+        "title": "Samodzielnie",
+        "scene": "samaUpiekla",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the cake",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "herself.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Sama upiekła to ciasto.",
+        "caption": "Podkreślasz, że nikt nie pomagał. Zaimek stoi na końcu."
+      },
+      {
+        "title": "Nawzajem",
+        "scene": "patrzaNaSiebie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are looking at",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "each other.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Patrzą na siebie nawzajem.",
+        "caption": "On na nią, a ona na niego. To samo: one another."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Themselves czy each other?",
+    "steps": [
+      {
+        "title": "Każdy na siebie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are looking at",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "themselves",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "in the mirror.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Oglądają się w lustrze.",
+        "caption": "Każdy patrzy na własne odbicie."
+      },
+      {
+        "title": "Jeden na drugiego",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are looking at",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "each other.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Patrzą na siebie nawzajem.",
+        "caption": "Czynność idzie w obie strony."
+      },
+      {
+        "title": "Pułapka: polskie „się”",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "feel",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "myself",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "tired.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "„Czuję się” to samo „I feel”. Wiele czasowników z „się” nie potrzebuje zaimka."
+      },
+      {
+        "title": "By myself: sama",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "live",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "by myself.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Mieszkam sama.",
+        "caption": "To samo co „on my own” i „alone”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Wszystkie formy",
+      "items": [
+        {
+          "label": "Jedna osoba",
+          "words": [
+            {
+              "en": "myself",
+              "pl": "ja"
+            },
+            {
+              "en": "yourself",
+              "pl": "ty"
+            },
+            {
+              "en": "himself",
+              "pl": "on"
+            },
+            {
+              "en": "herself",
+              "pl": "ona"
+            },
+            {
+              "en": "itself",
+              "pl": "ono, zwierzę, rzecz"
+            }
+          ]
+        },
+        {
+          "label": "Kilka osób",
+          "words": [
+            {
+              "en": "ourselves",
+              "pl": "my"
+            },
+            {
+              "en": "yourselves",
+              "pl": "wy"
+            },
+            {
+              "en": "themselves",
+              "pl": "oni, one"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Z zaimkiem czy bez?",
+      "items": [
+        {
+          "label": "Z zaimkiem",
+          "words": [
+            {
+              "en": "cut yourself",
+              "pl": "skaleczyć się"
+            },
+            {
+              "en": "hurt yourself",
+              "pl": "zrobić sobie krzywdę"
+            },
+            {
+              "en": "enjoy yourself",
+              "pl": "dobrze się bawić"
+            },
+            {
+              "en": "blame yourself",
+              "pl": "obwiniać się"
+            },
+            {
+              "en": "introduce yourself",
+              "pl": "przedstawić się"
+            },
+            {
+              "en": "behave yourself",
+              "pl": "zachowywać się dobrze"
+            }
+          ]
+        },
+        {
+          "label": "Bez zaimka",
+          "words": [
+            {
+              "en": "feel",
+              "pl": "czuć się"
+            },
+            {
+              "en": "relax",
+              "pl": "relaksować się"
+            },
+            {
+              "en": "concentrate",
+              "pl": "skupić się"
+            },
+            {
+              "en": "meet",
+              "pl": "spotkać się"
+            },
+            {
+              "en": "wash",
+              "pl": "myć się"
+            },
+            {
+              "en": "get dressed",
+              "pl": "ubierać się"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Help yourself!",
+          "pl": "Częstuj się!",
+          "example": "Can I have a biscuit? Help yourself!"
+        },
+        {
+          "en": "Make yourself at home.",
+          "pl": "Czuj się jak u siebie.",
+          "example": "Come in! Make yourself at home."
+        },
+        {
+          "en": "Enjoy yourself!",
+          "pl": "Baw się dobrze!",
+          "example": "Have a nice trip! Enjoy yourself!"
+        },
+        {
+          "en": "Take care of yourself.",
+          "pl": "Dbaj o siebie.",
+          "example": "Bye, Gran! Take care of yourself."
+        },
+        {
+          "en": "Don’t blame yourself.",
+          "pl": "Nie obwiniaj się.",
+          "example": "It was an accident. Don’t blame yourself."
+        },
+        {
+          "en": "Do it yourself!",
+          "pl": "Zrób to sam!",
+          "example": "I’m not your maid. Do it yourself!"
+        },
+        {
+          "en": "talk to yourself",
+          "pl": "mówić do siebie",
+          "example": "Are you talking to yourself again?"
+        }
+      ]
+    },
+    {
+      "label": "Na ustnej i w wypracowaniu",
+      "items": [
+        {
+          "en": "Let me introduce myself.",
+          "pl": "Pozwólcie, że się przedstawię.",
+          "example": "Good morning. Let me introduce myself."
+        },
+        {
+          "en": "They get on well with each other.",
+          "pl": "Dobrze się ze sobą dogadują.",
+          "example": "They look happy. They get on well with each other."
+        },
+        {
+          "en": "by myself",
+          "pl": "sama, samodzielnie",
+          "example": "I had to do everything by myself."
+        },
+        {
+          "en": "express yourself",
+          "pl": "wyrażać siebie",
+          "example": "Clothes help you to express yourself."
+        },
+        {
+          "en": "help one another",
+          "pl": "pomagać sobie nawzajem",
+          "example": "Neighbours should help one another."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Did you hurt yourself?",
+      "pl": "Zrobiłaś sobie krzywdę?"
+    },
+    {
+      "en": "We’ve known each other for years.",
+      "pl": "Znamy się od lat."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He hurt hisself.",
+      "right": "He hurt himself.",
+      "why": "Forma to himself."
+    },
+    {
+      "wrong": "We met us at the station.",
+      "right": "We met at the station.",
+      "why": "Meet nie potrzebuje „się”."
+    }
+  ]
+}

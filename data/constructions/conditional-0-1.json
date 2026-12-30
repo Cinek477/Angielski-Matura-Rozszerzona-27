@@ -1,0 +1,372 @@
+{
+  "id": "conditional-0-1",
+  "section": "2.18",
+  "title": "Tryb zerowy i pierwszy",
+  "why": "Zerowy: tak jest zawsze. Pierwszy: to się może naprawdę wydarzyć.",
+  "pattern": "0: If + Present Simple, Present Simple. 1: If + Present Simple, will + czasownik",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Zerowy: zawsze prawda",
+        "scene": "lodTopnieje",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "heat",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "ice, it",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "melts.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Jeśli podgrzejesz lód, topi się.",
+        "caption": "Dwa razy Present Simple. Zamiast „if” może być „when”."
+      },
+      {
+        "title": "Pierwszy: realna szansa",
+        "scene": "zostajaWDomu",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "it",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "rains,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "they",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "stay",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "at home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jeśli będzie padać, zostaną w domu.",
+        "caption": "Po „if” Present Simple, choć mowa o przyszłości. „Will” w drugiej części."
+      },
+      {
+        "title": "Pierwszy: ostrzeżenie",
+        "scene": "goracyGarnek",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "touch",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it, you",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "burn",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "yourself!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jeśli tego dotkniesz, oparzysz się!",
+        "caption": "Zamiast „will” może też być may, might, can."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Na co uważać",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "it",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "rain,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "we’ll stay in.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po „if” nie ma „will”."
+      },
+      {
+        "title": "Przecinek",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "hurry,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you’ll catch the bus.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jeśli się pospieszysz, złapiesz autobus.",
+        "caption": "Gdy „if” jest na początku, stawiasz przecinek."
+      },
+      {
+        "title": "Bez przecinka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "You’ll catch the bus",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "if",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "hurry.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Złapiesz autobus, jeśli się pospieszysz.",
+        "caption": "Gdy „if” jest w środku, po angielsku przecinka nie ma."
+      },
+      {
+        "title": "Może, a nie na pewno",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "we finish early,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "might",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "go",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "out.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jeśli skończymy wcześniej, może gdzieś wyjdziemy.",
+        "caption": "Might i may osłabiają pewność."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Który tryb?",
+      "items": [
+        {
+          "label": "Zerowy",
+          "words": [
+            {
+              "en": "If I’m tired, I go to bed.",
+              "pl": "zawsze tak robię"
+            },
+            {
+              "en": "When it’s hot, ice melts.",
+              "pl": "prawo przyrody"
+            }
+          ]
+        },
+        {
+          "label": "Pierwszy",
+          "words": [
+            {
+              "en": "If I’m tired, I’ll go to bed.",
+              "pl": "dziś, jeśli tak będzie"
+            },
+            {
+              "en": "If you ask him, he’ll help.",
+              "pl": "realna szansa"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "If you like, we can…",
+          "pl": "Jeśli chcesz, możemy…",
+          "example": "If you like, we can go by car."
+        },
+        {
+          "en": "if I’m not mistaken",
+          "pl": "jeśli się nie mylę",
+          "example": "If I’m not mistaken, the shop closes at six."
+        },
+        {
+          "en": "What if…?",
+          "pl": "A co jeśli…?",
+          "example": "What if he doesn’t come?"
+        },
+        {
+          "en": "If you need anything, let me know.",
+          "pl": "Jeśli czegoś potrzebujesz, daj znać.",
+          "example": "I’m in the kitchen. If you need anything, let me know."
+        },
+        {
+          "en": "if possible",
+          "pl": "jeśli to możliwe",
+          "example": "Call me before six, if possible."
+        },
+        {
+          "en": "if necessary",
+          "pl": "jeśli trzeba",
+          "example": "I’ll help you, if necessary."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "If we don’t act now, …",
+          "pl": "Jeśli nie zaczniemy działać…",
+          "example": "If we don’t act now, it will be too late."
+        },
+        {
+          "en": "If people…, they will…",
+          "pl": "Jeśli ludzie…, to…",
+          "example": "If people walk more, they will be healthier."
+        },
+        {
+          "en": "If this continues, …",
+          "pl": "Jeśli to się nie zmieni…",
+          "example": "If this continues, many animals will disappear."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "If you mix blue and yellow, you get green.",
+      "pl": "Jeśli zmieszasz niebieski z żółtym, wyjdzie zielony."
+    },
+    {
+      "en": "I’ll call you if I’m late.",
+      "pl": "Zadzwonię, jeśli się spóźnię."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If it will rain, we’ll stay in.",
+      "right": "If it rains, we’ll stay in.",
+      "why": "Po „if” nie ma „will”."
+    },
+    {
+      "wrong": "If you’ll be late, call me.",
+      "right": "If you’re late, call me.",
+      "why": "Po „if” Present Simple."
+    }
+  ]
+}

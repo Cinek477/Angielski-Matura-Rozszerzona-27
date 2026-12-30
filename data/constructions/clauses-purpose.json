@@ -1,0 +1,377 @@
+{
+  "id": "clauses-purpose",
+  "section": "2.22",
+  "title": "Po co? Zdania celu",
+  "why": "Mówisz, po co coś robisz albo do czego coś służy.",
+  "pattern": "to / in order to / so as to + czasownik. so that + osoba + can / will. for + -ing: do czego służy",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Do czego służy",
+        "scene": "nozChleb",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This knife is",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "cutting",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "bread.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ten nóż jest do krojenia chleba.",
+        "caption": "Przeznaczenie rzeczy: for + -ing."
+      },
+      {
+        "title": "Po co ktoś to robi",
+        "scene": "oszczedza",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is saving money",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "to",
+            "role": "trigger"
+          },
+          {
+            "id": "v2",
+            "text": "buy",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a car.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Oszczędza, żeby kupić auto.",
+        "caption": "Cel osoby: to + czasownik. Oficjalniej: in order to."
+      },
+      {
+        "title": "Żeby czegoś nie zrobić",
+        "scene": "naPalcach",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "He’s walking quietly",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so as not to",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "wake",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the baby.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Idzie cicho, żeby nie obudzić dziecka.",
+        "caption": "Tylko so as not to albo in order not to. Samo „not to” tu nie wystarczy."
+      }
+    ]
+  },
+  "extra": {
+    "title": "So that: gdy pojawia się osoba",
+    "steps": [
+      {
+        "title": "Teraz: can, will",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Speak louder",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "everyone",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "hear.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Mów głośniej, żeby wszyscy słyszeli.",
+        "caption": "Po „so that” zawsze osoba i czasownik."
+      },
+      {
+        "title": "Dawniej: could, would",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I wrote it down",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so that",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "wouldn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "forget.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zapisałam to, żeby nie zapomnieć.",
+        "caption": "Zdanie w przeszłości, więc could albo would."
+      },
+      {
+        "title": "Pułapka: for to",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I went out",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "to buy",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "milk.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Cel to samo „to”: I went out to buy milk."
+      },
+      {
+        "title": "Pułapka: that",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I called",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "that",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "come.",
+            "role": "verb"
+          }
+        ],
+        "pl": "",
+        "caption": "Polskie „żeby” to „so that”, nie samo „that”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Żeby…",
+      "items": [
+        {
+          "label": "Ta sama osoba",
+          "words": [
+            {
+              "en": "to buy",
+              "pl": "żeby kupić"
+            },
+            {
+              "en": "in order to buy",
+              "pl": "w celu kupienia"
+            },
+            {
+              "en": "so as to buy",
+              "pl": "tak, aby kupić"
+            },
+            {
+              "en": "in order not to forget",
+              "pl": "żeby nie zapomnieć"
+            },
+            {
+              "en": "so as not to forget",
+              "pl": "żeby nie zapomnieć"
+            }
+          ]
+        },
+        {
+          "label": "Inna osoba albo „móc”",
+          "words": [
+            {
+              "en": "so that he can sleep",
+              "pl": "żeby mógł spać"
+            },
+            {
+              "en": "in order that all can see",
+              "pl": "aby wszyscy widzieli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Do czego to jest?",
+      "items": [
+        {
+          "label": "For + -ing albo rzeczownik",
+          "words": [
+            {
+              "en": "a machine for making coffee",
+              "pl": "maszyna do robienia kawy"
+            },
+            {
+              "en": "It’s for opening bottles.",
+              "pl": "To do otwierania butelek."
+            },
+            {
+              "en": "for breakfast",
+              "pl": "na śniadanie"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What’s this for?",
+          "pl": "Do czego to jest?",
+          "example": "What’s this for? It’s for opening letters."
+        },
+        {
+          "en": "just to be sure",
+          "pl": "tak dla pewności",
+          "example": "I checked it twice, just to be sure."
+        },
+        {
+          "en": "to be honest",
+          "pl": "szczerze mówiąc",
+          "example": "To be honest, I don’t like it."
+        },
+        {
+          "en": "so that you know",
+          "pl": "żebyś wiedziała",
+          "example": "I’m telling you now so that you know."
+        },
+        {
+          "en": "to cut a long story short",
+          "pl": "krótko mówiąc",
+          "example": "To cut a long story short, we missed the train."
+        }
+      ]
+    },
+    {
+      "label": "W liście i rozprawce",
+      "items": [
+        {
+          "en": "I am writing to…",
+          "pl": "Piszę, aby…",
+          "example": "I am writing to complain about the service."
+        },
+        {
+          "en": "In order to…, we should…",
+          "pl": "Żeby…, powinniśmy…",
+          "example": "In order to save water, we should take short showers."
+        },
+        {
+          "en": "so as not to waste time",
+          "pl": "żeby nie tracić czasu",
+          "example": "We planned everything so as not to waste time."
+        },
+        {
+          "en": "so that everyone can…",
+          "pl": "tak, aby każdy mógł…",
+          "example": "The lift was built so that everyone can visit the museum."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I’m here to help.",
+      "pl": "Jestem tu, żeby pomóc."
+    },
+    {
+      "en": "Close the door so that the cat doesn’t run away.",
+      "pl": "Zamknij drzwi, żeby kot nie uciekł."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I came for to help you.",
+      "right": "I came to help you.",
+      "why": "Cel: samo „to” + czasownik."
+    },
+    {
+      "wrong": "I ran to not be late.",
+      "right": "I ran so as not to be late.",
+      "why": "Przeczenie: so as not to, in order not to."
+    }
+  ]
+}

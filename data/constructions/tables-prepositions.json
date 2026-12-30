@@ -1,0 +1,744 @@
+{
+  "id": "tables-prepositions",
+  "section": "2.25",
+  "title": "Słowa z przyimkami",
+  "why": "Depend on, afraid of, a reason for. Przyimka nie da się zgadnąć z polskiego, więc ucz się go razem ze słowem.",
+  "pattern": "słowo + stały przyimek + rzecz albo -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Przymiotnik + przyimek",
+        "scene": "burzaIdzie",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She’s afraid",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "of",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "storms.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Boi się burzy.",
+        "caption": "Afraid of, proud of, jealous of."
+      },
+      {
+        "title": "Czasownik + przyimek",
+        "scene": "patrzaNaSiebie",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "They’re looking",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "at",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "each other.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Patrzą na siebie.",
+        "caption": "Look at, smile at, point at."
+      },
+      {
+        "title": "Późno na…",
+        "scene": "uciekl",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She was late",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the bus.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Spóźniła się na autobus.",
+        "caption": "Late for, famous for, wait for."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Czasownik + of, from, into",
+      "items": [
+        {
+          "label": "of",
+          "words": [
+            {
+              "en": "accuse somebody of",
+              "pl": "oskarżać kogoś o"
+            },
+            {
+              "en": "approve of",
+              "pl": "pochwalać"
+            },
+            {
+              "en": "consist of",
+              "pl": "składać się z"
+            },
+            {
+              "en": "die of",
+              "pl": "umrzeć na"
+            },
+            {
+              "en": "remind somebody of",
+              "pl": "przypominać komuś kogoś"
+            },
+            {
+              "en": "rob somebody of",
+              "pl": "okraść kogoś z"
+            },
+            {
+              "en": "smell of",
+              "pl": "pachnieć czymś"
+            },
+            {
+              "en": "taste of",
+              "pl": "smakować czymś"
+            }
+          ]
+        },
+        {
+          "label": "from, into",
+          "words": [
+            {
+              "en": "protect from, against",
+              "pl": "chronić przed"
+            },
+            {
+              "en": "recover from",
+              "pl": "wyzdrowieć po"
+            },
+            {
+              "en": "suffer from",
+              "pl": "cierpieć na"
+            },
+            {
+              "en": "divide into",
+              "pl": "dzielić na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Czasownik + to, for",
+      "items": [
+        {
+          "label": "to",
+          "words": [
+            {
+              "en": "admit to",
+              "pl": "przyznać się do"
+            },
+            {
+              "en": "confess to",
+              "pl": "przyznać się do"
+            },
+            {
+              "en": "explain to somebody",
+              "pl": "wyjaśnić komuś"
+            },
+            {
+              "en": "invite to",
+              "pl": "zaprosić na"
+            },
+            {
+              "en": "listen to",
+              "pl": "słuchać"
+            },
+            {
+              "en": "look forward to",
+              "pl": "nie móc się doczekać"
+            },
+            {
+              "en": "object to",
+              "pl": "sprzeciwiać się"
+            }
+          ]
+        },
+        {
+          "label": "for",
+          "words": [
+            {
+              "en": "apologise to somebody for",
+              "pl": "przeprosić kogoś za"
+            },
+            {
+              "en": "apply for",
+              "pl": "ubiegać się o"
+            },
+            {
+              "en": "ask for",
+              "pl": "prosić o"
+            },
+            {
+              "en": "wait for",
+              "pl": "czekać na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Czasownik + in, on, at, about",
+      "items": [
+        {
+          "label": "in",
+          "words": [
+            {
+              "en": "arrive in",
+              "pl": "przyjechać do (miasta, kraju)"
+            },
+            {
+              "en": "believe in",
+              "pl": "wierzyć w"
+            },
+            {
+              "en": "confide in",
+              "pl": "zwierzać się komuś"
+            },
+            {
+              "en": "specialise in",
+              "pl": "specjalizować się w"
+            },
+            {
+              "en": "succeed in",
+              "pl": "odnieść sukces w"
+            }
+          ]
+        },
+        {
+          "label": "on",
+          "words": [
+            {
+              "en": "congratulate somebody on",
+              "pl": "gratulować komuś czegoś"
+            },
+            {
+              "en": "count on",
+              "pl": "liczyć na"
+            },
+            {
+              "en": "depend on",
+              "pl": "zależeć od"
+            },
+            {
+              "en": "insist on",
+              "pl": "nalegać na"
+            },
+            {
+              "en": "rely on",
+              "pl": "polegać na"
+            }
+          ]
+        },
+        {
+          "label": "at",
+          "words": [
+            {
+              "en": "arrive at",
+              "pl": "przyjechać na (dworzec)"
+            },
+            {
+              "en": "look at",
+              "pl": "patrzeć na"
+            },
+            {
+              "en": "point at",
+              "pl": "wskazywać na"
+            },
+            {
+              "en": "smile at",
+              "pl": "uśmiechać się do"
+            }
+          ]
+        },
+        {
+          "label": "about",
+          "words": [
+            {
+              "en": "argue about",
+              "pl": "kłócić się o"
+            },
+            {
+              "en": "ask about",
+              "pl": "pytać o"
+            },
+            {
+              "en": "boast about",
+              "pl": "chwalić się czymś"
+            },
+            {
+              "en": "enquire about",
+              "pl": "dowiadywać się o"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Przymiotnik + przyimek",
+      "items": [
+        {
+          "label": "of",
+          "words": [
+            {
+              "en": "afraid of",
+              "pl": "bojący się"
+            },
+            {
+              "en": "aware of",
+              "pl": "świadomy"
+            },
+            {
+              "en": "capable of",
+              "pl": "zdolny do"
+            },
+            {
+              "en": "fond of",
+              "pl": "lubiący"
+            },
+            {
+              "en": "guilty of",
+              "pl": "winny"
+            },
+            {
+              "en": "independent of",
+              "pl": "niezależny od"
+            },
+            {
+              "en": "jealous of",
+              "pl": "zazdrosny o"
+            },
+            {
+              "en": "proud of",
+              "pl": "dumny z"
+            },
+            {
+              "en": "suspicious of",
+              "pl": "podejrzliwy wobec"
+            },
+            {
+              "en": "typical of",
+              "pl": "typowy dla"
+            }
+          ]
+        },
+        {
+          "label": "to",
+          "words": [
+            {
+              "en": "allergic to",
+              "pl": "uczulony na"
+            },
+            {
+              "en": "grateful to somebody",
+              "pl": "wdzięczny komuś"
+            },
+            {
+              "en": "married to",
+              "pl": "żonaty z, zamężna z"
+            },
+            {
+              "en": "similar to",
+              "pl": "podobny do"
+            },
+            {
+              "en": "susceptible to",
+              "pl": "podatny na"
+            }
+          ]
+        },
+        {
+          "label": "at, in, on",
+          "words": [
+            {
+              "en": "bad at",
+              "pl": "słaby w"
+            },
+            {
+              "en": "good at",
+              "pl": "dobry w"
+            },
+            {
+              "en": "experienced in",
+              "pl": "doświadczony w"
+            },
+            {
+              "en": "interested in",
+              "pl": "zainteresowany"
+            },
+            {
+              "en": "dependent on",
+              "pl": "zależny od"
+            },
+            {
+              "en": "keen on",
+              "pl": "chętny do, lubiący"
+            }
+          ]
+        },
+        {
+          "label": "for, with, from, about",
+          "words": [
+            {
+              "en": "famous for",
+              "pl": "znany z"
+            },
+            {
+              "en": "late for",
+              "pl": "spóźniony na"
+            },
+            {
+              "en": "bored with",
+              "pl": "znudzony czymś"
+            },
+            {
+              "en": "popular with",
+              "pl": "popularny wśród"
+            },
+            {
+              "en": "satisfied with",
+              "pl": "zadowolony z"
+            },
+            {
+              "en": "absent from",
+              "pl": "nieobecny na"
+            },
+            {
+              "en": "anxious about",
+              "pl": "zaniepokojony"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rzeczownik + przyimek",
+      "items": [
+        {
+          "label": "of, for, in",
+          "words": [
+            {
+              "en": "an advantage of",
+              "pl": "zaleta"
+            },
+            {
+              "en": "an example of",
+              "pl": "przykład"
+            },
+            {
+              "en": "a cure for",
+              "pl": "lekarstwo na"
+            },
+            {
+              "en": "a reason for",
+              "pl": "powód"
+            },
+            {
+              "en": "an improvement in",
+              "pl": "poprawa"
+            },
+            {
+              "en": "an increase in",
+              "pl": "wzrost"
+            }
+          ]
+        },
+        {
+          "label": "to",
+          "words": [
+            {
+              "en": "an answer to",
+              "pl": "odpowiedź na"
+            },
+            {
+              "en": "attention to",
+              "pl": "uwaga na"
+            },
+            {
+              "en": "an exception to",
+              "pl": "wyjątek od"
+            },
+            {
+              "en": "a reply to",
+              "pl": "odpowiedź na"
+            },
+            {
+              "en": "a solution to",
+              "pl": "rozwiązanie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Przyimek + słowo",
+      "items": [
+        {
+          "label": "on",
+          "words": [
+            {
+              "en": "on average",
+              "pl": "średnio"
+            },
+            {
+              "en": "on a diet",
+              "pl": "na diecie"
+            },
+            {
+              "en": "on fire",
+              "pl": "w ogniu"
+            },
+            {
+              "en": "on purpose",
+              "pl": "celowo"
+            },
+            {
+              "en": "on the left",
+              "pl": "po lewej"
+            },
+            {
+              "en": "on the bus",
+              "pl": "w autobusie"
+            },
+            {
+              "en": "on the verge of",
+              "pl": "na skraju"
+            },
+            {
+              "en": "on a regular basis",
+              "pl": "regularnie"
+            },
+            {
+              "en": "on the other hand",
+              "pl": "z drugiej strony"
+            }
+          ]
+        },
+        {
+          "label": "in",
+          "words": [
+            {
+              "en": "in bed",
+              "pl": "w łóżku"
+            },
+            {
+              "en": "in control",
+              "pl": "panujący nad sytuacją"
+            },
+            {
+              "en": "in good condition",
+              "pl": "w dobrym stanie"
+            },
+            {
+              "en": "in total",
+              "pl": "w sumie"
+            },
+            {
+              "en": "in the sky",
+              "pl": "na niebie"
+            },
+            {
+              "en": "in the suburbs",
+              "pl": "na przedmieściach"
+            },
+            {
+              "en": "in a hurry",
+              "pl": "w pośpiechu"
+            },
+            {
+              "en": "in brief",
+              "pl": "w skrócie"
+            },
+            {
+              "en": "in general",
+              "pl": "ogólnie"
+            },
+            {
+              "en": "in particular",
+              "pl": "w szczególności"
+            },
+            {
+              "en": "in private",
+              "pl": "na osobności"
+            },
+            {
+              "en": "in black and white",
+              "pl": "czarno na białym"
+            }
+          ]
+        },
+        {
+          "label": "at, by, under",
+          "words": [
+            {
+              "en": "at a glance",
+              "pl": "na pierwszy rzut oka"
+            },
+            {
+              "en": "at large",
+              "pl": "na wolności"
+            },
+            {
+              "en": "at last",
+              "pl": "nareszcie"
+            },
+            {
+              "en": "by coincidence",
+              "pl": "zbiegiem okoliczności"
+            },
+            {
+              "en": "by sight",
+              "pl": "z widzenia"
+            },
+            {
+              "en": "under no circumstances",
+              "pl": "pod żadnym pozorem"
+            },
+            {
+              "en": "under no obligation",
+              "pl": "bez zobowiązań"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Najczęstsze na maturze",
+      "items": [
+        {
+          "en": "look forward to doing something",
+          "pl": "nie móc się doczekać",
+          "example": "I’m looking forward to seeing you."
+        },
+        {
+          "en": "be good at something",
+          "pl": "być w czymś dobrym",
+          "example": "She’s good at drawing."
+        },
+        {
+          "en": "be interested in something",
+          "pl": "interesować się czymś",
+          "example": "Are you interested in history?"
+        },
+        {
+          "en": "depend on something",
+          "pl": "zależeć od czegoś",
+          "example": "It depends on the weather."
+        },
+        {
+          "en": "apologise for something",
+          "pl": "przepraszać za coś",
+          "example": "He apologised for being late."
+        },
+        {
+          "en": "apply for a job",
+          "pl": "ubiegać się o pracę",
+          "example": "I’ve applied for a job in a café."
+        },
+        {
+          "en": "be proud of somebody",
+          "pl": "być z kogoś dumnym",
+          "example": "We’re so proud of you!"
+        },
+        {
+          "en": "be famous for something",
+          "pl": "być z czegoś znanym",
+          "example": "The town is famous for its beer."
+        },
+        {
+          "en": "succeed in doing something",
+          "pl": "zdołać coś zrobić",
+          "example": "They succeeded in saving the dog."
+        },
+        {
+          "en": "insist on doing something",
+          "pl": "upierać się przy czymś",
+          "example": "He insisted on paying."
+        }
+      ]
+    },
+    {
+      "label": "Do wypracowania",
+      "items": [
+        {
+          "en": "an advantage of something",
+          "pl": "zaleta czegoś",
+          "example": "One advantage of trains is comfort."
+        },
+        {
+          "en": "a solution to a problem",
+          "pl": "rozwiązanie problemu",
+          "example": "There is a simple solution to this problem."
+        },
+        {
+          "en": "pay attention to something",
+          "pl": "zwracać na coś uwagę",
+          "example": "Pay attention to your spelling."
+        },
+        {
+          "en": "an increase in something",
+          "pl": "wzrost czegoś",
+          "example": "There has been an increase in prices."
+        },
+        {
+          "en": "in particular",
+          "pl": "w szczególności",
+          "example": "I like sport, and tennis in particular."
+        },
+        {
+          "en": "on average",
+          "pl": "średnio",
+          "example": "On average, teenagers sleep seven hours."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He’s married to a dentist.",
+      "pl": "Ma żonę dentystkę."
+    },
+    {
+      "en": "What’s the reason for the delay?",
+      "pl": "Jaki jest powód opóźnienia?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It depends from you.",
+      "right": "It depends on you.",
+      "why": "Po polsku „od”, po angielsku on."
+    },
+    {
+      "wrong": "I’m looking forward to see you.",
+      "right": "I’m looking forward to seeing you.",
+      "why": "Tu po „to” stoi -ing."
+    }
+  ]
+}

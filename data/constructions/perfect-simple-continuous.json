@@ -1,0 +1,318 @@
+{
+  "id": "perfect-simple-continuous",
+  "section": "2.2",
+  "title": "Perfect Simple czy Continuous?",
+  "why": "Simple pokazuje wynik. Continuous pokazuje samą czynność i to, jak długo trwa.",
+  "pattern": "Simple: have / has + III forma. Continuous: have / has been + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Ile zrobione",
+        "scene": "maile",
+        "tense": "Simple",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "written",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "three emails.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Napisała trzy maile.",
+        "caption": "Liczy się wynik. Pytanie brzmi „ile?”."
+      },
+      {
+        "title": "Jak długo",
+        "scene": "laptop",
+        "tense": "Continuous",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "writing",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "emails",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "all morning.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Od rana pisze maile.",
+        "caption": "Liczy się czynność i czas. Pytanie brzmi „jak długo?”."
+      },
+      {
+        "title": "Od kiedy: stan",
+        "scene": "rowerMaj",
+        "tense": "Simple",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "had",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "this bike",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "since May.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Ma ten rower od maja.",
+        "caption": "„Have” w znaczeniu „mieć” to stan, więc zostaje Simple."
+      },
+      {
+        "title": "Skończone",
+        "scene": "malowanieKoniec",
+        "tense": "Simple",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "painted",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the wall.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pomalował ścianę.",
+        "caption": "Ściana jest gotowa."
+      },
+      {
+        "title": "W trakcie",
+        "scene": "malowanie",
+        "tense": "Continuous",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "painting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the wall.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Maluje ścianę (od jakiegoś czasu).",
+        "caption": "Wiadomo, czym się zajmuje, ale nie, że skończył."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Po czym poznać?",
+      "items": [
+        {
+          "label": "Simple: wynik",
+          "words": [
+            {
+              "en": "twice",
+              "pl": "dwa razy"
+            },
+            {
+              "en": "three times",
+              "pl": "trzy razy"
+            },
+            {
+              "en": "how many",
+              "pl": "ile"
+            },
+            {
+              "en": "already",
+              "pl": "już"
+            },
+            {
+              "en": "yet",
+              "pl": "jeszcze nie"
+            },
+            {
+              "en": "just",
+              "pl": "właśnie"
+            }
+          ]
+        },
+        {
+          "label": "Continuous: trwanie",
+          "words": [
+            {
+              "en": "all day",
+              "pl": "cały dzień"
+            },
+            {
+              "en": "for hours",
+              "pl": "od wielu godzin"
+            },
+            {
+              "en": "how long",
+              "pl": "jak długo"
+            },
+            {
+              "en": "lately",
+              "pl": "ostatnio"
+            }
+          ]
+        },
+        {
+          "label": "Prawie bez różnicy",
+          "words": [
+            "live",
+            "work",
+            "study",
+            "teach"
+          ],
+          "note": "„I’ve lived here for years” i „I’ve been living here for years” znaczą to samo."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Podobne zdania, inne znaczenie",
+      "items": [
+        {
+          "en": "I’ve read your book.",
+          "pl": "Przeczytałam twoją książkę (całą).",
+          "example": "I’ve read your book. The ending is brilliant!"
+        },
+        {
+          "en": "I’ve been reading your book.",
+          "pl": "Czytam twoją książkę (jeszcze nie skończyłam).",
+          "example": "I’ve been reading your book. Don’t tell me the ending!"
+        },
+        {
+          "en": "What have you done?",
+          "pl": "Co ty zrobiłaś?! (widać skutek)",
+          "example": "Oh no, my laptop! What have you done?"
+        },
+        {
+          "en": "What have you been doing?",
+          "pl": "Co robiłaś? (czym się zajmowałaś)",
+          "example": "I haven’t seen you all week. What have you been doing?"
+        }
+      ]
+    },
+    {
+      "label": "Przydatne na maturze",
+      "items": [
+        {
+          "en": "I have always wanted to…",
+          "pl": "Zawsze chciałam…",
+          "example": "I have always wanted to work with animals."
+        },
+        {
+          "en": "I have been interested in … for…",
+          "pl": "Interesuję się … od…",
+          "example": "I have been interested in photography for years."
+        },
+        {
+          "en": "I have taken part in…",
+          "pl": "Brałam udział w…",
+          "example": "I have taken part in several competitions."
+        },
+        {
+          "en": "I have been working as…",
+          "pl": "Pracuję jako…",
+          "example": "I have been working as a volunteer since March."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I’ve read this book twice.",
+      "pl": "Przeczytałam tę książkę dwa razy."
+    },
+    {
+      "en": "I’ve been reading this book for a week.",
+      "pl": "Czytam tę książkę od tygodnia."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I’ve been reading three books this month.",
+      "right": "I’ve read three books this month.",
+      "why": "Podajesz liczbę, czyli wynik, więc Simple."
+    },
+    {
+      "wrong": "I’ve been having this phone for a year.",
+      "right": "I’ve had this phone for a year.",
+      "why": "„Have” w znaczeniu „mieć” to stan."
+    }
+  ]
+}

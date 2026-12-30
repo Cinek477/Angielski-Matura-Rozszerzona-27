@@ -1,0 +1,353 @@
+{
+  "id": "prepositions-time",
+  "section": "2.20",
+  "title": "Przyimki czasu",
+  "why": "At, on, in: od konkretnej godziny do całych lat.",
+  "pattern": "at: godzina i punkt. on: dzień i data. in: dłuższy okres",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "On: dzień. At: godzina",
+        "scene": "piatek20",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The party is",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Friday at eight.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Impreza jest w piątek o ósmej.",
+        "caption": "Dni i daty: on. Godziny: at."
+      },
+      {
+        "title": "In: dłuższy okres",
+        "scene": "latoWoda",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "They go swimming",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in summer.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Latem chodzą pływać.",
+        "caption": "Miesiące, pory roku, lata, dekady: in."
+      },
+      {
+        "title": "In: za ile czasu",
+        "scene": "zaPiecMinut",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The taxi is coming",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in five minutes.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Taksówka będzie za pięć minut.",
+        "caption": "„Za pięć minut” to „in”, a nie „after”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Wyjątki i podobne słowa",
+    "steps": [
+      {
+        "title": "In the morning, ale at night",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I read",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "at night.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Czytam w nocy.",
+        "caption": "In the morning, afternoon, evening, ale at night."
+      },
+      {
+        "title": "Poranek konkretnego dnia",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "We met",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Monday morning.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Spotkaliśmy się w poniedziałek rano.",
+        "caption": "Gdy jest dzień tygodnia, wygrywa „on”."
+      },
+      {
+        "title": "Within: najpóźniej w ciągu",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Pay",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "within five days.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zapłać w ciągu pięciu dni.",
+        "caption": "Nie później niż za pięć dni."
+      },
+      {
+        "title": "Bez przyimka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "See you",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "next Friday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Do zobaczenia w przyszły piątek.",
+        "caption": "Przed next, last, this i every nie ma przyimka."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "At",
+      "items": [
+        {
+          "label": "Punkt w czasie",
+          "words": [
+            {
+              "en": "at six o’clock",
+              "pl": "o szóstej"
+            },
+            {
+              "en": "at noon",
+              "pl": "w południe"
+            },
+            {
+              "en": "at midnight",
+              "pl": "o północy"
+            },
+            {
+              "en": "at night",
+              "pl": "w nocy"
+            },
+            {
+              "en": "at the weekend",
+              "pl": "w weekend"
+            },
+            {
+              "en": "at the moment",
+              "pl": "w tej chwili"
+            },
+            {
+              "en": "at Christmas",
+              "pl": "w święta"
+            },
+            {
+              "en": "at Easter",
+              "pl": "na Wielkanoc"
+            },
+            {
+              "en": "at lunchtime",
+              "pl": "w porze obiadu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "On",
+      "items": [
+        {
+          "label": "Dzień i data",
+          "words": [
+            {
+              "en": "on Monday",
+              "pl": "w poniedziałek"
+            },
+            {
+              "en": "on 7 May",
+              "pl": "siódmego maja"
+            },
+            {
+              "en": "on Saturday evening",
+              "pl": "w sobotę wieczorem"
+            },
+            {
+              "en": "on Christmas Day",
+              "pl": "w Boże Narodzenie"
+            },
+            {
+              "en": "on my birthday",
+              "pl": "w moje urodziny"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In",
+      "items": [
+        {
+          "label": "Dłuższy okres",
+          "words": [
+            {
+              "en": "in May",
+              "pl": "w maju"
+            },
+            {
+              "en": "in summer",
+              "pl": "latem"
+            },
+            {
+              "en": "in 2027",
+              "pl": "w 2027 roku"
+            },
+            {
+              "en": "in the 1980s",
+              "pl": "w latach 80."
+            },
+            {
+              "en": "in the morning",
+              "pl": "rano"
+            },
+            {
+              "en": "in the future",
+              "pl": "w przyszłości"
+            }
+          ]
+        },
+        {
+          "label": "Za ile i w ile",
+          "words": [
+            {
+              "en": "in an hour",
+              "pl": "za godzinę"
+            },
+            {
+              "en": "in ten minutes",
+              "pl": "w dziesięć minut"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "See you at the weekend!",
+          "pl": "Do zobaczenia w weekend!",
+          "example": "I have to go. See you at the weekend!"
+        },
+        {
+          "en": "on time",
+          "pl": "punktualnie",
+          "example": "The train arrived on time."
+        },
+        {
+          "en": "in time",
+          "pl": "na czas, zdążyć",
+          "example": "We got there just in time."
+        },
+        {
+          "en": "at the same time",
+          "pl": "w tym samym czasie",
+          "example": "They spoke at the same time."
+        },
+        {
+          "en": "at last",
+          "pl": "nareszcie",
+          "example": "At last! I’ve been waiting for an hour."
+        },
+        {
+          "en": "in the meantime",
+          "pl": "w międzyczasie",
+          "example": "Dinner is at six. In the meantime, have an apple."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "in recent years",
+          "pl": "w ostatnich latach",
+          "example": "In recent years, more people have started cycling."
+        },
+        {
+          "en": "at the beginning of…",
+          "pl": "na początku…",
+          "example": "At the beginning of the story, she is alone."
+        },
+        {
+          "en": "at the end of…",
+          "pl": "na końcu…",
+          "example": "At the end of the day, we were exhausted."
+        },
+        {
+          "en": "in the end",
+          "pl": "w końcu, ostatecznie",
+          "example": "In the end, they became friends."
+        },
+        {
+          "en": "at present",
+          "pl": "obecnie",
+          "example": "At present, there are no buses."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "My birthday is in July.",
+      "pl": "Mam urodziny w lipcu."
+    },
+    {
+      "en": "The shop closes at nine.",
+      "pl": "Sklep zamykają o dziewiątej."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I’ll be back after ten minutes.",
+      "right": "I’ll be back in ten minutes.",
+      "why": "„Za dziesięć minut” to „in ten minutes”."
+    },
+    {
+      "wrong": "We met in Monday.",
+      "right": "We met on Monday.",
+      "why": "Dni tygodnia: on."
+    }
+  ]
+}

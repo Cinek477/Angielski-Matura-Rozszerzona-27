@@ -1,0 +1,396 @@
+{
+  "id": "reported-questions",
+  "section": "2.15",
+  "title": "Pytania i polecenia w mowie zależnej",
+  "why": "O co ktoś pytał i co kazał zrobić. Pytanie traci szyk pytania.",
+  "pattern": "asked where I lived. asked if I was hungry. told me (not) to wait",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Pytanie ze słówkiem",
+        "scene": "pytanieDom",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "asked",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "where",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "he",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "lived.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zapytała go, gdzie mieszka.",
+        "caption": "„Where do you live?” traci „do”: dalej zwykły szyk zdania."
+      },
+      {
+        "title": "Pytanie na tak lub nie",
+        "scene": "pytanieGlodny",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "asked",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "if",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "he",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "hungry.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zapytała, czy jest głodny.",
+        "caption": "„Czy” to „if” albo „whether”."
+      },
+      {
+        "title": "Polecenie",
+        "scene": "policjantStop",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The policeman",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "told",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "to stop.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Policjant kazał jej się zatrzymać.",
+        "caption": "Tell albo ask + osoba + to. Grzeczna prośba: asked her to."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Na co uważać",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "asked",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me where",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "did",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "r2",
+            "text": "I live.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "W mowie zależnej nie ma „do”, „does” ani „did”."
+      },
+      {
+        "title": "Zwykły szyk",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "asked",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "what",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "my name",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "was.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zapytał mnie, jak mam na imię.",
+        "caption": "Najpierw osoba lub rzecz, potem „was”."
+      },
+      {
+        "title": "Zakaz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Mum",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "told",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "us",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "not to shout.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Mama kazała nam nie krzyczeć.",
+        "caption": "„Don’t…” zmienia się w „not to”."
+      },
+      {
+        "title": "Uprzejma prośba",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "asked",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "to help",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Poprosił mnie o pomoc.",
+        "caption": "„Can you help me?” to prośba, więc ask + to."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Przed i po",
+      "items": [
+        {
+          "label": "Pytania",
+          "words": [
+            "Where do you live? → where I lived",
+            "What are you doing? → what I was doing",
+            "Are you hungry? → if I was hungry",
+            "Have you eaten? → if I had eaten"
+          ]
+        },
+        {
+          "label": "Polecenia",
+          "words": [
+            "Sit down! → to sit down",
+            "Don’t worry! → not to worry"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jak zacząć?",
+      "items": [
+        {
+          "label": "Pytania",
+          "words": [
+            {
+              "en": "she asked me",
+              "pl": "zapytała mnie"
+            },
+            {
+              "en": "he wanted to know",
+              "pl": "chciał wiedzieć"
+            },
+            {
+              "en": "she wondered",
+              "pl": "zastanawiała się"
+            }
+          ]
+        },
+        {
+          "label": "Polecenia",
+          "words": [
+            {
+              "en": "he told me to",
+              "pl": "kazał mi"
+            },
+            {
+              "en": "she asked me to",
+              "pl": "poprosiła mnie"
+            },
+            {
+              "en": "they ordered us to",
+              "pl": "rozkazali nam"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I wonder if…",
+          "pl": "Zastanawiam się, czy…",
+          "example": "I wonder if he’s at home."
+        },
+        {
+          "en": "I asked her if…",
+          "pl": "Zapytałam ją, czy…",
+          "example": "I asked her if she wanted to come."
+        },
+        {
+          "en": "Do you know where…?",
+          "pl": "Wiesz, gdzie…?",
+          "example": "Do you know where the station is?"
+        },
+        {
+          "en": "Can you tell me what time…?",
+          "pl": "Powiesz mi, o której…?",
+          "example": "Can you tell me what time it is?"
+        },
+        {
+          "en": "He told me to…",
+          "pl": "Kazał mi…",
+          "example": "He told me to call you."
+        },
+        {
+          "en": "I told you not to…!",
+          "pl": "Mówiłam ci, żebyś nie…!",
+          "example": "I told you not to touch it!"
+        }
+      ]
+    },
+    {
+      "label": "W liście i na ustnej",
+      "items": [
+        {
+          "en": "I would like to know if…",
+          "pl": "Chciałabym wiedzieć, czy…",
+          "example": "I would like to know if there are any places left."
+        },
+        {
+          "en": "I am writing to ask whether…",
+          "pl": "Piszę, żeby zapytać, czy…",
+          "example": "I am writing to ask whether you offer discounts."
+        },
+        {
+          "en": "Could you tell me how much…?",
+          "pl": "Czy może mi pan powiedzieć, ile…?",
+          "example": "Could you tell me how much the course costs?"
+        },
+        {
+          "en": "I was asked to…",
+          "pl": "Poproszono mnie, żebym…",
+          "example": "I was asked to describe the picture."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He asked me what I was doing.",
+      "pl": "Zapytał mnie, co robię."
+    },
+    {
+      "en": "The doctor told him to rest.",
+      "pl": "Lekarz kazał mu odpoczywać."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She asked me where did I live.",
+      "right": "She asked me where I lived.",
+      "why": "Bez „did”: zwykły szyk zdania."
+    },
+    {
+      "wrong": "He told me don’t worry.",
+      "right": "He told me not to worry.",
+      "why": "„Don’t” zmienia się w „not to”."
+    }
+  ]
+}

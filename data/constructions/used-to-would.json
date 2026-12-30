@@ -1,0 +1,474 @@
+{
+  "id": "used-to-would",
+  "section": "2.3",
+  "title": "Used to i would",
+  "why": "Oba mówią, jak było dawniej. „Would” działa tylko z powtarzanymi czynnościami.",
+  "pattern": "used to + czasownik. would + czasownik (tylko czynności)",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Dawny zwyczaj",
+        "scene": "dzieci",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "used to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "play",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "outside",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "every summer.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Kiedyś co lato bawiliśmy się na dworze.",
+        "caption": "Tak było regularnie, a teraz już nie jest."
+      },
+      {
+        "title": "Dawny stan",
+        "scene": "pies",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "used to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "have",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a dog.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedyś mieliśmy psa.",
+        "caption": "„Have a dog” to stan, więc tylko „used to”, bez „would”."
+      },
+      {
+        "title": "Jak było, jak jest",
+        "scene": "wlosy",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "used to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "have",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "long hair.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedyś miała długie włosy.",
+        "caption": "„Used to” samo mówi, że dziś jest inaczej."
+      },
+      {
+        "title": "Wspomnienie",
+        "scene": "bajki",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Grandpa",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "read",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "us stories",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "every evening.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Dziadek co wieczór czytał nam bajki.",
+        "caption": "Powtarzana czynność, ciepły ton wspomnienia. „Used to” też by pasowało."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "I",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "used to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "like",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "it.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "I",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "didn’t use to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "like",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "it.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Did",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "you",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "use to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "like",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "it?",
+          "role": "rest"
+        }
+      ]
+    }
+  ],
+  "formsNote": "Przeszłość pokazuje już „did”, więc „use” traci „d”. „Would” w tym znaczeniu rzadko tworzy pytania i przeczenia. Częste jest za to z „never”: He would never listen.",
+  "extra": {
+    "title": "Trzy podobne zwroty",
+    "steps": [
+      {
+        "title": "Used to + czasownik",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "used to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "get up",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "early.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedyś wstawałam wcześnie.",
+        "caption": "Dawny zwyczaj, dziś już nieaktualny."
+      },
+      {
+        "title": "Be used to + -ing",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "am used to",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "getting up early.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jestem przyzwyczajona do wczesnego wstawania.",
+        "caption": "Zupełnie inne znaczenie: to dla mnie normalne."
+      },
+      {
+        "title": "Get used to + -ing",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "am getting used to",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "getting up early.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przyzwyczajam się do wczesnego wstawania.",
+        "caption": "Dopiero się do tego przyzwyczajam."
+      },
+      {
+        "title": "Jednorazowe wydarzenie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to Rome",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in 2019.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W 2019 roku pojechaliśmy do Rzymu.",
+        "caption": "Zdarzyło się raz, więc ani „used to”, ani „would”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które często stoją obok",
+      "items": [
+        {
+          "label": "Kiedy tak było",
+          "words": [
+            {
+              "en": "when I was little",
+              "pl": "kiedy byłam mała"
+            },
+            {
+              "en": "as a child",
+              "pl": "jako dziecko"
+            },
+            {
+              "en": "in the past",
+              "pl": "w przeszłości"
+            },
+            {
+              "en": "in those days",
+              "pl": "w tamtych czasach"
+            },
+            {
+              "en": "years ago",
+              "pl": "lata temu"
+            }
+          ]
+        },
+        {
+          "label": "Dziś jest inaczej",
+          "words": [
+            {
+              "en": "but now",
+              "pl": "ale teraz"
+            },
+            {
+              "en": "not any more",
+              "pl": "już nie"
+            },
+            {
+              "en": "no longer",
+              "pl": "już nie (formalne)"
+            }
+          ]
+        },
+        {
+          "label": "Przy „would”",
+          "words": [
+            {
+              "en": "every summer",
+              "pl": "każdego lata"
+            },
+            {
+              "en": "every evening",
+              "pl": "co wieczór"
+            },
+            {
+              "en": "on Sundays",
+              "pl": "w niedziele"
+            },
+            {
+              "en": "often",
+              "pl": "często"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "There used to be … here.",
+          "pl": "Kiedyś był tu…",
+          "example": "There used to be a cinema here."
+        },
+        {
+          "en": "Did you use to…?",
+          "pl": "Czy kiedyś…?",
+          "example": "Did you use to play any sports?"
+        },
+        {
+          "en": "I never used to…",
+          "pl": "Nigdy dawniej nie…",
+          "example": "I never used to like olives."
+        },
+        {
+          "en": "It’s not what it used to be.",
+          "pl": "To już nie to, co kiedyś.",
+          "example": "This café is not what it used to be."
+        },
+        {
+          "en": "You’ll get used to it.",
+          "pl": "Przyzwyczaisz się.",
+          "example": "The first week is hard, but you’ll get used to it."
+        },
+        {
+          "en": "I’m not used to…",
+          "pl": "Nie jestem przyzwyczajona do…",
+          "example": "I’m not used to living alone."
+        }
+      ]
+    },
+    {
+      "label": "Dawniej i dziś w wypracowaniu",
+      "items": [
+        {
+          "en": "In the past, people used to…",
+          "pl": "Dawniej ludzie…",
+          "example": "In the past, people used to write letters."
+        },
+        {
+          "en": "Life used to be…",
+          "pl": "Życie było kiedyś…",
+          "example": "Life used to be much slower."
+        },
+        {
+          "en": "Nowadays, … no longer…",
+          "pl": "Obecnie … już nie…",
+          "example": "Nowadays, many people no longer read newspapers."
+        },
+        {
+          "en": "Children would spend hours…",
+          "pl": "Dzieci spędzały godziny na…",
+          "example": "Children would spend hours playing outside."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "My grandmother would bake a cake every Sunday.",
+      "pl": "Babcia co niedzielę piekła ciasto."
+    },
+    {
+      "en": "I didn’t use to like olives.",
+      "pl": "Kiedyś nie lubiłam oliwek."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Did you used to live here?",
+      "right": "Did you use to live here?",
+      "why": "Przeszłość pokazuje już „did”, więc „use” jest bez „d”."
+    },
+    {
+      "wrong": "We would have a cat.",
+      "right": "We used to have a cat.",
+      "why": "„Have a cat” to stan, a „would” łączy się tylko z czynnościami."
+    }
+  ]
+}

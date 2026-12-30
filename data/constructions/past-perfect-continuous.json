@@ -1,0 +1,446 @@
+{
+  "id": "past-perfect-continuous",
+  "section": "2.3",
+  "title": "Past Perfect Continuous",
+  "advanced": true,
+  "why": "Coś trwało przez jakiś czas aż do pewnego momentu w przeszłości albo zostawiło wtedy ślad.",
+  "pattern": "had + been + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Jak długo do tamtej chwili",
+        "scene": "busPrzyjechal",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "When",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the bus came,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "waiting",
+            "role": "verb"
+          },
+          {
+            "id": "t2",
+            "text": "for an hour.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Kiedy przyjechał autobus, czekała już od godziny.",
+        "caption": "Czekanie trwało aż do momentu w przeszłości."
+      },
+      {
+        "title": "Ślad w przeszłości",
+        "scene": "kaluze",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The street was wet.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "raining.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Ulica była mokra. Wcześniej padało.",
+        "caption": "Deszcz już ustał, ale skutek było widać."
+      },
+      {
+        "title": "Powód zmęczenia",
+        "scene": "nauka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She was tired because",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "studying",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "all night.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Była zmęczona, bo uczyła się całą noc.",
+        "caption": "Podkreślasz, że to trwało długo."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "had",
+          "role": "auxiliary"
+        },
+        {
+          "id": "a2",
+          "text": "been",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "hadn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "a2",
+          "text": "been",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Had",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "been",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "To Present Perfect Continuous cofnięty o krok: zamiast have / has zawsze „had”.",
+  "extra": {
+    "title": "Perfect Simple czy Continuous?",
+    "steps": [
+      {
+        "title": "Wynik",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By noon",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "written",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "three letters.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Do południa napisała trzy listy.",
+        "caption": "Liczba to wynik, więc Past Perfect."
+      },
+      {
+        "title": "Trwanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "writing",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "since morning.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Pisała od rana.",
+        "caption": "Liczy się, jak długo, więc Continuous."
+      },
+      {
+        "title": "Stan",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Znałam go od lat.",
+        "caption": "„Know” nie lubi -ing, więc zostaje Past Perfect."
+      },
+      {
+        "title": "Teraz czy wtedy?",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I’m tired.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "running.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Jestem zmęczona. Biegałam.",
+        "caption": "Ślad widać teraz: have been. Gdy „I was tired”: had been."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Jak długo",
+          "words": [
+            {
+              "en": "for hours",
+              "pl": "od wielu godzin"
+            },
+            {
+              "en": "all night",
+              "pl": "całą noc"
+            },
+            {
+              "en": "since morning",
+              "pl": "od rana"
+            },
+            {
+              "en": "how long",
+              "pl": "jak długo"
+            }
+          ]
+        },
+        {
+          "label": "Punkt w przeszłości",
+          "words": [
+            {
+              "en": "when",
+              "pl": "kiedy"
+            },
+            {
+              "en": "before",
+              "pl": "zanim"
+            },
+            {
+              "en": "by the time",
+              "pl": "do czasu gdy"
+            },
+            {
+              "en": "until",
+              "pl": "aż do"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Skutek i powód w opowiadaniu",
+      "items": [
+        {
+          "en": "I was exhausted because I had been…",
+          "pl": "Byłam wykończona, bo…",
+          "example": "I was exhausted because I had been working all day."
+        },
+        {
+          "en": "We had been waiting for hours when…",
+          "pl": "Czekaliśmy od wielu godzin, kiedy…",
+          "example": "We had been waiting for hours when the doctor finally came."
+        },
+        {
+          "en": "She had been looking forward to…",
+          "pl": "Nie mogła się doczekać…",
+          "example": "She had been looking forward to the trip for months."
+        },
+        {
+          "en": "It had been raining for days.",
+          "pl": "Od wielu dni padało.",
+          "example": "It had been raining for days and the river was very high."
+        },
+        {
+          "en": "He had been trying to…",
+          "pl": "Od dawna próbował…",
+          "example": "He had been trying to find a job for a year."
+        },
+        {
+          "en": "They had been arguing about…",
+          "pl": "Kłócili się o…",
+          "example": "They had been arguing about money."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "How long had you been waiting?",
+      "pl": "Jak długo już czekałaś?"
+    },
+    {
+      "en": "His eyes were red. He had been crying.",
+      "pl": "Miał czerwone oczy. Wcześniej płakał."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She was tired because she has been working.",
+      "right": "She was tired because she had been working.",
+      "why": "„Was tired” to przeszłość, więc cofamy się do „had been”."
+    },
+    {
+      "wrong": "I had been knowing him for years.",
+      "right": "I had known him for years.",
+      "why": "„Know” to stan, więc bez -ing."
+    }
+  ]
+}

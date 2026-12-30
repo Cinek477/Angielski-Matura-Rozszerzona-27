@@ -1,0 +1,417 @@
+{
+  "id": "verb-ing",
+  "section": "2.9",
+  "title": "Czasownik z -ing",
+  "why": "Po niektórych czasownikach, po przyimkach i w stałych zwrotach drugi czasownik ma -ing.",
+  "pattern": "enjoy doing. be good at doing. it’s worth doing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Czasownik + -ing",
+        "scene": "czytanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "enjoys reading.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Lubi czytać.",
+        "caption": "Po enjoy, avoid, finish, keep, mind, suggest stoi -ing."
+      },
+      {
+        "title": "Nie znosi, nie może się powstrzymać",
+        "scene": "zmywanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "can’t stand washing up.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Nie znosi zmywania.",
+        "caption": "Zwroty: can’t stand, can’t help, feel like, spend time."
+      },
+      {
+        "title": "Po przyimku",
+        "scene": "tesknie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is looking forward to seeing",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie może się doczekać spotkania z nim.",
+        "caption": "Tutaj „to” jest przyimkiem, więc po nim -ing."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Przyimek zawsze ciągnie -ing",
+    "steps": [
+      {
+        "title": "Dobra w czymś",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "good at",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "singing.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Dobrze śpiewa.",
+        "caption": "Good at, interested in, keen on, tired of."
+      },
+      {
+        "title": "Przepraszać za",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "apologised",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "for",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "being",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "late.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przeprosił za spóźnienie.",
+        "caption": "Apologise for, thank for, accuse of, insist on."
+      },
+      {
+        "title": "Przyzwyczajona do",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "am used to",
+            "role": "verb"
+          },
+          {
+            "id": "v2",
+            "text": "getting up",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "early.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jestem przyzwyczajona do wczesnego wstawania.",
+        "caption": "Znowu „to” jest przyimkiem."
+      },
+      {
+        "title": "Nie warto, nie ma sensu",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s no use",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "worrying.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Nie ma sensu się martwić.",
+        "caption": "It’s worth, it’s no use, there’s no point in."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Po nich -ing",
+      "items": [
+        {
+          "label": "Czasowniki",
+          "words": [
+            {
+              "en": "admit",
+              "pl": "przyznać się"
+            },
+            {
+              "en": "avoid",
+              "pl": "unikać"
+            },
+            {
+              "en": "consider",
+              "pl": "rozważać"
+            },
+            {
+              "en": "deny",
+              "pl": "zaprzeczać"
+            },
+            {
+              "en": "enjoy",
+              "pl": "lubić"
+            },
+            {
+              "en": "fancy",
+              "pl": "mieć ochotę"
+            },
+            {
+              "en": "finish",
+              "pl": "skończyć"
+            },
+            {
+              "en": "keep",
+              "pl": "wciąż coś robić"
+            },
+            {
+              "en": "mind",
+              "pl": "mieć coś przeciwko"
+            },
+            {
+              "en": "miss",
+              "pl": "tęsknić za"
+            },
+            {
+              "en": "practise",
+              "pl": "ćwiczyć"
+            },
+            {
+              "en": "risk",
+              "pl": "ryzykować"
+            },
+            {
+              "en": "suggest",
+              "pl": "proponować"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Zwroty z -ing",
+      "items": [
+        {
+          "label": "Uczucia i czas",
+          "words": [
+            {
+              "en": "feel like",
+              "pl": "mieć ochotę na"
+            },
+            {
+              "en": "can’t help",
+              "pl": "nie móc się powstrzymać"
+            },
+            {
+              "en": "can’t stand",
+              "pl": "nie znosić"
+            },
+            {
+              "en": "spend time",
+              "pl": "spędzać czas na"
+            },
+            {
+              "en": "waste time",
+              "pl": "tracić czas na"
+            }
+          ]
+        },
+        {
+          "label": "Czy warto",
+          "words": [
+            {
+              "en": "it’s worth",
+              "pl": "warto"
+            },
+            {
+              "en": "it’s no use",
+              "pl": "nie ma sensu"
+            },
+            {
+              "en": "there’s no point in",
+              "pl": "nie ma sensu"
+            }
+          ]
+        },
+        {
+          "label": "Z przyimkiem",
+          "words": [
+            {
+              "en": "look forward to",
+              "pl": "nie móc się doczekać"
+            },
+            {
+              "en": "be keen on",
+              "pl": "bardzo lubić"
+            },
+            {
+              "en": "insist on",
+              "pl": "nalegać na"
+            },
+            {
+              "en": "succeed in",
+              "pl": "zdołać"
+            },
+            {
+              "en": "apologise for",
+              "pl": "przepraszać za"
+            },
+            {
+              "en": "accuse sb of",
+              "pl": "oskarżać kogoś o"
+            },
+            {
+              "en": "congratulate sb on",
+              "pl": "gratulować komuś"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I don’t feel like…",
+          "pl": "Nie mam ochoty…",
+          "example": "I don’t feel like cooking tonight."
+        },
+        {
+          "en": "Do you fancy…?",
+          "pl": "Masz ochotę…?",
+          "example": "Do you fancy going for a coffee?"
+        },
+        {
+          "en": "Thanks for coming.",
+          "pl": "Dzięki, że przyszłaś.",
+          "example": "It was great to see you. Thanks for coming."
+        },
+        {
+          "en": "Sorry for keeping you waiting.",
+          "pl": "Przepraszam, że musiałaś czekać.",
+          "example": "Sorry for keeping you waiting. The bus was late."
+        },
+        {
+          "en": "It’s not worth it.",
+          "pl": "Nie warto.",
+          "example": "Don’t argue with him. It’s not worth it."
+        },
+        {
+          "en": "I can’t help it.",
+          "pl": "Nic na to nie poradzę.",
+          "example": "I laugh when I’m nervous. I can’t help it."
+        },
+        {
+          "en": "Keep trying!",
+          "pl": "Próbuj dalej!",
+          "example": "You’re almost there. Keep trying!"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i liście",
+      "items": [
+        {
+          "en": "I look forward to hearing from you.",
+          "pl": "Czekam na Pani/Pana odpowiedź.",
+          "example": "I look forward to hearing from you soon."
+        },
+        {
+          "en": "I am interested in applying for…",
+          "pl": "Chciałabym się ubiegać o…",
+          "example": "I am interested in applying for the position of waiter."
+        },
+        {
+          "en": "It is worth considering…",
+          "pl": "Warto rozważyć…",
+          "example": "It is worth considering both options."
+        },
+        {
+          "en": "There is no point in…",
+          "pl": "Nie ma sensu…",
+          "example": "There is no point in arguing about it."
+        },
+        {
+          "en": "Instead of…, we should…",
+          "pl": "Zamiast…, powinniśmy…",
+          "example": "Instead of buying new clothes, we should repair old ones."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He kept asking questions.",
+      "pl": "Wciąż zadawał pytania."
+    },
+    {
+      "en": "The museum is worth visiting.",
+      "pl": "To muzeum warto zwiedzić."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I look forward to hear from you.",
+      "right": "I look forward to hearing from you.",
+      "why": "„To” jest tu przyimkiem, więc -ing. Ważne w liście formalnym!"
+    },
+    {
+      "wrong": "I enjoy to cook.",
+      "right": "I enjoy cooking.",
+      "why": "Po „enjoy” zawsze -ing."
+    }
+  ]
+}

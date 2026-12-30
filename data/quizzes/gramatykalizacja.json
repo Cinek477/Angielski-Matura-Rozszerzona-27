@@ -1,0 +1,4 @@
+[
+  {"id":"gramatykalizacja-001","section":"3.3.5","type":"grammaticalisation","words":["I","look forward","hear"],"gapped":"___ from you soon.","maxWords":6,"answers":["I look forward to hearing","I am looking forward to hearing","I’m looking forward to hearing"],"explanation":"Po „look forward to” czasownik dostaje końcówkę -ing. To typowe zakończenie listu."},
+  {"id":"gramatykalizacja-002","section":"3.3.5","type":"grammaticalisation","words":["she","be","born"],"gapped":"The town ___ hasn’t changed much.","maxWords":5,"answers":["where she was born","in which she was born","she was born in","that she was born in","which she was born in"],"explanation":"Urodzić się to „be born”, w przeszłości „was born”. O miejscu: „where”."}
+]

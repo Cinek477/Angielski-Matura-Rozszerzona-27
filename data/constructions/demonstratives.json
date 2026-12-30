@@ -1,0 +1,419 @@
+{
+  "id": "demonstratives",
+  "section": "2.23",
+  "title": "This, that, these, those",
+  "why": "Ten tutaj czy tamten tam. Blisko albo daleko, także w czasie.",
+  "pattern": "blisko: this (jeden), these (kilka). daleko: that (jeden), those (kilka)",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Jeden: this, that",
+        "scene": "tenTamten",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "This",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "cat",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "black.",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "That",
+            "role": "trigger"
+          },
+          {
+            "id": "r3",
+            "text": "cat",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r4",
+            "text": "white.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ten kot jest czarny. Tamten kot jest biały.",
+        "caption": "This: blisko. That: dalej."
+      },
+      {
+        "title": "Kilka: these, those",
+        "scene": "teTamte",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "These",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "apples",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "red.",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "Those",
+            "role": "trigger"
+          },
+          {
+            "id": "r3",
+            "text": "apples",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r4",
+            "text": "green.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Te jabłka są czerwone. Tamte są zielone.",
+        "caption": "Liczba mnoga: these blisko, those dalej."
+      },
+      {
+        "title": "Przez telefon",
+        "scene": "toJaKate",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Hello,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "this",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "Kate.",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "Is",
+            "role": "verb"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "r3",
+            "text": "Tom?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Cześć, tu Kate. Czy to Tom?",
+        "caption": "O sobie: this is. O rozmówcy: is that. Nie mówimy „I am Kate”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Blisko i daleko w czasie",
+    "steps": [
+      {
+        "title": "Teraz: this, these",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I’m busy",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "this",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "week.",
+            "role": "rest"
+          }
+        ],
+        "pl": "W tym tygodniu jestem zajęta.",
+        "caption": "These days: w dzisiejszych czasach."
+      },
+      {
+        "title": "Dawniej: that, those",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "That",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "day",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "special.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Tamten dzień był wyjątkowy.",
+        "caption": "In those days: w tamtych czasach."
+      },
+      {
+        "title": "Coś się skończyło: that",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "That",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "delicious!",
+            "role": "rest"
+          }
+        ],
+        "pl": "To było pyszne!",
+        "caption": "Już po jedzeniu, więc that."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "This",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "shoes",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "new.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Shoes to liczba mnoga: these shoes."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Cztery słowa",
+      "items": [
+        {
+          "label": "Blisko, teraz",
+          "words": [
+            {
+              "en": "this book",
+              "pl": "ta książka"
+            },
+            {
+              "en": "these books",
+              "pl": "te książki"
+            },
+            {
+              "en": "this weekend",
+              "pl": "w ten weekend"
+            },
+            {
+              "en": "these days",
+              "pl": "w dzisiejszych czasach"
+            }
+          ]
+        },
+        {
+          "label": "Daleko, dawniej",
+          "words": [
+            {
+              "en": "that book",
+              "pl": "tamta książka"
+            },
+            {
+              "en": "those books",
+              "pl": "tamte książki"
+            },
+            {
+              "en": "that summer",
+              "pl": "tamtego lata"
+            },
+            {
+              "en": "in those days",
+              "pl": "w tamtych czasach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Uwaga na liczbę",
+      "items": [
+        {
+          "label": "Zależy od rzeczownika",
+          "words": [
+            {
+              "en": "these jeans",
+              "pl": "te dżinsy"
+            },
+            {
+              "en": "this pair of jeans",
+              "pl": "ta para dżinsów"
+            },
+            {
+              "en": "these people",
+              "pl": "ci ludzie"
+            },
+            {
+              "en": "this news",
+              "pl": "ta wiadomość"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "That’s OK.",
+          "pl": "Nic się nie stało.",
+          "example": "Sorry I’m late. That’s OK."
+        },
+        {
+          "en": "That’s all.",
+          "pl": "To wszystko.",
+          "example": "Anything else? No, that’s all."
+        },
+        {
+          "en": "That’s right.",
+          "pl": "Zgadza się.",
+          "example": "You’re from Poland? That’s right."
+        },
+        {
+          "en": "This is my friend, Ola.",
+          "pl": "To moja koleżanka, Ola.",
+          "example": "Mum, this is my friend, Ola."
+        },
+        {
+          "en": "What’s that?",
+          "pl": "Co to jest?",
+          "example": "What’s that? It looks like a spider!"
+        },
+        {
+          "en": "That’s why.",
+          "pl": "Właśnie dlatego.",
+          "example": "He was rude to me. That’s why I left."
+        },
+        {
+          "en": "like this",
+          "pl": "w ten sposób, tak",
+          "example": "Hold the pen like this."
+        }
+      ]
+    },
+    {
+      "label": "Na ustnej i w wypracowaniu",
+      "items": [
+        {
+          "en": "this picture shows…",
+          "pl": "to zdjęcie przedstawia…",
+          "example": "This picture shows a family on holiday."
+        },
+        {
+          "en": "these days",
+          "pl": "w dzisiejszych czasach",
+          "example": "These days, everyone has a phone."
+        },
+        {
+          "en": "in those days",
+          "pl": "w tamtych czasach",
+          "example": "In those days, people wrote letters."
+        },
+        {
+          "en": "those who…",
+          "pl": "ci, którzy…",
+          "example": "Those who read a lot write better."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Who are those people over there?",
+      "pl": "Kim są tamci ludzie?"
+    },
+    {
+      "en": "I love this song!",
+      "pl": "Uwielbiam tę piosenkę!"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This jeans are too long.",
+      "right": "These jeans are too long.",
+      "why": "Jeans to liczba mnoga."
+    },
+    {
+      "wrong": "Hello, I am Kate speaking.",
+      "right": "Hello, this is Kate speaking.",
+      "why": "Przez telefon: this is."
+    }
+  ]
+}

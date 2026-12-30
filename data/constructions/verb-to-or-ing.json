@@ -1,0 +1,386 @@
+{
+  "id": "verb-to-or-ing",
+  "section": "2.9",
+  "title": "To czy -ing: zmiana znaczenia",
+  "why": "Po kilku czasownikach obie formy są poprawne, ale znaczą co innego.",
+  "pattern": "forget, remember, stop, try, regret, mean: „to” patrzy w przód, -ing najczęściej wstecz",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Zapomnieć coś zrobić",
+        "scene": "zelazko",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "forgot to turn off",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the iron.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zapomniała wyłączyć żelazko.",
+        "caption": "Forget to do: nie zrobiła tego. Forget doing: zapomnieć, że się to robiło."
+      },
+      {
+        "title": "Zatrzymać się, żeby",
+        "scene": "stopPij",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "stopped to drink",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "some water.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zatrzymał się, żeby napić się wody.",
+        "caption": "Stop to do: przerwał jedno, żeby zrobić drugie."
+      },
+      {
+        "title": "Przestać coś robić",
+        "scene": "stopCola",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "has stopped drinking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "cola.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przestał pić colę.",
+        "caption": "Stop doing: koniec z tą czynnością."
+      }
+    ]
+  },
+  "pairsTitle": "Ten sam czasownik, dwa znaczenia",
+  "pairs": [
+    {
+      "verb": "remember",
+      "names": [
+        "to",
+        "-ing"
+      ],
+      "state": {
+        "pl": "pamiętać, żeby",
+        "en": "Remember to lock the door."
+      },
+      "action": {
+        "pl": "pamiętać, że się coś zrobiło",
+        "en": "I remember locking the door."
+      }
+    },
+    {
+      "verb": "forget",
+      "names": [
+        "to",
+        "-ing"
+      ],
+      "state": {
+        "pl": "zapomnieć coś zrobić",
+        "en": "I forgot to call him."
+      },
+      "action": {
+        "pl": "zapomnieć, że się coś robiło",
+        "en": "I’ll never forget meeting him."
+      }
+    },
+    {
+      "verb": "stop",
+      "names": [
+        "to",
+        "-ing"
+      ],
+      "state": {
+        "pl": "zatrzymać się, żeby",
+        "en": "We stopped to buy petrol."
+      },
+      "action": {
+        "pl": "przestać",
+        "en": "We stopped buying plastic bags."
+      }
+    },
+    {
+      "verb": "try",
+      "names": [
+        "to",
+        "-ing"
+      ],
+      "state": {
+        "pl": "starać się, usiłować",
+        "en": "I tried to open the window."
+      },
+      "action": {
+        "pl": "spróbować, czy pomoże",
+        "en": "Try opening the window."
+      }
+    },
+    {
+      "verb": "regret",
+      "names": [
+        "to",
+        "-ing"
+      ],
+      "state": {
+        "pl": "z przykrością (informować)",
+        "en": "We regret to inform you…"
+      },
+      "action": {
+        "pl": "żałować, że się coś zrobiło",
+        "en": "I regret telling him."
+      }
+    },
+    {
+      "verb": "mean",
+      "names": [
+        "to",
+        "-ing"
+      ],
+      "state": {
+        "pl": "zamierzać",
+        "en": "I didn’t mean to hurt you."
+      },
+      "action": {
+        "pl": "oznaczać, wiązać się z",
+        "en": "This job means getting up at five."
+      }
+    }
+  ],
+  "extra": {
+    "title": "See, hear i suggest",
+    "steps": [
+      {
+        "title": "Cała czynność",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "saw",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "cross",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the street.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Widziałam, jak przeszła przez ulicę.",
+        "caption": "Od początku do końca: czasownik bez „to”."
+      },
+      {
+        "title": "Fragment czynności",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "saw",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "crossing",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the street.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Widziałam, jak przechodziła przez ulicę.",
+        "caption": "Tylko kawałek, w trakcie: -ing."
+      },
+      {
+        "title": "Suggest + -ing",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "suggested taking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a taxi.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zaproponowała, żeby wziąć taksówkę.",
+        "caption": "Tak samo „recommend”. Przy „insist” dochodzi „on”: insist on doing."
+      },
+      {
+        "title": "Suggest that…",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "suggested that",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "I",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "(should) take",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "a taxi.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zaproponowała, żebym wzięła taksówkę.",
+        "caption": "Po „that” osoba i „should” albo sam czasownik bez -s."
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Don’t forget to…",
+          "pl": "Nie zapomnij…",
+          "example": "Don’t forget to take your keys."
+        },
+        {
+          "en": "I’ll never forget…",
+          "pl": "Nigdy nie zapomnę…",
+          "example": "I’ll never forget seeing the sea for the first time."
+        },
+        {
+          "en": "Stop shouting!",
+          "pl": "Przestań krzyczeć!",
+          "example": "Stop shouting! I can hear you."
+        },
+        {
+          "en": "I didn’t mean to…",
+          "pl": "Nie chciałam…",
+          "example": "I’m sorry. I didn’t mean to upset you."
+        },
+        {
+          "en": "Have you tried…?",
+          "pl": "Próbowałaś…?",
+          "example": "Have you tried restarting your phone?"
+        },
+        {
+          "en": "Remember to…",
+          "pl": "Pamiętaj, żeby…",
+          "example": "Remember to lock the door."
+        }
+      ]
+    },
+    {
+      "label": "W liście i wypracowaniu",
+      "items": [
+        {
+          "en": "I regret to inform you that…",
+          "pl": "Z przykrością informuję, że…",
+          "example": "I regret to inform you that the event is cancelled."
+        },
+        {
+          "en": "We should stop wasting…",
+          "pl": "Powinniśmy przestać marnować…",
+          "example": "We should stop wasting food."
+        },
+        {
+          "en": "I would recommend…",
+          "pl": "Polecałabym…",
+          "example": "I would recommend visiting the old town."
+        },
+        {
+          "en": "We must try to…",
+          "pl": "Musimy starać się…",
+          "example": "We must try to save energy."
+        },
+        {
+          "en": "I strongly suggest that…",
+          "pl": "Zdecydowanie sugeruję, żeby…",
+          "example": "I strongly suggest that you read the instructions."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I heard somebody shout.",
+      "pl": "Usłyszałam, jak ktoś krzyknął."
+    },
+    {
+      "en": "Do you remember meeting her?",
+      "pl": "Pamiętasz, jak ją poznałaś?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Please stop to make that noise.",
+      "right": "Please stop making that noise.",
+      "why": "Chodzi o „przestań”, więc -ing."
+    },
+    {
+      "wrong": "She suggested to go home.",
+      "right": "She suggested going home.",
+      "why": "Po „suggest” nigdy nie ma „to”."
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "id": "preferences",
+  "section": "2.19",
+  "title": "Would rather, it’s time, had better",
+  "why": "Co wolisz, na co już pora i co lepiej zrobić.",
+  "pattern": "would rather + czasownik. would prefer to. it’s time + osoba + Past Simple. had better + czasownik",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Wolałabym",
+        "scene": "woliDom",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would rather",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "stay",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "at home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wolałabym zostać w domu.",
+        "caption": "Po „would rather” czasownik bez „to”. To samo: would prefer to stay."
+      },
+      {
+        "title": "Już najwyższy czas",
+        "scene": "czasSpac",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s high time",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "to bed.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Najwyższy czas, żebyś poszedł spać.",
+        "caption": "Forma przeszła, choć chodzi o teraz."
+      },
+      {
+        "title": "Lepiej zrób",
+        "scene": "wezKurtke",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had better",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "take",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a jacket.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Lepiej weź kurtkę.",
+        "caption": "Rada z lekkim ostrzeżeniem. Skrót: you’d better."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Gdy chodzi o kogoś innego",
+    "steps": [
+      {
+        "title": "Would rather + osoba",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would rather",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "you",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "came",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "at six.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wolałabym, żebyś przyszła o szóstej.",
+        "caption": "Po osobie Past Simple."
+      },
+      {
+        "title": "Would prefer + osoba",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would prefer",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "you",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "to come",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "at six.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wolałabym, żebyś przyszła o szóstej.",
+        "caption": "Po osobie „to”. Znaczenie to samo."
+      },
+      {
+        "title": "It’s time to",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s time",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "to go.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Czas iść.",
+        "caption": "Bez osoby: to + czasownik. Można też: It’s time for us to go."
+      },
+      {
+        "title": "Przeczenia",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had better not",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "late.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Lepiej się nie spóźnij.",
+        "caption": "„Not” stoi tuż przed czasownikiem: I’d rather not talk about it."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Wolę A niż B",
+      "items": [
+        {
+          "label": "Różne przyimki",
+          "words": [
+            {
+              "en": "I prefer tea to coffee.",
+              "pl": "wolę herbatę od kawy"
+            },
+            {
+              "en": "I’d rather walk than drive.",
+              "pl": "wolę iść niż jechać"
+            },
+            {
+              "en": "I’d prefer to walk rather than drive.",
+              "pl": "wolałabym iść niż jechać"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Co stoi po czym?",
+      "items": [
+        {
+          "label": "Bez „to”",
+          "words": [
+            "would rather go",
+            "would sooner go",
+            "had better go"
+          ]
+        },
+        {
+          "label": "Z „to”",
+          "words": [
+            "would prefer to go",
+            "it’s time to go"
+          ]
+        },
+        {
+          "label": "Osoba i Past Simple",
+          "words": [
+            "I’d rather you went",
+            "it’s time you went"
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I’d rather not.",
+          "pl": "Wolałabym nie.",
+          "example": "Do you want to go out? I’d rather not."
+        },
+        {
+          "en": "I’d rather you didn’t.",
+          "pl": "Wolałabym, żebyś tego nie robił.",
+          "example": "Can I open the window? I’d rather you didn’t."
+        },
+        {
+          "en": "It’s about time!",
+          "pl": "No, najwyższy czas!",
+          "example": "The bus is here. It’s about time!"
+        },
+        {
+          "en": "We’d better go.",
+          "pl": "Lepiej już chodźmy.",
+          "example": "It’s getting dark. We’d better go."
+        },
+        {
+          "en": "It’s time for…",
+          "pl": "Czas na…",
+          "example": "It’s time for lunch."
+        },
+        {
+          "en": "I’d prefer something else.",
+          "pl": "Wolałabym coś innego.",
+          "example": "Fish again? I’d prefer something else."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i na ustnej",
+      "items": [
+        {
+          "en": "I would prefer the first option because…",
+          "pl": "Wolałabym pierwszą opcję, bo…",
+          "example": "I would prefer the first option because it is cheaper."
+        },
+        {
+          "en": "It is high time we…",
+          "pl": "Najwyższy czas, żebyśmy…",
+          "example": "It is high time we protected our planet."
+        },
+        {
+          "en": "Many people would rather… than…",
+          "pl": "Wielu ludzi woli… niż…",
+          "example": "Many people would rather drive than walk."
+        },
+        {
+          "en": "Young people prefer… to…",
+          "pl": "Młodzi wolą… od…",
+          "example": "Young people prefer texting to calling."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I’d rather have tea than coffee.",
+      "pl": "Wolę herbatę niż kawę."
+    },
+    {
+      "en": "It’s time we left.",
+      "pl": "Czas, żebyśmy wyszli."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You’d better to go.",
+      "right": "You’d better go.",
+      "why": "Po „had better” nie ma „to”."
+    },
+    {
+      "wrong": "It’s high time you clean your room.",
+      "right": "It’s high time you cleaned your room.",
+      "why": "Po „it’s high time” i osobie Past Simple."
+    }
+  ]
+}

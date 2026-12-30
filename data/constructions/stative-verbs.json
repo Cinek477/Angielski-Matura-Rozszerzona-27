@@ -1,0 +1,368 @@
+{
+  "id": "stative-verbs",
+  "section": "2.1",
+  "title": "Czasowniki statyczne",
+  "why": "Know, want, believe czy like opisują stan, a nie czynność, więc zostają w Simple, nawet gdy mówisz o „teraz”.",
+  "pattern": "osoba + know / want / like / believe / understand",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "knowing",
+            "role": "verb",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "the answer.",
+            "role": "rest"
+          }
+        ],
+        "caption": "Kusi, żeby użyć Continuous, bo mówisz o „teraz”. Ale wiedzy się nie wykonuje, ją się ma.",
+        "title": "Pułapka",
+        "pl": ""
+      },
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the answer.",
+            "role": "rest"
+          }
+        ],
+        "caption": "„Know” to stan, więc zostaje Simple, nawet gdy chodzi o tę chwilę.",
+        "title": "Stan",
+        "pl": "Znam odpowiedź."
+      },
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "think",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it’s a good idea.",
+            "role": "rest"
+          }
+        ],
+        "caption": "Niektóre czasowniki mają dwa znaczenia. „Think” jako opinia to stan: uważam, że…",
+        "title": "Think: opinia",
+        "pl": "Uważam, że to dobry pomysł."
+      },
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "thinking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "about the exam.",
+            "role": "rest"
+          }
+        ],
+        "caption": "„Think” jako rozmyślanie to czynność, więc tu Continuous jest poprawny.",
+        "title": "Think: rozmyślanie",
+        "pl": "Myślę o egzaminie."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "en": "Do you understand the question?",
+      "pl": "Rozumiesz to pytanie?"
+    },
+    {
+      "en": "This soup tastes delicious.",
+      "pl": "Ta zupa smakuje pysznie."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I’m not believing you.",
+      "right": "I don’t believe you.",
+      "why": "„Believe” to stan, a nie czynność."
+    },
+    {
+      "wrong": "I’m needing a break.",
+      "right": "I need a break.",
+      "why": "„Need” to stan, nawet jeśli potrzebujesz przerwy właśnie teraz."
+    }
+  ],
+  "boxes": [
+    {
+      "title": "Które to czasowniki?",
+      "items": [
+        {
+          "label": "Uczucia",
+          "words": [
+            {
+              "en": "like",
+              "pl": "lubić"
+            },
+            {
+              "en": "love",
+              "pl": "kochać, uwielbiać"
+            },
+            {
+              "en": "hate",
+              "pl": "nie cierpieć"
+            }
+          ]
+        },
+        {
+          "label": "Posiadanie",
+          "words": [
+            {
+              "en": "have",
+              "pl": "mieć"
+            },
+            {
+              "en": "own",
+              "pl": "posiadać"
+            },
+            {
+              "en": "belong",
+              "pl": "należeć"
+            }
+          ]
+        },
+        {
+          "label": "Zmysły",
+          "words": [
+            {
+              "en": "hear",
+              "pl": "słyszeć"
+            },
+            {
+              "en": "see",
+              "pl": "widzieć"
+            },
+            {
+              "en": "smell",
+              "pl": "pachnieć"
+            },
+            {
+              "en": "taste",
+              "pl": "smakować"
+            }
+          ]
+        },
+        {
+          "label": "Myślenie",
+          "words": [
+            {
+              "en": "know",
+              "pl": "wiedzieć, znać"
+            },
+            {
+              "en": "believe",
+              "pl": "wierzyć, sądzić"
+            },
+            {
+              "en": "understand",
+              "pl": "rozumieć"
+            },
+            {
+              "en": "remember",
+              "pl": "pamiętać"
+            },
+            {
+              "en": "seem",
+              "pl": "wydawać się"
+            }
+          ]
+        },
+        {
+          "label": "Chęci i potrzeby",
+          "words": [
+            {
+              "en": "want",
+              "pl": "chcieć"
+            },
+            {
+              "en": "need",
+              "pl": "potrzebować"
+            },
+            {
+              "en": "prefer",
+              "pl": "woleć"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "verb": "have",
+      "state": {
+        "pl": "mieć, posiadać",
+        "en": "They have a big garden."
+      },
+      "action": {
+        "pl": "jeść, brać, urządzać",
+        "en": "They’re having a picnic."
+      }
+    },
+    {
+      "verb": "think",
+      "state": {
+        "pl": "uważać",
+        "en": "I think it’s too expensive."
+      },
+      "action": {
+        "pl": "zastanawiać się",
+        "en": "I’m thinking about changing schools."
+      }
+    },
+    {
+      "verb": "smell",
+      "state": {
+        "pl": "pachnieć",
+        "en": "Your jacket smells of smoke."
+      },
+      "action": {
+        "pl": "wąchać",
+        "en": "Why are you smelling the milk?"
+      }
+    },
+    {
+      "verb": "taste",
+      "state": {
+        "pl": "smakować",
+        "en": "The sauce tastes salty."
+      },
+      "action": {
+        "pl": "próbować",
+        "en": "The chef is tasting the sauce."
+      }
+    },
+    {
+      "verb": "see",
+      "state": {
+        "pl": "widzieć",
+        "en": "Do you see that light?"
+      },
+      "action": {
+        "pl": "spotykać się",
+        "en": "She’s seeing a client at noon."
+      }
+    },
+    {
+      "verb": "look",
+      "state": {
+        "pl": "wyglądać",
+        "en": "You look worried."
+      },
+      "action": {
+        "pl": "patrzeć",
+        "en": "What are you looking at?"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I see what you mean.",
+          "pl": "Rozumiem, o co ci chodzi.",
+          "example": "I see what you mean, but I don’t agree."
+        },
+        {
+          "en": "That sounds great.",
+          "pl": "Brzmi świetnie.",
+          "example": "Pizza tonight? That sounds great."
+        },
+        {
+          "en": "It looks like…",
+          "pl": "Wygląda na to, że…",
+          "example": "It looks like it’s going to rain."
+        },
+        {
+          "en": "I have no idea.",
+          "pl": "Nie mam pojęcia.",
+          "example": "I have no idea where my phone is."
+        },
+        {
+          "en": "I don’t feel like…",
+          "pl": "Nie mam ochoty na…",
+          "example": "I don’t feel like going out tonight."
+        },
+        {
+          "en": "It belongs to…",
+          "pl": "To należy do…",
+          "example": "This bike belongs to my cousin."
+        }
+      ]
+    },
+    {
+      "label": "Własna opinia",
+      "items": [
+        {
+          "en": "I strongly believe that…",
+          "pl": "Jestem głęboko przekonana, że…",
+          "example": "I strongly believe that schools should start later."
+        },
+        {
+          "en": "It seems to me that…",
+          "pl": "Wydaje mi się, że…",
+          "example": "It seems to me that people read less these days."
+        },
+        {
+          "en": "I don’t think (that)…",
+          "pl": "Nie sądzę, żeby…",
+          "example": "I don’t think it’s a good idea."
+        },
+        {
+          "en": "I prefer … to …",
+          "pl": "Wolę … niż …",
+          "example": "I prefer trains to buses."
+        }
+      ]
+    }
+  ]
+}

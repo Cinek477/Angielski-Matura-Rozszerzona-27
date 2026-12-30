@@ -1,0 +1,411 @@
+{
+  "id": "be-going-to",
+  "section": "2.4",
+  "title": "Be going to",
+  "why": "Plan lub zamiar, który już masz, albo coś, co zaraz się stanie, bo widać znaki.",
+  "pattern": "am / is / are + going to + czasownik",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Plan albo zamiar",
+        "scene": "gitara",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is going to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "learn",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to play the guitar.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zamierza nauczyć się grać na gitarze.",
+        "caption": "Postanowiła wcześniej, choć nic nie musi być jeszcze umówione."
+      },
+      {
+        "title": "Widać, co się stanie",
+        "scene": "chmury",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Look at those clouds!",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is going to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "rain.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Spójrz na te chmury! Będzie padać.",
+        "caption": "Przewidujesz na podstawie tego, co widzisz teraz."
+      },
+      {
+        "title": "Za sekundę",
+        "scene": "wazon",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Watch out!",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "The vase",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is going to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "fall!",
+            "role": "verb"
+          }
+        ],
+        "pl": "Uważaj! Wazon zaraz spadnie!",
+        "caption": "Dowód masz przed oczami, więc nie „will”."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "is going to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "travel.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "isn’t going to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "travel.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Is",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "going to",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "travel?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "W mowie często usłyszysz „gonna”, ale w wypracowaniu pisz „going to”.",
+  "extra": {
+    "title": "Cztery sposoby na przyszłość",
+    "steps": [
+      {
+        "title": "Zamiar",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am going to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "visit",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Rome one day.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zamierzam kiedyś pojechać do Rzymu.",
+        "caption": "Postanowione, ale bez szczegółów."
+      },
+      {
+        "title": "Umówione",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "visiting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Ola",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Friday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W piątek odwiedzam Olę.",
+        "caption": "Dzień ustalony z drugą osobą: Present Continuous."
+      },
+      {
+        "title": "Rozkład",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My train",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "leaves",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "at six.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Mój pociąg odjeżdża o szóstej.",
+        "caption": "Ustala to rozkład, a nie ty: Present Simple."
+      },
+      {
+        "title": "Decyzja teraz",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s late.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "call",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "a taxi.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest późno. Zadzwonię po taksówkę.",
+        "caption": "Postanawiasz w tej chwili: will."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które często stoją obok",
+      "items": [
+        {
+          "label": "Kiedy",
+          "words": [
+            {
+              "en": "this weekend",
+              "pl": "w ten weekend"
+            },
+            {
+              "en": "this summer",
+              "pl": "tego lata"
+            },
+            {
+              "en": "next year",
+              "pl": "w przyszłym roku"
+            },
+            {
+              "en": "when I grow up",
+              "pl": "gdy dorosnę"
+            }
+          ]
+        },
+        {
+          "label": "Znaki, że coś się stanie",
+          "words": [
+            {
+              "en": "Look!",
+              "pl": "Spójrz!"
+            },
+            {
+              "en": "Watch out!",
+              "pl": "Uważaj!"
+            },
+            {
+              "en": "Be careful!",
+              "pl": "Ostrożnie!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What are you going to do?",
+          "pl": "Co zamierzasz zrobić?",
+          "example": "You’ve lost your passport? What are you going to do?"
+        },
+        {
+          "en": "I’m going to give it a try.",
+          "pl": "Spróbuję tego.",
+          "example": "I’ve never skied before, but I’m going to give it a try."
+        },
+        {
+          "en": "I’m not going to lie, …",
+          "pl": "Nie będę kłamać, …",
+          "example": "I’m not going to lie, the test was hard."
+        },
+        {
+          "en": "It’s going to be fine.",
+          "pl": "Będzie dobrze.",
+          "example": "Don’t worry. It’s going to be fine."
+        },
+        {
+          "en": "You’re going to love it!",
+          "pl": "Spodoba ci się!",
+          "example": "Have you seen this film? You’re going to love it!"
+        },
+        {
+          "en": "Are you going to…?",
+          "pl": "Zamierzasz…?",
+          "example": "Are you going to eat that?"
+        }
+      ]
+    },
+    {
+      "label": "Plany na ustnej i w liście",
+      "items": [
+        {
+          "en": "I’m going to study…",
+          "pl": "Zamierzam studiować…",
+          "example": "I’m going to study medicine in Gdańsk."
+        },
+        {
+          "en": "After my exams, I’m going to…",
+          "pl": "Po egzaminach zamierzam…",
+          "example": "After my exams, I’m going to travel around Europe."
+        },
+        {
+          "en": "I’ve decided that I’m going to…",
+          "pl": "Postanowiłam, że…",
+          "example": "I’ve decided that I’m going to learn Spanish."
+        },
+        {
+          "en": "I’m planning to…",
+          "pl": "Planuję…",
+          "example": "I’m planning to find a summer job."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "We aren’t going to do anything special.",
+      "pl": "Nie zamierzamy robić nic szczególnego."
+    },
+    {
+      "en": "Are they going to sell the house?",
+      "pl": "Czy oni zamierzają sprzedać dom?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I going to visit my aunt.",
+      "right": "I’m going to visit my aunt.",
+      "why": "Bez am, is, are zdanie jest niepełne."
+    },
+    {
+      "wrong": "She is going to cooking.",
+      "right": "She is going to cook.",
+      "why": "Po „going to” stoi forma podstawowa."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "tables-passive",
+  "section": "2.25",
+  "title": "Strona bierna",
+  "why": "Jedno zdanie we wszystkich czasach. „Be” idzie do danego czasu, a III forma się nie zmienia.",
+  "pattern": "be w odpowiednim czasie + III forma",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Teraz, zwykle",
+        "scene": "nozChleb",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Bread",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "cut",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "with a knife.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Chleb kroi się nożem.",
+        "caption": "Present Simple: is albo are + III forma."
+      },
+      {
+        "title": "Dawniej",
+        "scene": "piesCiasto",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The cake",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "eaten",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "by",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the dog.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ciasto zostało zjedzone przez psa.",
+        "caption": "Past Simple: was albo were. „By” mówi, kto to zrobił."
+      },
+      {
+        "title": "Skutek dziś",
+        "scene": "mglaLot",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The flight",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "has been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "delayed.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Lot został opóźniony.",
+        "caption": "Present Perfect: has been albo have been."
+      }
+    ]
+  },
+  "tables": [
+    {
+      "title": "Czynna i bierna we wszystkich czasach",
+      "head": [
+        "Czas",
+        "Ktoś to robi",
+        "Coś jest robione"
+      ],
+      "rows": [
+        [
+          "Present Simple",
+          "She *makes* it.",
+          "It *is made*."
+        ],
+        [
+          "Present Continuous",
+          "She *is making* it.",
+          "It *is being made*."
+        ],
+        [
+          "Past Simple",
+          "She *made* it.",
+          "It *was made*."
+        ],
+        [
+          "Past Continuous",
+          "She *was making* it.",
+          "It *was being made*."
+        ],
+        [
+          "Present Perfect",
+          "She *has made* it.",
+          "It *has been made*."
+        ],
+        [
+          "Past Perfect",
+          "She *had made* it.",
+          "It *had been made*."
+        ],
+        [
+          "Future Simple",
+          "She *will make* it.",
+          "It *will be made*."
+        ],
+        [
+          "Future Perfect",
+          "She *will have made* it.",
+          "It *will have been made*."
+        ],
+        [
+          "Be going to",
+          "She *is going to make* it.",
+          "It *is going to be made*."
+        ],
+        [
+          "Can, must, should",
+          "She *can make* it.",
+          "It *can be made*."
+        ]
+      ],
+      "look": "zmiana",
+      "link": "2.10/passive-voice"
+    },
+    {
+      "title": "Pytania i przeczenia",
+      "head": [
+        "Czas",
+        "Pytanie",
+        "Przeczenie"
+      ],
+      "rows": [
+        [
+          "Present Simple",
+          "*Is* it made here?",
+          "It *isn’t* made here."
+        ],
+        [
+          "Past Simple",
+          "*Was* it made here?",
+          "It *wasn’t* made here."
+        ],
+        [
+          "Present Perfect",
+          "*Has* it *been* made?",
+          "It *hasn’t been* made."
+        ],
+        [
+          "Future Simple",
+          "*Will* it *be* made?",
+          "It *won’t be* made."
+        ],
+        [
+          "Can, must, should",
+          "*Can* it *be* made?",
+          "It *can’t be* made."
+        ]
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "title": "Zapamiętaj",
+      "items": [
+        {
+          "label": "Trzy małe słowa",
+          "words": [
+            {
+              "en": "be",
+              "pl": "po will, can, must, be going to"
+            },
+            {
+              "en": "being",
+              "pl": "w czasach Continuous"
+            },
+            {
+              "en": "been",
+              "pl": "w czasach Perfect"
+            }
+          ]
+        },
+        {
+          "label": "By czy with?",
+          "words": [
+            {
+              "en": "by a famous chef",
+              "pl": "przez kogo"
+            },
+            {
+              "en": "with a knife",
+              "pl": "czym"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "The bridge is being repaired.",
+      "pl": "Most jest właśnie naprawiany."
+    },
+    {
+      "en": "The results will be announced on Monday.",
+      "pl": "Wyniki zostaną ogłoszone w poniedziałek."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The window was broke.",
+      "right": "The window was broken.",
+      "why": "Zawsze III forma."
+    },
+    {
+      "wrong": "It must done today.",
+      "right": "It must be done today.",
+      "why": "Po „must” potrzebne jest „be”."
+    }
+  ]
+}

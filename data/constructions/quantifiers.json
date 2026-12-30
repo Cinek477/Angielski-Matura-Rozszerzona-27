@@ -1,0 +1,424 @@
+{
+  "id": "quantifiers",
+  "section": "2.7-2.8",
+  "title": "Określenia ilości",
+  "why": "Dużo, mało, trochę, oba, żaden. Wybór zależy od tego, czy coś da się policzyć.",
+  "pattern": "policzalne: many, a few, few. Niepoliczalne: much, a little, little. Oba rodzaje: a lot of, some, any",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Trochę: niepoliczalne",
+        "scene": "sok",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There’s",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "a little",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "juice",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "left.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zostało trochę soku.",
+        "caption": "Soku się nie liczy, więc „a little”."
+      },
+      {
+        "title": "Kilka: policzalne",
+        "scene": "jablka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There are",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "a few",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "apples",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "left.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zostało kilka jabłek.",
+        "caption": "Jabłka można policzyć, więc „a few”."
+      },
+      {
+        "title": "Żaden z dwóch",
+        "scene": "koszule",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Neither of",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "these shirts",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "fits",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Żadna z tych dwóch koszul na niego nie pasuje.",
+        "caption": "Dwie rzeczy: both (obie), either (którakolwiek), neither (żadna). Więcej niż dwie: none."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Little czy a little? Few czy a few?",
+    "steps": [
+      {
+        "title": "A little: trochę jest",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "have",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "a little",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "time. Let’s talk.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mam trochę czasu. Porozmawiajmy.",
+        "caption": "Wystarczy, brzmi pozytywnie."
+      },
+      {
+        "title": "Little: za mało",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "have",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "little",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "time. I must run.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mam mało czasu. Muszę lecieć.",
+        "caption": "Prawie wcale, brzmi negatywnie."
+      },
+      {
+        "title": "A few: kilka jest",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "has",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "a few",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "good friends.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ma kilku dobrych przyjaciół.",
+        "caption": "Kilku wystarcza."
+      },
+      {
+        "title": "Few: za mało",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Few",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "people",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "came",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to the party.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Niewielu ludzi przyszło na imprezę.",
+        "caption": "Mniej, niż się spodziewano."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Z czym łączyć?",
+      "items": [
+        {
+          "label": "Policzalne",
+          "words": [
+            {
+              "en": "many",
+              "pl": "dużo"
+            },
+            {
+              "en": "a few",
+              "pl": "kilka"
+            },
+            {
+              "en": "few",
+              "pl": "niewiele"
+            },
+            {
+              "en": "several",
+              "pl": "kilka, parę"
+            },
+            {
+              "en": "a number of",
+              "pl": "pewna liczba"
+            }
+          ]
+        },
+        {
+          "label": "Niepoliczalne",
+          "words": [
+            {
+              "en": "much",
+              "pl": "dużo"
+            },
+            {
+              "en": "a little",
+              "pl": "trochę"
+            },
+            {
+              "en": "little",
+              "pl": "mało"
+            },
+            {
+              "en": "a great deal of",
+              "pl": "bardzo dużo"
+            },
+            {
+              "en": "an amount of",
+              "pl": "ilość"
+            }
+          ]
+        },
+        {
+          "label": "Jedne i drugie",
+          "words": [
+            {
+              "en": "a lot of",
+              "pl": "dużo"
+            },
+            {
+              "en": "plenty of",
+              "pl": "pod dostatkiem"
+            },
+            {
+              "en": "some",
+              "pl": "trochę, kilka"
+            },
+            {
+              "en": "any",
+              "pl": "jakieś, żadne"
+            },
+            {
+              "en": "most",
+              "pl": "większość"
+            },
+            {
+              "en": "all",
+              "pl": "wszystkie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dwa czy więcej?",
+      "items": [
+        {
+          "label": "Dwoje, dwie rzeczy",
+          "words": [
+            {
+              "en": "both of them",
+              "pl": "oboje, obie"
+            },
+            {
+              "en": "either of them",
+              "pl": "którekolwiek z dwojga"
+            },
+            {
+              "en": "neither of them",
+              "pl": "żadne z dwojga"
+            }
+          ]
+        },
+        {
+          "label": "Więcej",
+          "words": [
+            {
+              "en": "all of them",
+              "pl": "wszyscy"
+            },
+            {
+              "en": "none of them",
+              "pl": "nikt z nich, żaden"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "a lot of fun",
+          "pl": "świetna zabawa",
+          "example": "The party was a lot of fun."
+        },
+        {
+          "en": "There’s plenty of time.",
+          "pl": "Jest mnóstwo czasu.",
+          "example": "Don’t rush. There’s plenty of time."
+        },
+        {
+          "en": "Just a little, please.",
+          "pl": "Tylko odrobinę, proszę.",
+          "example": "More sauce? Just a little, please."
+        },
+        {
+          "en": "quite a few",
+          "pl": "całkiem sporo",
+          "example": "I’ve been there quite a few times."
+        },
+        {
+          "en": "Either is fine.",
+          "pl": "Wszystko jedno które (z dwóch).",
+          "example": "Tea or coffee? Either is fine."
+        },
+        {
+          "en": "Me neither.",
+          "pl": "Ja też nie.",
+          "example": "I don’t like horror films. Me neither."
+        },
+        {
+          "en": "None of your business!",
+          "pl": "Nie twoja sprawa!",
+          "example": "How much do I earn? None of your business!"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Most people think that…",
+          "pl": "Większość ludzi uważa, że…",
+          "example": "Most people think that health is important."
+        },
+        {
+          "en": "Too many people…",
+          "pl": "Zbyt wielu ludzi…",
+          "example": "Too many people drive to work."
+        },
+        {
+          "en": "There are a number of reasons why…",
+          "pl": "Jest wiele powodów, dla których…",
+          "example": "There are a number of reasons why people move abroad."
+        },
+        {
+          "en": "Fewer and fewer people…",
+          "pl": "Coraz mniej ludzi…",
+          "example": "Fewer and fewer people read newspapers."
+        },
+        {
+          "en": "Both solutions have…",
+          "pl": "Oba rozwiązania mają…",
+          "example": "Both solutions have their advantages."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "How much sugar do you take?",
+      "pl": "Ile słodzisz?"
+    },
+    {
+      "en": "None of the students were late.",
+      "pl": "Żaden z uczniów się nie spóźnił."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "There are too much cars.",
+      "right": "There are too many cars.",
+      "why": "Samochody można policzyć, więc „many”."
+    },
+    {
+      "wrong": "Most of people like music.",
+      "right": "Most people like music.",
+      "why": "„Most of” tylko z „the”, „my”, „them”: most of my friends."
+    }
+  ]
+}

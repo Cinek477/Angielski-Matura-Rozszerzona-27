@@ -1,0 +1,322 @@
+{
+  "id": "there-is",
+  "section": "2.24",
+  "title": "There is, there are",
+  "why": "Mówisz, że coś gdzieś jest albo że coś się wydarzy.",
+  "pattern": "there is + jeden / niepoliczalne. there are + kilka. was / were, have been, will be, is going to be",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Jest jeden",
+        "scene": "kotNaDachu",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "There",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a cat on the roof.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Na dachu jest kot.",
+        "caption": "Po polsku zaczynasz od miejsca, a po angielsku od „there is”."
+      },
+      {
+        "title": "Jest kilka",
+        "scene": "trzyPtaki",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "There",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "three birds on the wire.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Na drucie są trzy ptaki.",
+        "caption": "Liczba mnoga: are."
+      },
+      {
+        "title": "Inne czasy",
+        "scene": "burzaIdzie",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "There",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is going to be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a storm.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Będzie burza.",
+        "caption": "Zmienia się tylko „be”: there was, there have been, there will be."
+      }
+    ]
+  },
+  "extra": {
+    "title": "There czy it?",
+    "steps": [
+      {
+        "title": "There: coś istnieje",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "There",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a new café in town.",
+            "role": "rest"
+          }
+        ],
+        "pl": "W mieście jest nowa kawiarnia.",
+        "caption": "Mówisz o niej pierwszy raz."
+      },
+      {
+        "title": "It: już wiadomo co",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "very nice.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest bardzo miła.",
+        "caption": "Teraz opisujesz tę kawiarnię."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a problem with my phone.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Jest jakiś problem: There’s a problem."
+      },
+      {
+        "title": "Dwie rzeczy po kolei",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "There",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a bed and two chairs.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest łóżko i dwa krzesła.",
+        "caption": "Decyduje pierwsza rzecz na liście: a bed, więc is."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Wszystkie czasy",
+      "items": [
+        {
+          "label": "There + be",
+          "words": [
+            {
+              "en": "there is, there are",
+              "pl": "jest, są"
+            },
+            {
+              "en": "there was, there were",
+              "pl": "był, były"
+            },
+            {
+              "en": "there has been, there have been",
+              "pl": "było (do teraz)"
+            },
+            {
+              "en": "there will be",
+              "pl": "będzie"
+            },
+            {
+              "en": "there is going to be",
+              "pl": "będzie (widać, że nadchodzi)"
+            },
+            {
+              "en": "there could be",
+              "pl": "może być"
+            },
+            {
+              "en": "there must be",
+              "pl": "musi być"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ze znaczeniem „nie ma”",
+      "items": [
+        {
+          "label": "Dwa sposoby",
+          "words": [
+            {
+              "en": "There isn’t any milk.",
+              "pl": "Nie ma mleka."
+            },
+            {
+              "en": "There’s no milk.",
+              "pl": "Nie ma mleka."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Wyrażenia z there",
+      "items": [
+        {
+          "en": "There’s no point in waiting.",
+          "pl": "Nie ma sensu czekać.",
+          "example": "He isn’t coming. There’s no point in waiting."
+        },
+        {
+          "en": "There’s no doubt that…",
+          "pl": "Nie ma wątpliwości, że…",
+          "example": "There’s no doubt that she will win."
+        },
+        {
+          "en": "There’s no chance of winning.",
+          "pl": "Nie ma szans na wygraną.",
+          "example": "They’re too good. There’s no chance of winning."
+        },
+        {
+          "en": "There’s little hope of…",
+          "pl": "Jest mała nadzieja na…",
+          "example": "There’s little hope of finding the dog."
+        },
+        {
+          "en": "There are bound to be…",
+          "pl": "Na pewno będą…",
+          "example": "There are bound to be problems."
+        },
+        {
+          "en": "There’s no need to…",
+          "pl": "Nie ma potrzeby…",
+          "example": "There’s no need to shout."
+        },
+        {
+          "en": "There you are!",
+          "pl": "Tu jesteś!",
+          "example": "There you are! I’ve been looking for you."
+        }
+      ]
+    },
+    {
+      "label": "Opis ilustracji i list",
+      "items": [
+        {
+          "en": "There is a woman who…",
+          "pl": "Jest tam kobieta, która…",
+          "example": "There is a woman who is holding a baby."
+        },
+        {
+          "en": "There are some people in the background.",
+          "pl": "W tle jest kilka osób.",
+          "example": "There are some people in the background."
+        },
+        {
+          "en": "There seems to be…",
+          "pl": "Wydaje się, że jest…",
+          "example": "There seems to be a problem with my order."
+        },
+        {
+          "en": "There are many reasons why…",
+          "pl": "Jest wiele powodów, dla których…",
+          "example": "There are many reasons why people move."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "There were a lot of people there.",
+      "pl": "Było tam dużo ludzi."
+    },
+    {
+      "en": "Is there a bank near here?",
+      "pl": "Czy jest tu w pobliżu bank?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It is a spider in my room!",
+      "right": "There is a spider in my room!",
+      "why": "Coś gdzieś jest: there is."
+    },
+    {
+      "wrong": "There is many cars.",
+      "right": "There are many cars.",
+      "why": "Kilka rzeczy: there are."
+    }
+  ]
+}

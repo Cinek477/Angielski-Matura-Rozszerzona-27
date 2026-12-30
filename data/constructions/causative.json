@@ -1,0 +1,424 @@
+{
+  "id": "causative",
+  "section": "2.10",
+  "title": "Have something done",
+  "why": "Ktoś robi coś dla ciebie, zwykle fachowiec. Nie robisz tego sama.",
+  "pattern": "have / get + rzecz + III forma",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "U fryzjera",
+        "scene": "fryzjer",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is having",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "her hair",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "cut.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Jest u fryzjera (ktoś obcina jej włosy).",
+        "caption": "Sama nie obcina. Po „have” najpierw rzecz, potem III forma."
+      },
+      {
+        "title": "U mechanika",
+        "scene": "mechanik",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "his car",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "repaired.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Oddał samochód do naprawy.",
+        "caption": "Naprawił go mechanik. Czas pokazuje „have”."
+      },
+      {
+        "title": "Zamówiona usługa",
+        "scene": "malarzPokoj",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is having",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "her room",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "painted.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Ma malowany pokój.",
+        "caption": "Ona odpoczywa, maluje fachowiec."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "I",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "have",
+          "role": "auxiliary"
+        },
+        {
+          "id": "r",
+          "text": "my car",
+          "role": "rest"
+        },
+        {
+          "id": "v",
+          "text": "washed.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "I",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "don’t have",
+          "role": "auxiliary"
+        },
+        {
+          "id": "r",
+          "text": "my car",
+          "role": "rest"
+        },
+        {
+          "id": "v",
+          "text": "washed.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Do",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "you",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "have",
+          "role": "auxiliary"
+        },
+        {
+          "id": "r",
+          "text": "your car",
+          "role": "rest"
+        },
+        {
+          "id": "v",
+          "text": "washed?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "„Have” jest tu zwykłym czasownikiem, więc w pytaniach i przeczeniach potrzebuje „do” lub „did”.",
+  "extra": {
+    "title": "Kto to zrobił?",
+    "steps": [
+      {
+        "title": "Sama",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "cut",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my hair.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Obcięłam włosy (sama).",
+        "caption": "Zwykłe zdanie: robisz to własnoręcznie."
+      },
+      {
+        "title": "Fryzjer",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "my hair",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "cut.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Obcięłam włosy (u fryzjera).",
+        "caption": "Po polsku brzmi tak samo, po angielsku nie."
+      },
+      {
+        "title": "Mniej formalnie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am going to get",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "my hair",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "cut.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Idę obciąć włosy.",
+        "caption": "Zamiast „have” w rozmowie często „get”."
+      },
+      {
+        "title": "Przykre zdarzenie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "r",
+            "text": "his phone",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "stolen.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Ukradziono mu telefon.",
+        "caption": "Tak samo mówimy o czymś, co się komuś przytrafiło."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Co zwykle robi za nas ktoś inny",
+      "items": [
+        {
+          "label": "Uroda i zdrowie",
+          "words": [
+            {
+              "en": "have your hair cut",
+              "pl": "obciąć włosy"
+            },
+            {
+              "en": "have your hair dyed",
+              "pl": "ufarbować włosy"
+            },
+            {
+              "en": "have your teeth checked",
+              "pl": "sprawdzić zęby"
+            },
+            {
+              "en": "have your eyes tested",
+              "pl": "zbadać wzrok"
+            },
+            {
+              "en": "have your photo taken",
+              "pl": "zrobić sobie zdjęcie"
+            }
+          ]
+        },
+        {
+          "label": "Dom i samochód",
+          "words": [
+            {
+              "en": "have your car serviced",
+              "pl": "zrobić przegląd auta"
+            },
+            {
+              "en": "have the flat painted",
+              "pl": "odmalować mieszkanie"
+            },
+            {
+              "en": "have a pizza delivered",
+              "pl": "zamówić pizzę do domu"
+            },
+            {
+              "en": "have a dress made",
+              "pl": "uszyć sukienkę"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Where do you have your hair cut?",
+          "pl": "Gdzie obcinasz włosy?",
+          "example": "I love your haircut! Where do you have your hair cut?"
+        },
+        {
+          "en": "I need to get it fixed.",
+          "pl": "Muszę to oddać do naprawy.",
+          "example": "My phone is broken. I need to get it fixed."
+        },
+        {
+          "en": "I’m having it repaired.",
+          "pl": "Jest w naprawie.",
+          "example": "Where’s your bike? I’m having it repaired."
+        },
+        {
+          "en": "You should have it checked.",
+          "pl": "Powinnaś to sprawdzić u specjalisty.",
+          "example": "Your tooth hurts? You should have it checked."
+        },
+        {
+          "en": "We had it delivered.",
+          "pl": "Zamówiliśmy z dostawą.",
+          "example": "How did you bring the sofa home? We had it delivered."
+        },
+        {
+          "en": "I had my bag stolen.",
+          "pl": "Ukradziono mi torebkę.",
+          "example": "I had my bag stolen on the train."
+        }
+      ]
+    },
+    {
+      "label": "W parafrazach i liście",
+      "items": [
+        {
+          "en": "I would like to have it replaced.",
+          "pl": "Chciałabym to wymienić.",
+          "example": "The phone is faulty. I would like to have it replaced."
+        },
+        {
+          "en": "The house needs to be repaired.",
+          "pl": "Dom wymaga naprawy.",
+          "example": "The house needs to be repaired before winter."
+        },
+        {
+          "en": "We have decided to have the room painted.",
+          "pl": "Postanowiliśmy odmalować pokój.",
+          "example": "We have decided to have the room painted in May."
+        },
+        {
+          "en": "It costs a lot to have … done",
+          "pl": "zlecenie … dużo kosztuje",
+          "example": "It costs a lot to have your car serviced."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Did you have your eyes tested?",
+      "pl": "Badałaś sobie wzrok?"
+    },
+    {
+      "en": "We’re going to have the roof repaired.",
+      "pl": "Zamierzamy oddać dach do naprawy."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I had cut my hair at the hairdresser’s.",
+      "right": "I had my hair cut at the hairdresser’s.",
+      "why": "Najpierw rzecz, potem III forma."
+    },
+    {
+      "wrong": "She had her car repair.",
+      "right": "She had her car repaired.",
+      "why": "Na końcu stoi III forma."
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "id": "present-continuous",
+  "section": "2.1",
+  "title": "Present Continuous",
+  "why": "To, co jest w trakcie: teraz, przez jakiś czas albo już umówione.",
+  "pattern": "am / is / are + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Właśnie teraz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "making",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "dinner",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "right now.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Właśnie robię kolację.",
+        "caption": "Zaczęło się i jeszcze trwa.",
+        "scene": "kolacja"
+      },
+      {
+        "title": "Tylko przez jakiś czas",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "staying",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "with a friend",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "this week.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W tym tygodniu mieszka u kolegi.",
+        "caption": "Zwykle mieszka gdzie indziej. To się niedługo skończy.",
+        "scene": "kanapa"
+      },
+      {
+        "title": "Coś się zmienia",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Flats",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "getting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "more and more expensive.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mieszkania robią się coraz droższe.",
+        "caption": "Zmiana już trwa i idzie dalej.",
+        "scene": "ceny"
+      },
+      {
+        "title": "Irytujący zwyczaj",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are",
+            "role": "auxiliary"
+          },
+          {
+            "id": "t",
+            "text": "always",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "taking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my charger!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ciągle zabierasz mi ładowarkę!",
+        "caption": "Zdarza się za często i Cię denerwuje. Tak samo działa „forever”.",
+        "scene": "ladowarka"
+      },
+      {
+        "title": "Umówione plany",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "meeting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Ola",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Friday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W piątek spotykamy się z Olą.",
+        "caption": "Przyszłość już ustalona: z kimś, na konkretny dzień.",
+        "scene": "spotkanie"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "He",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "is",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "He",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "isn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Is",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "he",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "waiting?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "I am, he / she / it is, you / we / they are. Bez „be” to zdanie jest niepełne.",
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Teraz",
+          "words": [
+            {
+              "en": "now",
+              "pl": "teraz"
+            },
+            {
+              "en": "right now",
+              "pl": "właśnie teraz"
+            },
+            {
+              "en": "at the moment",
+              "pl": "w tej chwili"
+            },
+            {
+              "en": "at present",
+              "pl": "obecnie"
+            },
+            {
+              "en": "currently",
+              "pl": "obecnie, aktualnie"
+            }
+          ]
+        },
+        {
+          "label": "Przez jakiś czas",
+          "words": [
+            {
+              "en": "today",
+              "pl": "dziś"
+            },
+            {
+              "en": "this week",
+              "pl": "w tym tygodniu"
+            },
+            {
+              "en": "this month",
+              "pl": "w tym miesiącu"
+            },
+            {
+              "en": "this winter",
+              "pl": "tej zimy"
+            },
+            {
+              "en": "these days",
+              "pl": "w dzisiejszych czasach"
+            },
+            {
+              "en": "nowadays",
+              "pl": "obecnie, dzisiaj"
+            },
+            {
+              "en": "for the time being",
+              "pl": "na razie, tymczasowo"
+            },
+            {
+              "en": "until Friday",
+              "pl": "do piątku"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pisownia -ing",
+      "items": [
+        {
+          "label": "Znika końcowe -e",
+          "words": [
+            "make → making",
+            "write → writing"
+          ]
+        },
+        {
+          "label": "Podwaja się litera",
+          "words": [
+            "run → running",
+            "sit → sitting",
+            "begin → beginning"
+          ],
+          "note": "Gdy akcent pada na ostatnią sylabę, a wyraz kończy się: spółgłoska, jedna samogłoska, spółgłoska."
+        },
+        {
+          "label": "-ie zmienia się w -y",
+          "words": [
+            "lie → lying",
+            "die → dying"
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "What are you doing tonight?",
+      "pl": "Co robisz dziś wieczorem?"
+    },
+    {
+      "en": "My English is getting better.",
+      "pl": "Mój angielski jest coraz lepszy."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Look! It snows.",
+      "right": "Look! It’s snowing.",
+      "why": "„Look!” pokazuje, że to dzieje się na Twoich oczach."
+    },
+    {
+      "wrong": "We going out tonight.",
+      "right": "We’re going out tonight.",
+      "why": "Samo -ing nie wystarczy, potrzebne jest „are”."
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What’s going on?",
+          "pl": "Co się dzieje?",
+          "example": "Why is everyone shouting? What’s going on?"
+        },
+        {
+          "en": "I’m running late.",
+          "pl": "Spóźnię się, mam opóźnienie.",
+          "example": "Sorry, I’m running late. Start without me."
+        },
+        {
+          "en": "I’m just looking.",
+          "pl": "Tylko się rozglądam (w sklepie).",
+          "example": "Can I help you? No, thanks, I’m just looking."
+        },
+        {
+          "en": "It’s getting late.",
+          "pl": "Robi się późno.",
+          "example": "It’s getting late. We should go home."
+        },
+        {
+          "en": "Are you kidding?",
+          "pl": "Żartujesz?",
+          "example": "Are you kidding? That’s brilliant news!"
+        },
+        {
+          "en": "I’m looking forward to…",
+          "pl": "Nie mogę się doczekać…",
+          "example": "I’m looking forward to seeing you."
+        },
+        {
+          "en": "I’m trying to…",
+          "pl": "Próbuję…",
+          "example": "I’m trying to eat less sugar."
+        }
+      ]
+    },
+    {
+      "label": "Opis ilustracji na ustnej",
+      "items": [
+        {
+          "en": "The picture shows … who is …",
+          "pl": "Ilustracja przedstawia …, który/która …",
+          "example": "The picture shows a woman who is buying vegetables."
+        },
+        {
+          "en": "In the background, … are …",
+          "pl": "W tle … (co robią)",
+          "example": "In the background, some people are waiting in a queue."
+        },
+        {
+          "en": "He seems to be …",
+          "pl": "Wygląda na to, że on …",
+          "example": "He seems to be waiting for someone."
+        },
+        {
+          "en": "They are probably …",
+          "pl": "Prawdopodobnie …",
+          "example": "They are probably celebrating a birthday."
+        }
+      ]
+    },
+    {
+      "label": "O zmianach w wypracowaniu",
+      "items": [
+        {
+          "en": "is becoming more and more popular",
+          "pl": "staje się coraz popularniejszy",
+          "example": "Remote work is becoming more and more popular."
+        },
+        {
+          "en": "More and more people are …",
+          "pl": "Coraz więcej osób …",
+          "example": "More and more people are giving up meat."
+        },
+        {
+          "en": "The number of … is growing.",
+          "pl": "Liczba … rośnie.",
+          "example": "The number of electric cars is growing."
+        }
+      ]
+    }
+  ]
+}

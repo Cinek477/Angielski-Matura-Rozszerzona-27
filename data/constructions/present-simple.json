@@ -1,0 +1,556 @@
+{
+  "id": "present-simple",
+  "section": "2.1",
+  "title": "Present Simple",
+  "why": "To, co jest stałe: rutyna, fakty, upodobania i rozkłady.",
+  "pattern": "osoba + czasownik. Przy he, she, it dochodzi -s.",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Rutyna",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My brother",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "cycles",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to work",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "every morning.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Mój brat co rano jeździ do pracy rowerem.",
+        "caption": "Powtarza się regularnie.",
+        "scene": "rower"
+      },
+      {
+        "title": "Nawyki i upodobania",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "don’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "like",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "horror films.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie lubię horrorów.",
+        "caption": "Tak masz na co dzień, bez początku i końca.",
+        "scene": "horror"
+      },
+      {
+        "title": "Fakty",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Ice",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "melts",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "in the sun.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Lód topi się w słońcu.",
+        "caption": "Zawsze prawda, tak samo jak prawa przyrody.",
+        "scene": "lod"
+      },
+      {
+        "title": "Rozkład jazdy, plan zajęć",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Our coach",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "leaves",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "at 7.20 tomorrow.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Nasz autokar odjeżdża jutro o 7.20.",
+        "caption": "Przyszłość, ale ustala ją rozkład, program lub plan lekcji.",
+        "scene": "autokar"
+      },
+      {
+        "title": "Komentarz sportowy",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "gets",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the ball",
+            "role": "rest"
+          },
+          {
+            "id": "r2",
+            "text": "and",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "scores!",
+            "role": "verb"
+          }
+        ],
+        "pl": "Dostaje piłkę i strzela gola!",
+        "caption": "Komentator opisuje szybkie akcje w Simple, choć dzieją się na jego oczach.",
+        "scene": "gol"
+      },
+      {
+        "title": "Po when, until, as soon as",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "I’ll call you",
+            "role": "subject"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "get",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zadzwonię, kiedy dotrę do domu.",
+        "caption": "Najpierw dom, potem telefon. Po „when” nie ma „will”. Tak samo: until, till, after, before, as soon as, as long as.",
+        "scene": "telefon"
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "works",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "here.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "doesn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "work",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "here.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Does",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "work",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "here?",
+          "role": "rest"
+        }
+      ]
+    }
+  ],
+  "formsNote": "„Does” zabiera końcówkę -s: she works, ale does she work. Przy I, you, we, they jest „do” i „don’t”.",
+  "extra": {
+    "title": "Gdzie stoi often, always, never?",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "drinks",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "often",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "coffee.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po polsku powiesz „pije często kawę”. Po angielsku przysłówek nie wchodzi między czasownik a resztę."
+      },
+      {
+        "title": "Zwykły czasownik",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "t",
+            "text": "often",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "drinks",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "coffee.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ona często pije kawę.",
+        "caption": "Przysłówek stoi przed zwykłym czasownikiem."
+      },
+      {
+        "title": "Przeczenie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "doesn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "t",
+            "text": "often",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "drink",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "coffee.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ona nieczęsto pije kawę.",
+        "caption": "W przeczeniu wchodzi między „doesn’t” a czasownik."
+      },
+      {
+        "title": "Czasownik be",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "often",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "late.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ona często się spóźnia.",
+        "caption": "Przy „be” jest odwrotnie: przysłówek stoi po am, is, are."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Od zawsze do nigdy",
+          "words": [
+            {
+              "en": "always",
+              "pl": "zawsze"
+            },
+            {
+              "en": "usually",
+              "pl": "zazwyczaj"
+            },
+            {
+              "en": "often",
+              "pl": "często"
+            },
+            {
+              "en": "sometimes",
+              "pl": "czasami"
+            },
+            {
+              "en": "rarely",
+              "pl": "rzadko"
+            },
+            {
+              "en": "seldom",
+              "pl": "rzadko"
+            },
+            {
+              "en": "hardly ever",
+              "pl": "prawie nigdy"
+            },
+            {
+              "en": "never",
+              "pl": "nigdy"
+            }
+          ],
+          "note": "„Rarely” i „seldom” znaczą to samo: rzadko."
+        },
+        {
+          "label": "Regularnie",
+          "words": [
+            {
+              "en": "every week",
+              "pl": "co tydzień"
+            },
+            {
+              "en": "once a day",
+              "pl": "raz dziennie"
+            },
+            {
+              "en": "twice a month",
+              "pl": "dwa razy w miesiącu"
+            },
+            {
+              "en": "from time to time",
+              "pl": "od czasu do czasu"
+            },
+            {
+              "en": "on Mondays",
+              "pl": "w poniedziałki"
+            },
+            {
+              "en": "at weekends",
+              "pl": "w weekendy"
+            },
+            {
+              "en": "every other day",
+              "pl": "co drugi dzień"
+            },
+            {
+              "en": "as a rule",
+              "pl": "z reguły"
+            },
+            {
+              "en": "in general",
+              "pl": "ogólnie"
+            }
+          ],
+          "note": "Większość stoi na końcu zdania. „As a rule” i „in general” częściej na początku."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "How often do you train?",
+      "pl": "Jak często trenujesz?"
+    },
+    {
+      "en": "The exam starts at nine.",
+      "pl": "Egzamin zaczyna się o dziewiątej."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He don’t know the answer.",
+      "right": "He doesn’t know the answer.",
+      "why": "Przy he, she, it zawsze „doesn’t”."
+    },
+    {
+      "wrong": "I’ll tell her when she will arrive.",
+      "right": "I’ll tell her when she arrives.",
+      "why": "Po „when” o przyszłości mówimy bez „will”."
+    }
+  ],
+  "glossary": {
+    "train": "trenować"
+  },
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What do you do?",
+          "pl": "Czym się zajmujesz?",
+          "example": "What do you do? I’m a nurse."
+        },
+        {
+          "en": "It depends.",
+          "pl": "To zależy.",
+          "example": "Do you like cooking? It depends."
+        },
+        {
+          "en": "It doesn’t matter.",
+          "pl": "To nie ma znaczenia.",
+          "example": "It doesn’t matter if we’re a bit late."
+        },
+        {
+          "en": "I don’t mind.",
+          "pl": "Nie przeszkadza mi to.",
+          "example": "I don’t mind waiting."
+        },
+        {
+          "en": "It takes me an hour.",
+          "pl": "Zajmuje mi to godzinę.",
+          "example": "It takes me an hour to get to school."
+        },
+        {
+          "en": "What does it mean?",
+          "pl": "Co to znaczy?",
+          "example": "I don’t know this word. What does it mean?"
+        },
+        {
+          "en": "How do you say … in English?",
+          "pl": "Jak się mówi … po angielsku?",
+          "example": "How do you say “kapusta” in English?"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "It is important to…",
+          "pl": "Ważne jest, żeby…",
+          "example": "It is important to get enough sleep."
+        },
+        {
+          "en": "This means that…",
+          "pl": "To oznacza, że…",
+          "example": "This means that students have less free time."
+        },
+        {
+          "en": "It plays an important role in…",
+          "pl": "Odgrywa ważną rolę w…",
+          "example": "Sport plays an important role in our lives."
+        },
+        {
+          "en": "It has a positive effect on…",
+          "pl": "Ma pozytywny wpływ na…",
+          "example": "Reading has a positive effect on your memory."
+        },
+        {
+          "en": "As far as I know, …",
+          "pl": "O ile wiem, …",
+          "example": "As far as I know, entry is free."
+        }
+      ]
+    }
+  ]
+}

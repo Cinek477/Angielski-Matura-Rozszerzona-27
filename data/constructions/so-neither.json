@@ -1,0 +1,335 @@
+{
+  "id": "so-neither",
+  "section": "2.17",
+  "title": "So do I, neither do I",
+  "why": "„Ja też” i „ja też nie”. Czasownik bierzesz ze zdania rozmówcy.",
+  "pattern": "zdanie twierdzące → So + do / am / have + I. Zdanie przeczące → Neither + do / am / have + I",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Ja też",
+        "scene": "obojeKawa",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I love coffee.",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "So",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "do",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Kocham kawę. Ja też.",
+        "caption": "Zdanie twierdzące, więc „so”. Szyk jest odwrócony: do I."
+      },
+      {
+        "title": "Ja też nie",
+        "scene": "niePlywaja",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I can’t swim.",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "Neither",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "can",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Nie umiem pływać. Ja też nie.",
+        "caption": "Zdanie przeczące, więc „neither”. Sam „can” jest bez „not”."
+      },
+      {
+        "title": "A ja przeciwnie",
+        "scene": "innaOpinia",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I don’t like spiders.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "do!",
+            "role": "auxiliary"
+          }
+        ],
+        "pl": "Nie lubię pająków. A ja lubię!",
+        "caption": "Gdy się nie zgadzasz: osoba + do, bez „so” i bez odwracania."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Czasownik musi pasować",
+    "steps": [
+      {
+        "title": "Am, is, are",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I’m tired.",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "So",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "am",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Jestem zmęczona. Ja też.",
+        "caption": "Am → am."
+      },
+      {
+        "title": "Przeszłość",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I went home.",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "So",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "did",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "Tom.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Poszłam do domu. Tom też.",
+        "caption": "Went to II forma, więc „did”."
+      },
+      {
+        "title": "Perfect",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I haven’t eaten.",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "Neither",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "Kate.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Nie jadłam. Kate też nie.",
+        "caption": "Have → has, bo teraz mowa o Kate."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I’m tired.",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "So",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "do.",
+            "role": "auxiliary"
+          }
+        ],
+        "pl": "",
+        "caption": "Czasownik się nie zgadza i szyk nie jest odwrócony."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Zdanie rozmówcy i odpowiedź",
+      "items": [
+        {
+          "label": "So: ja też",
+          "words": [
+            "I like it. → So do I.",
+            "I’m hungry. → So am I.",
+            "I’ve seen it. → So have I.",
+            "I’ll come. → So will I."
+          ]
+        },
+        {
+          "label": "Neither: ja też nie",
+          "words": [
+            "I don’t know. → Neither do I.",
+            "I wasn’t there. → Neither was I.",
+            "I can’t go. → Neither can I."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prościej, na co dzień",
+      "items": [
+        {
+          "label": "Bez gramatyki",
+          "words": [
+            {
+              "en": "Me too.",
+              "pl": "Ja też."
+            },
+            {
+              "en": "Me neither.",
+              "pl": "Ja też nie."
+            }
+          ]
+        },
+        {
+          "label": "Nor znaczy to samo",
+          "words": [
+            {
+              "en": "Nor do I.",
+              "pl": "Ja też nie."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "So do I!",
+          "pl": "Ja też!",
+          "example": "I love summer. So do I!"
+        },
+        {
+          "en": "Neither do I.",
+          "pl": "Ja też nie.",
+          "example": "I don’t eat meat. Neither do I."
+        },
+        {
+          "en": "Me too.",
+          "pl": "Ja też.",
+          "example": "I’m so happy! Me too."
+        },
+        {
+          "en": "Me neither.",
+          "pl": "Ja też nie.",
+          "example": "I’ve never been there. Me neither."
+        },
+        {
+          "en": "Really? I don’t.",
+          "pl": "Naprawdę? Ja nie.",
+          "example": "I like getting up early. Really? I don’t."
+        },
+        {
+          "en": "I think so too.",
+          "pl": "Też tak myślę.",
+          "example": "It’s a great film. I think so too."
+        }
+      ]
+    },
+    {
+      "label": "W dłuższych zdaniach",
+      "items": [
+        {
+          "en": "…, and so is…",
+          "pl": "…i … też",
+          "example": "My mum is a teacher, and so is my aunt."
+        },
+        {
+          "en": "…, and neither does…",
+          "pl": "…i … też nie",
+          "example": "He doesn’t drive, and neither does his wife."
+        },
+        {
+          "en": "the same goes for…",
+          "pl": "to samo dotyczy…",
+          "example": "Tea is too expensive. The same goes for coffee."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "She was late, and so was I.",
+      "pl": "Spóźniła się i ja też."
+    },
+    {
+      "en": "We didn’t win. Neither did they.",
+      "pl": "Nie wygraliśmy. Oni też nie."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I like it. So like I.",
+      "right": "I like it. So do I.",
+      "why": "Zwykły czasownik zastępuje „do”."
+    },
+    {
+      "wrong": "I can’t cook. Neither can’t I.",
+      "right": "I can’t cook. Neither can I.",
+      "why": "„Neither” to już przeczenie, więc bez „not”."
+    }
+  ]
+}

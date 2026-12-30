@@ -1,0 +1,408 @@
+{
+  "id": "adverbs-form",
+  "section": "2.14",
+  "title": "Przysłówki: budowa i znaczenie",
+  "why": "Przymiotnik mówi, jaki ktoś jest. Przysłówek mówi, jak coś robi.",
+  "pattern": "przymiotnik + -ly: quiet → quietly. Wyjątki: good → well, fast → fast, hard → hard",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Jak to robi?",
+        "scene": "skrada",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is closing",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the door",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "quietly.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zamyka drzwi po cichu.",
+        "caption": "Opisujesz czynność, więc przysłówek z -ly."
+      },
+      {
+        "title": "Pięknie, dobrze",
+        "scene": "spiewa",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "sings",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "beautifully.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Pięknie śpiewa.",
+        "caption": "Beautiful → beautifully, ale good → well."
+      },
+      {
+        "title": "Ledwie",
+        "scene": "ledwie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can",
+            "role": "auxiliary"
+          },
+          {
+            "id": "t",
+            "text": "hardly",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "lift",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ledwo to podnosi.",
+        "caption": "„Hardly” znaczy „ledwie”, a nie „ciężko”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Dwa podobne słowa, dwa znaczenia",
+    "steps": [
+      {
+        "title": "Hard: ciężko",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "works",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "hard.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Ciężko pracuje.",
+        "caption": "Hard to przymiotnik i przysłówek w jednym."
+      },
+      {
+        "title": "Hardly: ledwie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "t",
+            "text": "hardly",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ledwo go znam.",
+        "caption": "Prawie wcale. Stoi przed czasownikiem."
+      },
+      {
+        "title": "Late: późno",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "arrived",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "late.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Przyjechaliśmy późno.",
+        "caption": "Bez -ly."
+      },
+      {
+        "title": "Lately: ostatnio",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "lately?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Widziałaś go ostatnio?",
+        "caption": "Najczęściej z Present Perfect."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Jak tworzyć?",
+      "items": [
+        {
+          "label": "Zwykle -ly",
+          "words": [
+            "careful → carefully",
+            "quiet → quietly"
+          ]
+        },
+        {
+          "label": "Zmiany w pisowni",
+          "words": [
+            "happy → happily",
+            "terrible → terribly",
+            "true → truly",
+            "tragic → tragically"
+          ]
+        },
+        {
+          "label": "Wyjątki",
+          "words": [
+            "good → well",
+            "friendly → in a friendly way"
+          ]
+        },
+        {
+          "label": "Bez zmian",
+          "words": [
+            "fast",
+            "hard",
+            "early",
+            "late",
+            "high",
+            "straight"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Łatwo pomylić",
+      "items": [
+        {
+          "label": "Z -ly znaczy co innego",
+          "words": [
+            {
+              "en": "hardly",
+              "pl": "ledwie, prawie nie"
+            },
+            {
+              "en": "lately",
+              "pl": "ostatnio"
+            },
+            {
+              "en": "nearly",
+              "pl": "prawie"
+            },
+            {
+              "en": "highly",
+              "pl": "wysoce, bardzo"
+            }
+          ]
+        },
+        {
+          "label": "Bez -ly",
+          "words": [
+            {
+              "en": "hard",
+              "pl": "ciężko"
+            },
+            {
+              "en": "late",
+              "pl": "późno"
+            },
+            {
+              "en": "near",
+              "pl": "blisko"
+            },
+            {
+              "en": "high",
+              "pl": "wysoko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gdzie stoi przysłówek?",
+      "items": [
+        {
+          "label": "Miejsce w zdaniu",
+          "words": [
+            {
+              "en": "They quietly left.",
+              "pl": "przed czasownikiem"
+            },
+            {
+              "en": "They left quietly.",
+              "pl": "na końcu"
+            },
+            {
+              "en": "I will always love you.",
+              "pl": "po czasowniku posiłkowym"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Definitely!",
+          "pl": "Zdecydowanie!",
+          "example": "Are you coming? Definitely!"
+        },
+        {
+          "en": "Hopefully, …",
+          "pl": "Mam nadzieję, że…",
+          "example": "Hopefully, it won’t rain."
+        },
+        {
+          "en": "Actually, …",
+          "pl": "Właściwie, tak naprawdę…",
+          "example": "Actually, I don’t like coffee."
+        },
+        {
+          "en": "I can hardly wait!",
+          "pl": "Nie mogę się doczekać!",
+          "example": "The concert is on Friday. I can hardly wait!"
+        },
+        {
+          "en": "Are you doing well?",
+          "pl": "Dobrze ci idzie?",
+          "example": "How’s your new school? Are you doing well?"
+        },
+        {
+          "en": "nearly there",
+          "pl": "prawie na miejscu",
+          "example": "Don’t stop! We’re nearly there."
+        },
+        {
+          "en": "straight away",
+          "pl": "od razu",
+          "example": "I’ll do it straight away."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Unfortunately, …",
+          "pl": "Niestety…",
+          "example": "Unfortunately, not everyone can afford it."
+        },
+        {
+          "en": "Generally speaking, …",
+          "pl": "Ogólnie mówiąc…",
+          "example": "Generally speaking, people are friendly."
+        },
+        {
+          "en": "Personally, I think that…",
+          "pl": "Osobiście uważam, że…",
+          "example": "Personally, I think that it is a good idea."
+        },
+        {
+          "en": "It is highly recommended.",
+          "pl": "To jest bardzo polecane.",
+          "example": "The museum is worth a visit. It is highly recommended."
+        },
+        {
+          "en": "Finally, …",
+          "pl": "Na koniec…",
+          "example": "Finally, I would like to mention the price."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He speaks English fluently.",
+      "pl": "Mówi płynnie po angielsku."
+    },
+    {
+      "en": "Drive carefully!",
+      "pl": "Jedź ostrożnie!"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She sings very good.",
+      "right": "She sings very well.",
+      "why": "Opisujesz czynność, więc „well”."
+    },
+    {
+      "wrong": "He works hardly.",
+      "right": "He works hard.",
+      "why": "„Hardly” znaczyłoby, że prawie nie pracuje."
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "id": "perfect-past-simple",
+  "section": "2.2",
+  "title": "Present Perfect czy Past Simple?",
+  "why": "Oba mówią o przeszłości. Past Simple: zamknięty moment. Present Perfect: połączenie z „teraz”.",
+  "pattern": "Perfect: have / has + III forma. Past Simple: II forma, a w pytaniu i przeczeniu „did”",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Wiadomo kiedy",
+        "scene": "kluczeWczoraj",
+        "tense": "Past Simple",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "lost",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my keys",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "yesterday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zgubiłam wczoraj klucze.",
+        "caption": "„Yesterday” zamyka ten moment w przeszłości."
+      },
+      {
+        "title": "Liczy się skutek",
+        "scene": "kluczeDrzwi",
+        "tense": "Perfect",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "lost",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "his keys.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zgubił klucze.",
+        "caption": "Nie mówisz kiedy. Ważne, że teraz nie może wejść."
+      },
+      {
+        "title": "Skończony okres",
+        "scene": "wyprowadzka",
+        "tense": "Past Simple",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "lived",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "here",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for two years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Mieszkała tu dwa lata.",
+        "caption": "Już się wyprowadziła, okres jest zamknięty."
+      },
+      {
+        "title": "Trwa do dziś",
+        "scene": "mieszkamy",
+        "tense": "Perfect",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "lived",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "here",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for two years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Mieszka tu od dwóch lat.",
+        "caption": "To samo „for two years”, ale nadal tu mieszka."
+      },
+      {
+        "title": "Nowina",
+        "scene": "prawko",
+        "tense": "Perfect",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "passed",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my driving test!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zdałam prawo jazdy!",
+        "caption": "Pierwsza wiadomość: sam fakt."
+      },
+      {
+        "title": "Szczegóły",
+        "scene": "prawkoPon",
+        "tense": "Past Simple",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "took",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Monday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zdawałam w poniedziałek.",
+        "caption": "Gdy pytasz lub mówisz, kiedy, gdzie i jak, przechodzisz na Past Simple."
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "verb": "this morning",
+      "names": [
+        "Past Simple",
+        "Perfect"
+      ],
+      "state": {
+        "pl": "jest już popołudnie",
+        "en": "I had three coffees this morning."
+      },
+      "action": {
+        "pl": "nadal jest rano",
+        "en": "I’ve had three coffees this morning."
+      }
+    },
+    {
+      "verb": "help",
+      "names": [
+        "Past Simple",
+        "Perfect"
+      ],
+      "state": {
+        "pl": "już go nie ma",
+        "en": "My grandpa helped me a lot."
+      },
+      "action": {
+        "pl": "nadal może pomóc",
+        "en": "My aunt has helped me a lot."
+      }
+    },
+    {
+      "verb": "write",
+      "names": [
+        "Past Simple",
+        "Perfect"
+      ],
+      "state": {
+        "pl": "autor nie żyje",
+        "en": "Shakespeare wrote a lot of plays."
+      },
+      "action": {
+        "pl": "nadal pisze",
+        "en": "My teacher has written two books."
+      }
+    }
+  ],
+  "pairsTitle": "Prawie to samo zdanie, inne znaczenie",
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają czas",
+      "items": [
+        {
+          "label": "Past Simple: moment jest zamknięty",
+          "words": [
+            {
+              "en": "yesterday",
+              "pl": "wczoraj"
+            },
+            {
+              "en": "last week",
+              "pl": "w zeszłym tygodniu"
+            },
+            {
+              "en": "two days ago",
+              "pl": "dwa dni temu"
+            },
+            {
+              "en": "in 2019",
+              "pl": "w 2019 roku"
+            },
+            {
+              "en": "when I was ten",
+              "pl": "kiedy miałam dziesięć lat"
+            },
+            {
+              "en": "When…?",
+              "pl": "Kiedy…?"
+            }
+          ]
+        },
+        {
+          "label": "Present Perfect: do teraz",
+          "words": [
+            {
+              "en": "just",
+              "pl": "właśnie"
+            },
+            {
+              "en": "already",
+              "pl": "już"
+            },
+            {
+              "en": "yet",
+              "pl": "jeszcze nie"
+            },
+            {
+              "en": "ever",
+              "pl": "kiedykolwiek"
+            },
+            {
+              "en": "never",
+              "pl": "nigdy"
+            },
+            {
+              "en": "so far",
+              "pl": "jak dotąd"
+            },
+            {
+              "en": "since 2019",
+              "pl": "od 2019 roku"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Nowina i pytanie o szczegóły",
+      "items": [
+        {
+          "en": "Guess what!",
+          "pl": "Zgadnij, co się stało!",
+          "example": "Guess what! I’ve got a new job!"
+        },
+        {
+          "en": "What happened?",
+          "pl": "Co się stało?",
+          "example": "You’ve hurt your hand! What happened?"
+        },
+        {
+          "en": "How did it go?",
+          "pl": "Jak poszło?",
+          "example": "You had your interview today. How did it go?"
+        },
+        {
+          "en": "When was the last time you…?",
+          "pl": "Kiedy ostatnio…?",
+          "example": "When was the last time you went to the cinema?"
+        },
+        {
+          "en": "The last time I … was…",
+          "pl": "Ostatni raz … w…",
+          "example": "The last time I saw him was in June."
+        },
+        {
+          "en": "I haven’t … since…",
+          "pl": "Nie … od…",
+          "example": "I haven’t eaten meat since last year."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i na ustnej",
+      "items": [
+        {
+          "en": "When I was a child, I…",
+          "pl": "Kiedy byłam dzieckiem, …",
+          "example": "When I was a child, I wanted to be a vet."
+        },
+        {
+          "en": "A few years ago, …",
+          "pl": "Kilka lat temu…",
+          "example": "A few years ago, few people worked from home."
+        },
+        {
+          "en": "Since then, … has…",
+          "pl": "Od tamtej pory…",
+          "example": "Since then, a lot has changed."
+        },
+        {
+          "en": "It was the best … I have ever…",
+          "pl": "To był najlepszy …, jaki kiedykolwiek…",
+          "example": "It was the best trip I have ever been on."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Have you ever been to Scotland?",
+      "pl": "Byłaś kiedyś w Szkocji?"
+    },
+    {
+      "en": "When did you go there?",
+      "pl": "Kiedy tam pojechałaś?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have lost my keys yesterday.",
+      "right": "I lost my keys yesterday.",
+      "why": "„Yesterday” zamyka moment w przeszłości, więc Perfect tu nie pasuje."
+    },
+    {
+      "wrong": "When have you bought it?",
+      "right": "When did you buy it?",
+      "why": "„When” pyta o konkretny moment, więc Past Simple."
+    }
+  ]
+}

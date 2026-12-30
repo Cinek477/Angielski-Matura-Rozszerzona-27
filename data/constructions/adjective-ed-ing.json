@@ -1,0 +1,323 @@
+{
+  "id": "adjective-ed-ing",
+  "section": "2.13",
+  "title": "-ed czy -ing, kolejność przymiotników",
+  "why": "Jak ktoś się czuje, jakie coś jest i co stoi po czym przed rzeczownikiem.",
+  "pattern": "-ed: uczucie (I’m bored). -ing: cecha (It’s boring)",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Film i widz",
+        "scene": "nudnyFilm",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The film is boring,",
+            "role": "subject"
+          },
+          {
+            "id": "r",
+            "text": "so",
+            "role": "rest"
+          },
+          {
+            "id": "s2",
+            "text": "he is bored.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Film jest nudny, więc on się nudzi.",
+        "caption": "-ing opisuje film, -ed to, co czuje widz."
+      },
+      {
+        "title": "Uczucie",
+        "scene": "podekscytowana",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "excited",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "about the concert.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Cieszy się na koncert.",
+        "caption": "Człowiek i jego uczucie: -ed. „The concert is exciting”."
+      },
+      {
+        "title": "Kolejność",
+        "scene": "stol",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "a beautiful old wooden table.",
+            "role": "subject"
+          }
+        ],
+        "pl": "To piękny, stary, drewniany stół.",
+        "caption": "Najpierw opinia, potem fakty: wiek, a na końcu materiał."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Po zmysłach stoi przymiotnik",
+    "steps": [
+      {
+        "title": "Smell, taste, sound",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The soup",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "smells",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "delicious.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zupa pięknie pachnie.",
+        "caption": "Po polsku przysłówek, po angielsku przymiotnik."
+      },
+      {
+        "title": "Look, feel",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "looks",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "tired.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Wygląda na zmęczoną.",
+        "caption": "Look + przymiotnik: wyglądać jakoś."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The soup",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "smells",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "deliciously.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "Końcówka -ly tu nie pasuje."
+      },
+      {
+        "title": "Grupa ludzi",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The rich",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "should help",
+            "role": "verb"
+          },
+          {
+            "id": "s2",
+            "text": "the poor.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Bogaci powinni pomagać biednym.",
+        "caption": "The + przymiotnik oznacza całą grupę."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Pary, które warto znać",
+      "items": [
+        {
+          "label": "Jakie coś jest → jak się czujesz",
+          "words": [
+            "boring → bored",
+            "interesting → interested",
+            "tiring → tired",
+            "exciting → excited",
+            "surprising → surprised",
+            "frightening → frightened",
+            "confusing → confused",
+            "amazing → amazed",
+            "disappointing → disappointed"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kolejność przed rzeczownikiem",
+      "items": [
+        {
+          "label": "Od opinii do materiału",
+          "words": [
+            {
+              "en": "1. opinia",
+              "pl": "beautiful"
+            },
+            {
+              "en": "2. rozmiar",
+              "pl": "little"
+            },
+            {
+              "en": "3. wiek",
+              "pl": "old"
+            },
+            {
+              "en": "4. kształt",
+              "pl": "square"
+            },
+            {
+              "en": "5. kolor",
+              "pl": "brown"
+            },
+            {
+              "en": "6. pochodzenie",
+              "pl": "Italian"
+            },
+            {
+              "en": "7. materiał",
+              "pl": "wooden"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I’m interested in…",
+          "pl": "Interesuję się…",
+          "example": "I’m interested in photography."
+        },
+        {
+          "en": "That sounds interesting!",
+          "pl": "Brzmi ciekawie!",
+          "example": "A trip to Iceland? That sounds interesting!"
+        },
+        {
+          "en": "I’m bored of…",
+          "pl": "Znudziło mi się…",
+          "example": "I’m bored of this game."
+        },
+        {
+          "en": "I was so embarrassed!",
+          "pl": "Było mi tak wstyd!",
+          "example": "I forgot his name. I was so embarrassed!"
+        },
+        {
+          "en": "It’s a bit disappointing.",
+          "pl": "To trochę rozczarowujące.",
+          "example": "The ending is a bit disappointing."
+        },
+        {
+          "en": "You look great!",
+          "pl": "Świetnie wyglądasz!",
+          "example": "Is that a new dress? You look great!"
+        }
+      ]
+    },
+    {
+      "label": "Opis na ustnej i w wypracowaniu",
+      "items": [
+        {
+          "en": "He seems surprised by…",
+          "pl": "Wydaje się zaskoczony…",
+          "example": "He seems surprised by the news."
+        },
+        {
+          "en": "They look satisfied with…",
+          "pl": "Wyglądają na zadowolonych z…",
+          "example": "They look satisfied with their work."
+        },
+        {
+          "en": "It was a tiring but rewarding experience.",
+          "pl": "To było męczące, ale satysfakcjonujące doświadczenie.",
+          "example": "I worked as a volunteer. It was a tiring but rewarding experience."
+        },
+        {
+          "en": "What is surprising is that…",
+          "pl": "Zaskakujące jest to, że…",
+          "example": "What is surprising is that nobody complained."
+        },
+        {
+          "en": "a tall young woman with…",
+          "pl": "wysoka młoda kobieta z…",
+          "example": "I can see a tall young woman with long dark hair."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "The match was exciting.",
+      "pl": "Mecz był ekscytujący."
+    },
+    {
+      "en": "She has long dark hair.",
+      "pl": "Ma długie ciemne włosy."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am boring. Let’s go out.",
+      "right": "I am bored. Let’s go out.",
+      "why": "„I am boring” znaczy „jestem nudna”."
+    },
+    {
+      "wrong": "It smells well.",
+      "right": "It smells good.",
+      "why": "Po „smell” stoi przymiotnik."
+    }
+  ]
+}

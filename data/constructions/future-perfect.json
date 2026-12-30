@@ -1,0 +1,484 @@
+{
+  "id": "future-perfect",
+  "section": "2.4",
+  "title": "Future Perfect i Future Perfect Continuous",
+  "advanced": true,
+  "why": "Patrzysz z przyszłości wstecz: co do tego momentu będzie gotowe albo jak długo będzie już trwało.",
+  "pattern": "Simple: will have + III forma. Continuous: will have been + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Gotowe do piątku",
+        "scene": "projekt",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By Friday",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "finished",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the project.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Do piątku skończę projekt.",
+        "caption": "W piątek będzie już po wszystkim. „By” znaczy „do, najpóźniej w”."
+      },
+      {
+        "title": "Stan: ile to już będzie",
+        "scene": "rocznica",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Next month",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "they",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "lived",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "here",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "for ten years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Za miesiąc minie dziesięć lat, odkąd tu mieszkają.",
+        "caption": "Liczysz czas do momentu w przyszłości."
+      },
+      {
+        "title": "Jak długo będzie trwało",
+        "scene": "bieganie",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By noon",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "running",
+            "role": "verb"
+          },
+          {
+            "id": "t2",
+            "text": "for three hours.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W południe będzie biegła już od trzech godzin.",
+        "caption": "Podkreślasz samą czynność i jej długość: Continuous."
+      },
+      {
+        "title": "Od lat, bez przerwy",
+        "scene": "kurs",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By June",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "learning",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "English",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "for ten years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W czerwcu minie dziesięć lat, odkąd uczy się angielskiego.",
+        "caption": "Będzie się uczył nadal, więc Continuous."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "will have",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "finished.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "won’t have",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "finished.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Will",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "have",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "finished?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "„Have” nigdy się tu nie zmienia, nawet przy he, she, it: she will have finished.",
+  "extra": {
+    "title": "Trzy spojrzenia na dziesiątą",
+    "steps": [
+      {
+        "title": "Zacznie się",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "At ten",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "clean",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my room.",
+            "role": "rest"
+          }
+        ],
+        "pl": "O dziesiątej posprzątam pokój.",
+        "caption": "O dziesiątej zaczynasz: Future Simple."
+      },
+      {
+        "title": "Będzie w toku",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "At ten",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "cleaning",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my room.",
+            "role": "rest"
+          }
+        ],
+        "pl": "O dziesiątej będę sprzątać pokój.",
+        "caption": "O dziesiątej jesteś w trakcie: Future Continuous."
+      },
+      {
+        "title": "Będzie gotowe",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By ten",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "cleaned",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my room.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Do dziesiątej posprzątam pokój.",
+        "caption": "O dziesiątej jest już po wszystkim: Future Perfect."
+      },
+      {
+        "title": "Stan bez -ing",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "In May",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "for a year.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W maju minie rok, odkąd ją znam.",
+        "caption": "„Know” to stan, więc bez „been” i -ing."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają te czasy",
+      "items": [
+        {
+          "label": "Do kiedy",
+          "words": [
+            {
+              "en": "by tomorrow",
+              "pl": "do jutra"
+            },
+            {
+              "en": "by Friday",
+              "pl": "do piątku"
+            },
+            {
+              "en": "by next year",
+              "pl": "do przyszłego roku"
+            },
+            {
+              "en": "by then",
+              "pl": "do tego czasu"
+            },
+            {
+              "en": "by the end of May",
+              "pl": "do końca maja"
+            },
+            {
+              "en": "by the time",
+              "pl": "zanim, do czasu gdy"
+            }
+          ]
+        },
+        {
+          "label": "Od jak dawna",
+          "words": [
+            {
+              "en": "for ten years",
+              "pl": "od dziesięciu lat"
+            },
+            {
+              "en": "for hours",
+              "pl": "od wielu godzin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Terminy i plany",
+      "items": [
+        {
+          "en": "By the time you get here, …",
+          "pl": "Zanim tu dotrzesz, …",
+          "example": "By the time you get here, we will have eaten."
+        },
+        {
+          "en": "I’ll have finished by…",
+          "pl": "Skończę do…",
+          "example": "Don’t worry, I’ll have finished by six."
+        },
+        {
+          "en": "It will all be over by…",
+          "pl": "Będzie po wszystkim do…",
+          "example": "The exam ends at noon. It will all be over by one."
+        },
+        {
+          "en": "Will you have … by…?",
+          "pl": "Czy do … zdążysz…?",
+          "example": "Will you have packed by seven?"
+        },
+        {
+          "en": "I won’t have time to…",
+          "pl": "Nie będę mieć czasu, żeby…",
+          "example": "I won’t have time to cook tomorrow."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "By the end of the century, … will have…",
+          "pl": "Do końca wieku…",
+          "example": "By the end of the century, many animals will have disappeared."
+        },
+        {
+          "en": "By 2050, scientists will have…",
+          "pl": "Do 2050 roku naukowcy…",
+          "example": "By 2050, scientists will have found new sources of energy."
+        },
+        {
+          "en": "In a few years, everything will have changed.",
+          "pl": "Za kilka lat wszystko się zmieni.",
+          "example": "Technology is developing fast. In a few years, everything will have changed."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "They’ll have left by then.",
+      "pl": "Do tego czasu już wyjdą."
+    },
+    {
+      "en": "Next week I’ll have been working here for a year.",
+      "pl": "Za tydzień minie rok, odkąd tu pracuję."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "By Friday I will finished it.",
+      "right": "By Friday I will have finished it.",
+      "why": "Między „will” a III formą stoi „have”."
+    },
+    {
+      "wrong": "She will has finished by six.",
+      "right": "She will have finished by six.",
+      "why": "Po „will” zawsze „have”, nigdy „has”."
+    }
+  ]
+}

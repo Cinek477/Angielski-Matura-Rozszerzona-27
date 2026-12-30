@@ -1,0 +1,6 @@
+[
+  {"id":"minidialogi-001","section":"3.3.1","type":"choice","prompt":"X: Would you mind opening the window?\nY: ___ It’s really hot in here.","options":["Not at all.","Yes, I would.","Never mind."],"answers":["Not at all."],"explanation":"„Would you mind” to dosłownie „czy masz coś przeciwko”, więc zgoda to „not at all”."},
+  {"id":"minidialogi-002","section":"3.3.1","type":"choice","prompt":"X: I’ve finally passed my driving test!\nY: ___","options":["Congratulations!","Good luck!","Same to you!"],"answers":["Congratulations!"],"explanation":"Gratulujesz czegoś, co już się udało. „Good luck” mówi się przed egzaminem."},
+  {"id":"minidialogi-003","section":"3.3.1","type":"choice","prompt":"X: Do you fancy going to the cinema tonight?\nY: ___ I’ve got an exam tomorrow.","options":["I’d love to, but I can’t.","Yes, let’s.","That’s a great idea."],"answers":["I’d love to, but I can’t."],"explanation":"Jutrzejszy egzamin to powód odmowy, więc szukasz uprzejmego „nie”."},
+  {"id":"minidialogi-004","section":"3.3.1","type":"choice","prompt":"X: I’m afraid I’ve broken your mug.\nY: ___ It was an old one anyway.","options":["Don’t worry about it.","You’re welcome.","Help yourself."],"answers":["Don’t worry about it."],"explanation":"Uspokajasz kogoś, kto przeprasza. „You’re welcome” to odpowiedź na podziękowanie."}
+]

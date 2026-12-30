@@ -1,0 +1,376 @@
+{
+  "id": "conditional-2",
+  "section": "2.18",
+  "title": "Tryb drugi",
+  "why": "Gdybanie o teraz i o przyszłości: coś nierealnego albo mało prawdopodobnego.",
+  "pattern": "If + Past Simple, would + czasownik",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Mało prawdopodobne",
+        "scene": "loteria",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "won",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the lottery, I",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "buy",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "a house by the sea.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym wygrała na loterii, kupiłabym dom nad morzem.",
+        "caption": "Forma przeszła, ale mowa o teraz lub przyszłości."
+      },
+      {
+        "title": "Rada",
+        "scene": "naTwoimMiejscu",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If I were you,",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "see",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a dentist.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Na twoim miejscu poszłabym do dentysty.",
+        "caption": "Gotowy zwrot. Po „if” zawsze „were”, także przy „I”."
+      },
+      {
+        "title": "Niemożliwe",
+        "scene": "skrzydla",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "had",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "wings, he",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "could",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "fly.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Gdyby miał skrzydła, mógłby latać.",
+        "caption": "Zamiast „would” może być „could” albo „might”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Pierwszy czy drugi?",
+    "steps": [
+      {
+        "title": "Realna szansa",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "I have time,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "help",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "you.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jeśli będę mieć czas, pomogę ci.",
+        "caption": "Może się zdarzyć: tryb pierwszy."
+      },
+      {
+        "title": "Gdybanie",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "I had time,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "help",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "you.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym miała czas, pomogłabym ci.",
+        "caption": "Nie mam czasu: tryb drugi."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "have",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "time, I would help you.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po „if” nie ma „would”."
+      },
+      {
+        "title": "Was czy were?",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "were",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "here, she would help.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdyby tu była, pomogłaby.",
+        "caption": "„Were” jest poprawne przy każdej osobie. W „If I were you” tylko „were”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Polskie „gdyby”",
+      "items": [
+        {
+          "label": "Teraz albo w przyszłości",
+          "words": [
+            {
+              "en": "gdybym miała",
+              "pl": "if I had"
+            },
+            {
+              "en": "kupiłabym",
+              "pl": "I would buy"
+            },
+            {
+              "en": "gdybym mogła",
+              "pl": "if I could"
+            },
+            {
+              "en": "mogłabym",
+              "pl": "I could"
+            },
+            {
+              "en": "gdybym była",
+              "pl": "if I were"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "If I were you, I would…",
+          "pl": "Na twoim miejscu…",
+          "example": "If I were you, I would tell her the truth."
+        },
+        {
+          "en": "What would you do if…?",
+          "pl": "Co byś zrobiła, gdyby…?",
+          "example": "What would you do if you found a wallet?"
+        },
+        {
+          "en": "If I could, I would.",
+          "pl": "Gdybym mogła, zrobiłabym to.",
+          "example": "Can you stay? If I could, I would."
+        },
+        {
+          "en": "It would be great if…",
+          "pl": "Byłoby świetnie, gdyby…",
+          "example": "It would be great if you came."
+        },
+        {
+          "en": "I wouldn’t do that if I were you.",
+          "pl": "Na twoim miejscu bym tego nie robiła.",
+          "example": "Don’t touch it! I wouldn’t do that if I were you."
+        },
+        {
+          "en": "Would you mind if I…?",
+          "pl": "Czy miałabyś coś przeciwko, gdybym…?",
+          "example": "Would you mind if I opened the window?"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i na ustnej",
+      "items": [
+        {
+          "en": "If I had to choose, I would…",
+          "pl": "Gdybym musiała wybrać…",
+          "example": "If I had to choose, I would take the first picture."
+        },
+        {
+          "en": "If more people…, … would…",
+          "pl": "Gdyby więcej ludzi…",
+          "example": "If more people cycled, the air would be cleaner."
+        },
+        {
+          "en": "The world would be better if…",
+          "pl": "Świat byłby lepszy, gdyby…",
+          "example": "The world would be better if we helped each other."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "If I knew, I would tell you.",
+      "pl": "Gdybym wiedziała, powiedziałabym ci."
+    },
+    {
+      "en": "Would you go if they invited you?",
+      "pl": "Poszłabyś, gdyby cię zaprosili?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have a car, I’d drive you.",
+      "right": "If I had a car, I’d drive you.",
+      "why": "Po „if” Past Simple, nigdy „would”."
+    },
+    {
+      "wrong": "If I am you, I’d go.",
+      "right": "If I were you, I’d go.",
+      "why": "Gotowy zwrot: If I were you."
+    }
+  ]
+}

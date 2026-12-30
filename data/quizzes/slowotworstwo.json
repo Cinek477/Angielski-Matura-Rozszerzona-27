@@ -1,0 +1,10 @@
+[
+  {"id":"slowotworstwo-001","section":"3.3.7","type":"wordformation","prompt":"He’s too ___ to lead a team. He can never make up his mind.","keyword":"DECIDE","answers":["indecisive"],"explanation":"Po „too” potrzebny jest przymiotnik, a drugie zdanie mówi o czymś przeciwnym: in + decisive."},
+  {"id":"slowotworstwo-002","section":"3.3.7","type":"wordformation","prompt":"She made a difficult ___ and left her job.","keyword":"DECIDE","answers":["decision"],"explanation":"Po „a difficult” potrzebny jest rzeczownik."},
+  {"id":"slowotworstwo-003","section":"3.3.7","type":"wordformation","prompt":"I have complete ___ in you. You’ll do well.","keyword":"CONFIDENT","answers":["confidence"],"explanation":"Po „complete” potrzebny jest rzeczownik. „Have confidence in” to „wierzyć w kogoś”."},
+  {"id":"slowotworstwo-004","section":"3.3.7","type":"wordformation","prompt":"It was very ___ of him to leave without saying goodbye.","keyword":"POLITE","answers":["impolite"],"explanation":"Potrzebny jest przymiotnik, a sens jest przeczący: im + polite."},
+  {"id":"slowotworstwo-005","section":"3.3.7","type":"wordformation","prompt":"The new museum has been a great ___. Thousands of people have visited it.","keyword":"SUCCEED","answers":["success"],"explanation":"Po „a great” potrzebny jest rzeczownik: succeed, success."},
+  {"id":"slowotworstwo-006","section":"3.3.7","type":"wordformation","prompt":"The car was badly damaged. ___, nobody was hurt.","keyword":"FORTUNE","answers":["Fortunately"],"explanation":"Określa całe zdanie, więc przysłówek: fortune, fortunate, fortunately."},
+  {"id":"slowotworstwo-007","section":"3.3.7","type":"wordformation","prompt":"After two hours we finally reached an ___, and everyone was happy.","keyword":"AGREE","answers":["agreement"],"explanation":"Po „an” potrzebny jest rzeczownik. „Reach an agreement” to „dojść do porozumienia”."},
+  {"id":"slowotworstwo-008","section":"3.3.7","type":"wordformation","prompt":"The bus service here is so ___ that I always go by bike.","keyword":"RELY","answers":["unreliable"],"explanation":"Potrzebny jest przymiotnik, a sens jest przeczący: rely, reliable, unreliable."}
+]

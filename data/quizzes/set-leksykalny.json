@@ -1,0 +1,5 @@
+[
+  {"id":"set-leksykalny-001","section":"3.3.6","type":"lexicalset","sentences":["Could you ___ me a favour?","I have to ___ my homework first.","You should always ___ your best."],"answers":["do"],"explanation":"„Do a favour”, „do homework”, „do your best”: wszystkie z „do”, a nie „make”."},
+  {"id":"set-leksykalny-002","section":"3.3.6","type":"lexicalset","sentences":["Could you switch the ___ on? It’s dark in here.","I’d like something ___ for lunch, maybe a salad.","She painted her room ___ blue."],"answers":["light"],"explanation":"„Light” to światło, coś lekkiego i jasny odcień."},
+  {"id":"set-leksykalny-003","section":"3.3.6","type":"lexicalset","sentences":["Let’s have a short ___ and then get back to work.","Be careful, or you’ll ___ the glass.","It’s not easy to ___ a bad habit."],"answers":["break"],"explanation":"„Break” to przerwa, stłuc coś i zerwać z nawykiem."}
+]

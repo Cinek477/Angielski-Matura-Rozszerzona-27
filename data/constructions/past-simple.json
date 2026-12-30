@@ -1,0 +1,493 @@
+{
+  "id": "past-simple",
+  "section": "2.3",
+  "title": "Past Simple",
+  "why": "Coś się wydarzyło i skończyło. Wiadomo kiedy albo wynika to z rozmowy.",
+  "pattern": "osoba + II forma (-ed lub druga kolumna). Pytania i przeczenia: did + forma podstawowa",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Skończone, wiadomo kiedy",
+        "scene": "wakacje",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to the seaside",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "last summer.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zeszłego lata pojechaliśmy nad morze.",
+        "caption": "Lato minęło, sprawa zamknięta."
+      },
+      {
+        "title": "Jedno po drugim",
+        "scene": "kolejno",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "got",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "home,",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "some tea and",
+            "role": "rest"
+          },
+          {
+            "id": "v3",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r3",
+            "text": "to bed.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wróciła do domu, zrobiła herbatę i poszła spać.",
+        "caption": "Wydarzenia po kolei, każde w Past Simple."
+      },
+      {
+        "title": "Dawno temu",
+        "scene": "slub",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My grandparents",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "got married",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "in 1970.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Moi dziadkowie pobrali się w 1970 roku.",
+        "caption": "Mówisz, kiedy to się stało, więc Past Simple."
+      },
+      {
+        "title": "Kiedy byłam mała",
+        "scene": "plywanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "learned",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to swim",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when I was six.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Nauczyłam się pływać, kiedy miałam sześć lat.",
+        "caption": "Moment może też wskazywać całe zdanie z „when”."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "called",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "me.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "didn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "call",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "me.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Did",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "call",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "you?",
+          "role": "rest"
+        }
+      ]
+    }
+  ],
+  "formsNote": "„Did” zabiera czas przeszły: she called, ale did she call.",
+  "extra": {
+    "title": "Did czy was?",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Did",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "out?",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po „did” nie ma już II formy. Przeszłość jest w „did”."
+      },
+      {
+        "title": "Zwykły czasownik",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Did",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "go",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "out?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wyszłaś gdzieś?",
+        "caption": "Pytanie i przeczenie: did i forma podstawowa."
+      },
+      {
+        "title": "Czasownik be",
+        "tokens": [
+          {
+            "id": "v",
+            "text": "Were",
+            "role": "verb"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "r",
+            "text": "at home?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Byłaś w domu?",
+        "caption": "„Be” radzi sobie samo, bez „did”: I wasn’t, were you?"
+      },
+      {
+        "title": "Pytanie o osobę",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Who",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "called",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kto do ciebie dzwonił?",
+        "caption": "Gdy pytasz „kto?” lub „co?” o sprawcę, nie ma „did”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Kiedy to było",
+          "words": [
+            {
+              "en": "yesterday",
+              "pl": "wczoraj"
+            },
+            {
+              "en": "last week",
+              "pl": "w zeszłym tygodniu"
+            },
+            {
+              "en": "two days ago",
+              "pl": "dwa dni temu"
+            },
+            {
+              "en": "in 2015",
+              "pl": "w 2015 roku"
+            },
+            {
+              "en": "in the 1960s",
+              "pl": "w latach 60."
+            },
+            {
+              "en": "when I was a kid",
+              "pl": "kiedy byłam mała"
+            },
+            {
+              "en": "the other day",
+              "pl": "niedawno, któregoś dnia"
+            }
+          ]
+        },
+        {
+          "label": "Kolejność w opowieści",
+          "words": [
+            {
+              "en": "first",
+              "pl": "najpierw"
+            },
+            {
+              "en": "then",
+              "pl": "potem"
+            },
+            {
+              "en": "after that",
+              "pl": "po tym"
+            },
+            {
+              "en": "finally",
+              "pl": "w końcu"
+            },
+            {
+              "en": "suddenly",
+              "pl": "nagle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Druga forma, którą łatwo pomylić",
+      "items": [
+        {
+          "label": "Najczęstsze pomyłki",
+          "words": [
+            "buy → bought",
+            "bring → brought",
+            "teach → taught",
+            "catch → caught",
+            "think → thought",
+            "fall → fell",
+            "feel → felt",
+            "leave → left"
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "How was your day?",
+          "pl": "Jak ci minął dzień?",
+          "example": "Hi, Mum! How was your day?"
+        },
+        {
+          "en": "Did you have a good time?",
+          "pl": "Dobrze się bawiłaś?",
+          "example": "How was the party? Did you have a good time?"
+        },
+        {
+          "en": "I forgot to…",
+          "pl": "Zapomniałam…",
+          "example": "Sorry, I forgot to call you."
+        },
+        {
+          "en": "I didn’t mean to…",
+          "pl": "Nie chciałam… (niechcący)",
+          "example": "I didn’t mean to hurt you."
+        },
+        {
+          "en": "I had no idea.",
+          "pl": "Nie miałam pojęcia.",
+          "example": "It was your birthday? I had no idea!"
+        },
+        {
+          "en": "It took me ages to…",
+          "pl": "Zajęło mi wieki…",
+          "example": "It took me ages to find this place."
+        },
+        {
+          "en": "In the end, …",
+          "pl": "W końcu, ostatecznie…",
+          "example": "In the end, we stayed at home."
+        }
+      ]
+    },
+    {
+      "label": "Opowiadanie na ustnej i w artykule",
+      "items": [
+        {
+          "en": "Last summer I went to…",
+          "pl": "Zeszłego lata pojechałam do…",
+          "example": "Last summer I went to a music festival."
+        },
+        {
+          "en": "One day, …",
+          "pl": "Pewnego dnia…",
+          "example": "One day, my sister found a wallet in the park."
+        },
+        {
+          "en": "At first, … but then…",
+          "pl": "Na początku …, ale potem…",
+          "example": "At first, I was scared, but then I relaxed."
+        },
+        {
+          "en": "Luckily, …",
+          "pl": "Na szczęście…",
+          "example": "Luckily, nobody got hurt."
+        },
+        {
+          "en": "It turned out that…",
+          "pl": "Okazało się, że…",
+          "example": "It turned out that the shop was closed."
+        },
+        {
+          "en": "It was an unforgettable experience.",
+          "pl": "To było niezapomniane przeżycie.",
+          "example": "I flew in a balloon. It was an unforgettable experience."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "When did you get home?",
+      "pl": "Kiedy wróciłaś do domu?"
+    },
+    {
+      "en": "We didn’t have breakfast this morning.",
+      "pl": "Nie jedliśmy dziś rano śniadania."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I didn’t went to school.",
+      "right": "I didn’t go to school.",
+      "why": "Po „didn’t” stoi forma podstawowa."
+    },
+    {
+      "wrong": "We was at home.",
+      "right": "We were at home.",
+      "why": "I, he, she, it: was. You, we, they: were."
+    }
+  ]
+}

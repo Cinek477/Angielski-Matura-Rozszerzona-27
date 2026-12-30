@@ -1,0 +1,441 @@
+{
+  "id": "verb-infinitive",
+  "section": "2.9",
+  "title": "Z „to” czy bez „to”",
+  "why": "Pierwszy czasownik decyduje, jaką formę ma drugi. Tu: bezokolicznik z „to” albo bez.",
+  "pattern": "decide to do. ask somebody to do. let / make somebody do",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Czasownik + to",
+        "scene": "portfel",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "can’t afford to buy",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a new phone.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie stać go na nowy telefon.",
+        "caption": "Po afford, decide, want, hope, promise, refuse stoi „to”."
+      },
+      {
+        "title": "Zaoferował, obiecał, odmówił",
+        "scene": "pudla",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "offered to help",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zaproponował, że jej pomoże.",
+        "caption": "Po polsku często „że…”, po angielsku krótko: offer to do."
+      },
+      {
+        "title": "Make i let: bez „to”",
+        "scene": "porzadki",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Mum",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "tidy",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "my room.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mama kazała mi posprzątać pokój.",
+        "caption": "Make somebody do: zmusić, kazać. Let somebody do: pozwolić."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Osoba w środku i zwroty bez „to”",
+    "steps": [
+      {
+        "title": "Poprosić kogoś",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "asked",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "to wait.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Poprosiła mnie, żebym poczekała.",
+        "caption": "Tak samo: tell, advise, invite, encourage, want."
+      },
+      {
+        "title": "Żeby czegoś nie robić",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "told",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "us",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "not to touch",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedział nam, żebyśmy tego nie dotykali.",
+        "caption": "„Not” stoi przed „to”."
+      },
+      {
+        "title": "Lepiej, wolałabym",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "would rather stay",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "at home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wolałabym zostać w domu.",
+        "caption": "Po „would rather” i „had better” nie ma „to”."
+      },
+      {
+        "title": "Make w stronie biernej",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "were made to leave.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Kazano nam wyjść.",
+        "caption": "W stronie biernej „to” wraca."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Z „to”",
+      "items": [
+        {
+          "label": "Od razu po czasowniku",
+          "words": [
+            {
+              "en": "afford",
+              "pl": "móc sobie pozwolić"
+            },
+            {
+              "en": "agree",
+              "pl": "zgodzić się"
+            },
+            {
+              "en": "decide",
+              "pl": "zdecydować"
+            },
+            {
+              "en": "expect",
+              "pl": "spodziewać się"
+            },
+            {
+              "en": "fail",
+              "pl": "nie zdołać"
+            },
+            {
+              "en": "hope",
+              "pl": "mieć nadzieję"
+            },
+            {
+              "en": "manage",
+              "pl": "zdołać"
+            },
+            {
+              "en": "offer",
+              "pl": "zaproponować"
+            },
+            {
+              "en": "plan",
+              "pl": "planować"
+            },
+            {
+              "en": "pretend",
+              "pl": "udawać"
+            },
+            {
+              "en": "promise",
+              "pl": "obiecać"
+            },
+            {
+              "en": "refuse",
+              "pl": "odmówić"
+            },
+            {
+              "en": "seem",
+              "pl": "wydawać się"
+            },
+            {
+              "en": "want",
+              "pl": "chcieć"
+            }
+          ]
+        },
+        {
+          "label": "Z osobą w środku",
+          "words": [
+            {
+              "en": "ask",
+              "pl": "prosić"
+            },
+            {
+              "en": "advise",
+              "pl": "radzić"
+            },
+            {
+              "en": "allow",
+              "pl": "pozwalać"
+            },
+            {
+              "en": "encourage",
+              "pl": "zachęcać"
+            },
+            {
+              "en": "invite",
+              "pl": "zapraszać"
+            },
+            {
+              "en": "persuade",
+              "pl": "przekonać"
+            },
+            {
+              "en": "warn",
+              "pl": "ostrzegać"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bez „to”",
+      "items": [
+        {
+          "label": "Zawsze",
+          "words": [
+            {
+              "en": "can, must, should",
+              "pl": "modalne"
+            },
+            {
+              "en": "let somebody",
+              "pl": "pozwolić"
+            },
+            {
+              "en": "make somebody",
+              "pl": "kazać, zmusić"
+            },
+            {
+              "en": "had better",
+              "pl": "lepiej, żeby"
+            },
+            {
+              "en": "would rather",
+              "pl": "wolałabym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Zwroty z „to”",
+      "items": [
+        {
+          "label": "Przydatne",
+          "words": [
+            {
+              "en": "be about to",
+              "pl": "mieć właśnie coś zrobić"
+            },
+            {
+              "en": "would like to",
+              "pl": "chciałabym"
+            },
+            {
+              "en": "would prefer to",
+              "pl": "wolałabym"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I’d like to…",
+          "pl": "Chciałabym…",
+          "example": "I’d like to order a pizza, please."
+        },
+        {
+          "en": "I’d rather not.",
+          "pl": "Wolałabym nie.",
+          "example": "Do you want to talk about it? I’d rather not."
+        },
+        {
+          "en": "Let me know if…",
+          "pl": "Daj znać, jeśli…",
+          "example": "Let me know if you need anything."
+        },
+        {
+          "en": "Let me think.",
+          "pl": "Niech pomyślę.",
+          "example": "What’s his name? Let me think."
+        },
+        {
+          "en": "I was about to…",
+          "pl": "Właśnie miałam…",
+          "example": "I was about to call you."
+        },
+        {
+          "en": "You’d better…",
+          "pl": "Lepiej…",
+          "example": "You’d better take a jacket. It’s cold."
+        },
+        {
+          "en": "It made me laugh.",
+          "pl": "Rozśmieszyło mnie to.",
+          "example": "I loved that film. It made me laugh."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i liście",
+      "items": [
+        {
+          "en": "I have decided to…",
+          "pl": "Postanowiłam…",
+          "example": "I have decided to apply for the job."
+        },
+        {
+          "en": "I would like to inform you that…",
+          "pl": "Chciałabym poinformować, że…",
+          "example": "I would like to inform you that the course is full."
+        },
+        {
+          "en": "It allows people to…",
+          "pl": "Pozwala ludziom…",
+          "example": "It allows people to save time."
+        },
+        {
+          "en": "Schools should encourage students to…",
+          "pl": "Szkoły powinny zachęcać uczniów, żeby…",
+          "example": "Schools should encourage students to read more."
+        },
+        {
+          "en": "Many people can’t afford to…",
+          "pl": "Wielu ludzi nie stać na…",
+          "example": "Many people can’t afford to buy a flat."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He refused to answer.",
+      "pl": "Odmówił odpowiedzi."
+    },
+    {
+      "en": "My parents let me go out.",
+      "pl": "Rodzice pozwalają mi wychodzić."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She made me to cry.",
+      "right": "She made me cry.",
+      "why": "Po „make somebody” nie ma „to”."
+    },
+    {
+      "wrong": "I want that you help me.",
+      "right": "I want you to help me.",
+      "why": "Po „want” stoi osoba i „to”, a nie „that”."
+    }
+  ]
+}

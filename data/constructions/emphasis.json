@@ -1,0 +1,319 @@
+{
+  "id": "emphasis",
+  "section": "2.11-2.12",
+  "title": "Inne sposoby podkreślania",
+  "advanced": true,
+  "why": "Chcesz zaznaczyć jedną rzecz w zdaniu: kto, co, albo że naprawdę.",
+  "pattern": "It was … who / that. What … is. do / does / did + czasownik. What a…! How…!",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "To właśnie ona",
+        "scene": "toOla",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It was",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "Ola",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "who",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "won.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To Ola wygrała.",
+        "caption": "It is / was + to, co podkreślasz + who (osoba) lub that."
+      },
+      {
+        "title": "To, czego potrzebuję",
+        "scene": "czekolada",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "What",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "need",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "is chocolate.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Potrzebuję czekolady.",
+        "caption": "Zaczynasz od „what”, a najważniejsze zostaje na koniec."
+      },
+      {
+        "title": "Naprawdę lubię",
+        "scene": "lubie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "do",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "like",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Naprawdę to lubię!",
+        "caption": "Do, does lub did w zwykłym zdaniu wzmacnia czasownik."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Okrzyki i sprzeciw",
+    "steps": [
+      {
+        "title": "What a + rzeczownik",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "What a",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "lovely day!",
+            "role": "subject"
+          }
+        ],
+        "pl": "Jaki piękny dzień!",
+        "caption": "Rzeczownik policzalny w liczbie pojedynczej: z „a”."
+      },
+      {
+        "title": "What bez „a”",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "What",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "beautiful weather!",
+            "role": "subject"
+          }
+        ],
+        "pl": "Jaka piękna pogoda!",
+        "caption": "Niepoliczalne i liczba mnoga: bez „a”."
+      },
+      {
+        "title": "How + przymiotnik",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "How",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "interesting!",
+            "role": "subject"
+          }
+        ],
+        "pl": "Jakie to ciekawe!",
+        "caption": "Po „how” stoi sam przymiotnik."
+      },
+      {
+        "title": "A właśnie że tak",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "did",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "tell",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przecież ci mówiłam!",
+        "caption": "Tak zaprzeczasz temu, co ktoś powiedział."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Co chcesz podkreślić?",
+      "items": [
+        {
+          "label": "It was … who / that",
+          "words": [
+            {
+              "en": "It was Tom who called.",
+              "pl": "To Tom dzwonił."
+            },
+            {
+              "en": "It was yesterday that he called.",
+              "pl": "To wczoraj dzwonił."
+            },
+            {
+              "en": "It was in Rome that we met.",
+              "pl": "To w Rzymie się poznaliśmy."
+            }
+          ]
+        },
+        {
+          "label": "What …",
+          "words": [
+            {
+              "en": "What I love is the sea.",
+              "pl": "Kocham morze."
+            },
+            {
+              "en": "What he did was run away.",
+              "pl": "On po prostu uciekł."
+            }
+          ]
+        },
+        {
+          "label": "Do, does, did",
+          "words": [
+            {
+              "en": "She does work hard.",
+              "pl": "Ona naprawdę ciężko pracuje."
+            },
+            {
+              "en": "We did enjoy it.",
+              "pl": "Naprawdę nam się podobało."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What a great idea!",
+          "pl": "Świetny pomysł!",
+          "example": "Let’s have a picnic. What a great idea!"
+        },
+        {
+          "en": "What a pity!",
+          "pl": "Jaka szkoda!",
+          "example": "They’ve cancelled the show. What a pity!"
+        },
+        {
+          "en": "How kind of you!",
+          "pl": "Jak miło z twojej strony!",
+          "example": "You’ve brought flowers! How kind of you!"
+        },
+        {
+          "en": "I do hope…",
+          "pl": "Mam szczerą nadzieję…",
+          "example": "I do hope you can come."
+        },
+        {
+          "en": "What I mean is…",
+          "pl": "Chodzi mi o to, że…",
+          "example": "What I mean is that we need more time."
+        },
+        {
+          "en": "That’s what I said!",
+          "pl": "Właśnie to powiedziałam!",
+          "example": "So we have to wait? That’s what I said!"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i na ustnej",
+      "items": [
+        {
+          "en": "What is more, …",
+          "pl": "Co więcej, …",
+          "example": "It’s cheap. What is more, it’s healthy."
+        },
+        {
+          "en": "What matters most is…",
+          "pl": "Najważniejsze jest…",
+          "example": "What matters most is your health."
+        },
+        {
+          "en": "What I like about it is…",
+          "pl": "Podoba mi się w tym…",
+          "example": "What I like about it is the colour."
+        },
+        {
+          "en": "It is … that…",
+          "pl": "To właśnie…",
+          "example": "It is young people that need help."
+        },
+        {
+          "en": "The thing is that…",
+          "pl": "Rzecz w tym, że…",
+          "example": "The thing is that nobody asked us."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "It was my idea that won.",
+      "pl": "To mój pomysł wygrał."
+    },
+    {
+      "en": "He does look tired.",
+      "pl": "On naprawdę wygląda na zmęczonego."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "What a terrible weather!",
+      "right": "What terrible weather!",
+      "why": "„Weather” jest niepoliczalne, więc bez „a”."
+    },
+    {
+      "wrong": "How a nice dress!",
+      "right": "What a nice dress!",
+      "why": "Przed rzeczownikiem „what a”, a „how” przed samym przymiotnikiem."
+    }
+  ]
+}

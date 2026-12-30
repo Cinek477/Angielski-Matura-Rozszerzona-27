@@ -1,0 +1,364 @@
+{
+  "id": "clauses-reason-result",
+  "section": "2.22",
+  "title": "Dlaczego i co z tego?",
+  "why": "Przyczyna (bo, ponieważ, z powodu) i skutek (więc, dlatego).",
+  "pattern": "because / as / since + zdanie. because of / due to / owing to + rzeczownik. so / therefore / as a result + skutek",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Z powodu + rzecz",
+        "scene": "mglaLot",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The flight was delayed",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "because of",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "fog.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Lot był opóźniony z powodu mgły.",
+        "caption": "Potem sam rzeczownik. Tak samo: due to, owing to."
+      },
+      {
+        "title": "Więc: skutek",
+        "scene": "uciekl",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She missed the bus,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "walked",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Uciekł jej autobus, więc wróciła pieszo.",
+        "caption": "Oficjalniej, w nowym zdaniu: As a result, Therefore, Consequently."
+      },
+      {
+        "title": "Ponieważ + zdanie",
+        "scene": "chory",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "He isn’t at school",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "because",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "ill.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie ma go w szkole, bo jest chory.",
+        "caption": "Po „because” stoi osoba i czasownik."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Because czy because of?",
+    "steps": [
+      {
+        "title": "Because + osoba i czasownik",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "We stayed in",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "because",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "it",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was raining.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zostaliśmy w domu, bo padało.",
+        "caption": "Tak samo: as i since (ponieważ), często na początku."
+      },
+      {
+        "title": "Because of + rzecz",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "We stayed in",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "because of",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the rain.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zostaliśmy w domu z powodu deszczu.",
+        "caption": "Nie ma tu czasownika."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "We stayed in",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "because of",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "s",
+            "text": "it",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was raining.",
+            "role": "verb"
+          }
+        ],
+        "pl": "",
+        "caption": "Jest czasownik, więc samo „because”."
+      },
+      {
+        "title": "The reason why, the reason for",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "The reason why",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "I’m late is the traffic.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powód, dla którego się spóźniłam, to korki.",
+        "caption": "The reason for + rzecz: the reason for the delay."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Przyczyna",
+      "items": [
+        {
+          "label": "+ zdanie",
+          "words": [
+            {
+              "en": "because",
+              "pl": "bo, ponieważ"
+            },
+            {
+              "en": "as",
+              "pl": "ponieważ, jako że"
+            },
+            {
+              "en": "since",
+              "pl": "skoro, ponieważ"
+            }
+          ]
+        },
+        {
+          "label": "+ rzeczownik",
+          "words": [
+            {
+              "en": "because of",
+              "pl": "z powodu"
+            },
+            {
+              "en": "due to",
+              "pl": "z powodu"
+            },
+            {
+              "en": "owing to",
+              "pl": "z powodu"
+            },
+            {
+              "en": "on account of",
+              "pl": "z powodu (oficjalnie)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Skutek",
+      "items": [
+        {
+          "label": "W tym samym zdaniu",
+          "words": [
+            {
+              "en": "so",
+              "pl": "więc"
+            }
+          ]
+        },
+        {
+          "label": "Na początku nowego zdania",
+          "words": [
+            {
+              "en": "Therefore,",
+              "pl": "dlatego"
+            },
+            {
+              "en": "As a result,",
+              "pl": "w rezultacie"
+            },
+            {
+              "en": "Consequently,",
+              "pl": "w konsekwencji"
+            },
+            {
+              "en": "As a consequence,",
+              "pl": "w konsekwencji"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "That’s why…",
+          "pl": "Właśnie dlatego…",
+          "example": "I was ill. That’s why I didn’t come."
+        },
+        {
+          "en": "because of you",
+          "pl": "przez ciebie, dzięki tobie",
+          "example": "I’m late because of you!"
+        },
+        {
+          "en": "just because",
+          "pl": "po prostu, bo tak",
+          "example": "Why did you buy it? Just because."
+        },
+        {
+          "en": "So what?",
+          "pl": "No i co z tego?",
+          "example": "It’s raining. So what?"
+        },
+        {
+          "en": "since you’re here",
+          "pl": "skoro już tu jesteś",
+          "example": "Since you’re here, can you help me?"
+        }
+      ]
+    },
+    {
+      "label": "W rozprawce i liście",
+      "items": [
+        {
+          "en": "The main reason for this is…",
+          "pl": "Główny powód to…",
+          "example": "The main reason for this is the lack of money."
+        },
+        {
+          "en": "As a result, …",
+          "pl": "W rezultacie…",
+          "example": "Many people drive to work. As a result, the air is dirty."
+        },
+        {
+          "en": "Therefore, …",
+          "pl": "Dlatego…",
+          "example": "It is cheap and healthy. Therefore, I recommend it."
+        },
+        {
+          "en": "due to the fact that…",
+          "pl": "z powodu tego, że…",
+          "example": "I am writing due to the fact that my order has not arrived."
+        },
+        {
+          "en": "for this reason",
+          "pl": "z tego powodu",
+          "example": "For this reason, I decided to stay."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Since it’s late, let’s take a taxi.",
+      "pl": "Skoro jest późno, weźmy taksówkę."
+    },
+    {
+      "en": "The match was cancelled due to the snow.",
+      "pl": "Mecz odwołano z powodu śniegu."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "We’re late because of the bus broke down.",
+      "right": "We’re late because the bus broke down.",
+      "why": "Jest czasownik, więc samo „because”."
+    },
+    {
+      "wrong": "Because I was tired, so I went to bed.",
+      "right": "Because I was tired, I went to bed.",
+      "why": "Albo because, albo so. Nigdy oba."
+    }
+  ]
+}

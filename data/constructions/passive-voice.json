@@ -1,0 +1,429 @@
+{
+  "id": "passive-voice",
+  "section": "2.10",
+  "title": "Strona bierna w różnych czasach",
+  "why": "Ważne jest to, co się stało, a nie kto to zrobił.",
+  "pattern": "be w odpowiednim czasie + III forma",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Nieważne, kto",
+        "scene": "zamek",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The castle",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "built",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "in 1350.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zamek zbudowano w 1350 roku.",
+        "caption": "Liczy się zamek i data, a nie budowniczowie."
+      },
+      {
+        "title": "Właśnie teraz",
+        "scene": "drzewo",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The tree",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is being",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "cut down.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Drzewo jest właśnie ścinane.",
+        "caption": "Continuous w stronie biernej: is being + III forma."
+      },
+      {
+        "title": "Celowo pomijamy sprawcę",
+        "scene": "sokWypity",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "All the juice",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "drunk!",
+            "role": "verb"
+          }
+        ],
+        "pl": "Cały sok został wypity!",
+        "caption": "Nie mówisz, kto to zrobił. Czasem to grzeczniejsze."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "It",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "is",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "made",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "here.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "It",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "isn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "made",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "here.",
+          "role": "rest"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Is",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "it",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "made",
+          "role": "verb"
+        },
+        {
+          "id": "r",
+          "text": "here?",
+          "role": "rest"
+        }
+      ]
+    }
+  ],
+  "formsNote": "Czas pokazuje tylko „be”. III forma nigdy się nie zmienia.",
+  "extra": {
+    "title": "„Be” zmienia się razem z czasem",
+    "steps": [
+      {
+        "title": "Przyszłość",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "finished",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "tomorrow.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "To będzie skończone jutro.",
+        "caption": "Will + be + III forma."
+      },
+      {
+        "title": "Czasownik modalny",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "done",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "today.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "To musi być zrobione dzisiaj.",
+        "caption": "Must, can, should + be + III forma."
+      },
+      {
+        "title": "Going to",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is going to be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "repaired.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To zostanie naprawione.",
+        "caption": "Is going to + be + III forma."
+      },
+      {
+        "title": "Wcześniejsza przeszłość",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "stolen",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "before we arrived.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zostało skradzione, zanim przyjechaliśmy.",
+        "caption": "Had + been + III forma."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Od strony czynnej do biernej",
+      "items": [
+        {
+          "label": "Teraźniejszość",
+          "words": [
+            "makes → is made",
+            "is making → is being made",
+            "has made → has been made"
+          ]
+        },
+        {
+          "label": "Przeszłość",
+          "words": [
+            "made → was made",
+            "was making → was being made",
+            "had made → had been made"
+          ]
+        },
+        {
+          "label": "Przyszłość i modalne",
+          "words": [
+            "will make → will be made",
+            "will have made → will have been made",
+            "must make → must be made",
+            "may have made → may have been made"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kto i czym?",
+      "items": [
+        {
+          "label": "Sprawca: by",
+          "words": [
+            {
+              "en": "written by a student",
+              "pl": "napisane przez studenta"
+            }
+          ]
+        },
+        {
+          "label": "Narzędzie: with",
+          "words": [
+            {
+              "en": "cut with a knife",
+              "pl": "przecięte nożem"
+            }
+          ]
+        },
+        {
+          "label": "Przyimek zostaje na końcu",
+          "words": [
+            {
+              "en": "He was laughed at.",
+              "pl": "Śmiano się z niego."
+            },
+            {
+              "en": "It must be paid for.",
+              "pl": "Trzeba za to zapłacić."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Na co dzień",
+      "items": [
+        {
+          "en": "I was born in…",
+          "pl": "Urodziłam się w…",
+          "example": "I was born in 2008."
+        },
+        {
+          "en": "It’s made of…",
+          "pl": "Jest zrobione z…",
+          "example": "This ring is made of silver."
+        },
+        {
+          "en": "It’s called…",
+          "pl": "To się nazywa…",
+          "example": "The village is called Kąty."
+        },
+        {
+          "en": "I’ve been told that…",
+          "pl": "Powiedziano mi, że…",
+          "example": "I’ve been told that you play the guitar."
+        },
+        {
+          "en": "It can’t be done.",
+          "pl": "Tego się nie da zrobić.",
+          "example": "I’m sorry, but it can’t be done."
+        },
+        {
+          "en": "The shop is closed.",
+          "pl": "Sklep jest zamknięty.",
+          "example": "It’s Sunday. The shop is closed."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Something must be done about…",
+          "pl": "Trzeba coś zrobić z…",
+          "example": "Something must be done about air pollution."
+        },
+        {
+          "en": "It should be remembered that…",
+          "pl": "Należy pamiętać, że…",
+          "example": "It should be remembered that not everyone has a car."
+        },
+        {
+          "en": "This problem can be solved by…",
+          "pl": "Ten problem można rozwiązać przez…",
+          "example": "This problem can be solved by building new roads."
+        },
+        {
+          "en": "Animals are often treated…",
+          "pl": "Zwierzęta są często traktowane…",
+          "example": "Animals are often treated badly."
+        },
+        {
+          "en": "More money should be spent on…",
+          "pl": "Więcej pieniędzy należy wydawać na…",
+          "example": "More money should be spent on education."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "English is spoken here.",
+      "pl": "Mówimy tu po angielsku."
+    },
+    {
+      "en": "When was it invented?",
+      "pl": "Kiedy to wynaleziono?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The house built in 1990.",
+      "right": "The house was built in 1990.",
+      "why": "Bez „was” wychodzi, że dom sam coś zbudował."
+    },
+    {
+      "wrong": "It is making in Poland.",
+      "right": "It is made in Poland.",
+      "why": "Strona bierna wymaga III formy, a nie -ing."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "question-tags",
+  "section": "2.17",
+  "title": "Pytania rozłączne",
+  "why": "Krótkie „prawda?” na końcu zdania. Po angielsku zależy od tego, co było wcześniej.",
+  "pattern": "zdanie twierdzące, + przeczący ogonek. Zdanie przeczące, + twierdzący ogonek",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Zdanie „tak”, ogonek „nie”",
+        "scene": "zimno",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It’s",
+            "role": "subject"
+          },
+          {
+            "id": "r",
+            "text": "cold,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "isn’t it?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zimno, prawda?",
+        "caption": "Powtarzasz czasownik ze zdania i zmieniasz znak: is → isn’t."
+      },
+      {
+        "title": "Zdanie „nie”, ogonek „tak”",
+        "scene": "bezMiesa",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "doesn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "eat",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "meat,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "does he?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "On nie je mięsa, prawda?",
+        "caption": "Zdanie jest przeczące, więc ogonek twierdzący."
+      },
+      {
+        "title": "Let’s … shall we?",
+        "scene": "naPlaze",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Let’s",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "go",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "to the beach,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "shall we?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Chodźmy na plażę, dobrze?",
+        "caption": "Po „Let’s” i „Let’s not” zawsze „shall we?”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Ogonki, które trzeba zapamiętać",
+    "steps": [
+      {
+        "title": "I am → aren’t I",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I’m",
+            "role": "subject"
+          },
+          {
+            "id": "r",
+            "text": "late,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "aren’t I?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Spóźniłam się, prawda?",
+        "caption": "Nie ma formy „amn’t I”."
+      },
+      {
+        "title": "Rozkaz → will you",
+        "tokens": [
+          {
+            "id": "v",
+            "text": "Wait",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a minute,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "will you?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Poczekaj chwilę, dobrze?",
+        "caption": "Tak samo po zakazie: Don’t tell him, will you?"
+      },
+      {
+        "title": "Never, hardly, nobody",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "t",
+            "text": "never",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "calls,",
+            "role": "verb"
+          },
+          {
+            "id": "t2",
+            "text": "does she?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Ona nigdy nie dzwoni, prawda?",
+        "caption": "W zdaniu jest już przeczenie, więc ogonek twierdzący."
+      },
+      {
+        "title": "Everyone → they",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Everyone",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "there,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "weren’t they?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Wszyscy tam byli, prawda?",
+        "caption": "Everyone, nobody → they. Nothing → it."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Skąd wziąć czasownik?",
+      "items": [
+        {
+          "label": "Jest w zdaniu",
+          "words": [
+            "She is ill → isn’t she?",
+            "They can swim → can’t they?",
+            "You haven’t eaten → have you?"
+          ]
+        },
+        {
+          "label": "Zwykły czasownik: do, does, did",
+          "words": [
+            "You like tea → don’t you?",
+            "He lives here → doesn’t he?",
+            "They left → didn’t they?"
+          ]
+        },
+        {
+          "label": "There is",
+          "words": [
+            "There’s no milk → is there?"
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Nice day, isn’t it?",
+          "pl": "Ładny dzień, prawda?",
+          "example": "Hello! Nice day, isn’t it?"
+        },
+        {
+          "en": "You’re joking, aren’t you?",
+          "pl": "Żartujesz, prawda?",
+          "example": "£200 for a T-shirt? You’re joking, aren’t you?"
+        },
+        {
+          "en": "You don’t mind, do you?",
+          "pl": "Nie masz nic przeciwko, prawda?",
+          "example": "I took your pen. You don’t mind, do you?"
+        },
+        {
+          "en": "Let’s go, shall we?",
+          "pl": "Chodźmy, dobrze?",
+          "example": "It’s late. Let’s go, shall we?"
+        },
+        {
+          "en": "It’s not fair, is it?",
+          "pl": "To niesprawiedliwe, prawda?",
+          "example": "He always wins. It’s not fair, is it?"
+        },
+        {
+          "en": "You will help me, won’t you?",
+          "pl": "Pomożesz mi, prawda?",
+          "example": "The boxes are heavy. You will help me, won’t you?"
+        }
+      ]
+    },
+    {
+      "label": "Na ustnej",
+      "items": [
+        {
+          "en": "It’s a good idea, isn’t it?",
+          "pl": "To dobry pomysł, prawda?",
+          "example": "We could go by train. It’s a good idea, isn’t it?"
+        },
+        {
+          "en": "You don’t like it, do you?",
+          "pl": "Nie podoba ci się to, prawda?",
+          "example": "You look unhappy. You don’t like it, do you?"
+        },
+        {
+          "en": "That would be better, wouldn’t it?",
+          "pl": "Tak byłoby lepiej, prawda?",
+          "example": "Let’s meet at noon. That would be better, wouldn’t it?"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "You can swim, can’t you?",
+      "pl": "Umiesz pływać, prawda?"
+    },
+    {
+      "en": "Nothing happened, did it?",
+      "pl": "Nic się nie stało, prawda?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She lives here, isn’t she?",
+      "right": "She lives here, doesn’t she?",
+      "why": "„Lives” to zwykły czasownik, więc „does”."
+    },
+    {
+      "wrong": "I’m right, amn’t I?",
+      "right": "I’m right, aren’t I?",
+      "why": "Wyjątek: po „I am” ogonek „aren’t I”."
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "conditional-3-mixed",
+  "section": "2.18",
+  "title": "Tryb trzeci i mieszane",
+  "why": "Gdybanie o przeszłości, której już nie zmienisz, i o jej skutkach dzisiaj.",
+  "pattern": "3: If + Past Perfect, would have + III forma. Mieszany: If + Past Perfect, would + czasownik (teraz)",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Trzeci: żal",
+        "scene": "zaspala",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "set",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the alarm, she",
+            "role": "rest"
+          },
+          {
+            "id": "a2",
+            "text": "wouldn’t have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "overslept.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Gdyby nastawiła budzik, nie zaspałaby.",
+        "caption": "Nie nastawiła i zaspała. Przeszłości nie da się zmienić."
+      },
+      {
+        "title": "Trzeci: co by było",
+        "scene": "zgubieni",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "they",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "taken",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a map, they",
+            "role": "rest"
+          },
+          {
+            "id": "a2",
+            "text": "wouldn’t have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "got",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "lost.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdyby wzięli mapę, nie zgubiliby się.",
+        "caption": "Obie części dotyczą przeszłości."
+      },
+      {
+        "title": "Mieszany: skutek teraz",
+        "scene": "spieczony",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "used",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "sun cream, he",
+            "role": "rest"
+          },
+          {
+            "id": "a2",
+            "text": "wouldn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "red now.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdyby użył kremu, nie byłby teraz czerwony.",
+        "caption": "Warunek w przeszłości, a skutek widać dziś: „would” bez „have”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Jak to złożyć?",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would have",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "known,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "I would have come.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po „if” nie ma „would”."
+      },
+      {
+        "title": "Trzeci",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "I would have come.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym wiedziała, przyszłabym.",
+        "caption": "If + had + III forma, would have + III forma."
+      },
+      {
+        "title": "Mieszany: dawniej → dziś",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "slept,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "I wouldn’t be tired now.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym się wyspała, nie byłabym teraz zmęczona.",
+        "caption": "Słowo „now” podpowiada zwykłe „would”."
+      },
+      {
+        "title": "Mieszany: cecha → dawniej",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "were",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "braver, I would have told him yesterday.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym była odważniejsza, powiedziałabym mu wczoraj.",
+        "caption": "Cecha jest stała (Past Simple), a skutek w przeszłości."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Cztery wzory obok siebie",
+      "items": [
+        {
+          "label": "Tryb",
+          "words": [
+            {
+              "en": "1: If I see him, I’ll tell him.",
+              "pl": "jeśli go zobaczę"
+            },
+            {
+              "en": "2: If I saw him, I’d tell him.",
+              "pl": "gdybym go teraz zobaczyła"
+            },
+            {
+              "en": "3: If I had seen him, I’d have told him.",
+              "pl": "gdybym go wtedy zobaczyła"
+            }
+          ]
+        },
+        {
+          "label": "Mieszane",
+          "words": [
+            {
+              "en": "If I had eaten, I wouldn’t be hungry.",
+              "pl": "wtedy → teraz"
+            },
+            {
+              "en": "If I spoke French, I’d have got the job.",
+              "pl": "zawsze → wtedy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Skrót ’d",
+      "items": [
+        {
+          "label": "Dwa znaczenia",
+          "words": [
+            {
+              "en": "I’d known = I had known",
+              "pl": "przed III formą"
+            },
+            {
+              "en": "I’d go = I would go",
+              "pl": "przed formą podstawową"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "If I had known, …",
+          "pl": "Gdybym wiedziała…",
+          "example": "If I had known, I would have told you."
+        },
+        {
+          "en": "It would have been better if…",
+          "pl": "Byłoby lepiej, gdyby…",
+          "example": "It would have been better if we had stayed."
+        },
+        {
+          "en": "You could have told me!",
+          "pl": "Mogłeś mi powiedzieć!",
+          "example": "I waited for an hour. You could have told me!"
+        },
+        {
+          "en": "What would have happened if…?",
+          "pl": "Co by się stało, gdyby…?",
+          "example": "What would have happened if we had missed the plane?"
+        },
+        {
+          "en": "I wouldn’t have done it without you.",
+          "pl": "Nie zrobiłabym tego bez ciebie.",
+          "example": "Thanks for your help! I wouldn’t have done it without you."
+        },
+        {
+          "en": "If it hadn’t been for…",
+          "pl": "Gdyby nie…",
+          "example": "If it hadn’t been for Tom, we would have lost."
+        }
+      ]
+    },
+    {
+      "label": "W opowiadaniu",
+      "items": [
+        {
+          "en": "If I had listened to…, I wouldn’t have…",
+          "pl": "Gdybym posłuchała…",
+          "example": "If I had listened to my mum, I wouldn’t have got ill."
+        },
+        {
+          "en": "Things would be different now if…",
+          "pl": "Teraz byłoby inaczej, gdyby…",
+          "example": "Things would be different now if he had stayed."
+        },
+        {
+          "en": "I would never have…",
+          "pl": "Nigdy bym nie…",
+          "example": "I would never have guessed that she was a doctor."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "If you had asked, I would have helped.",
+      "pl": "Gdybyś poprosiła, pomogłabym."
+    },
+    {
+      "en": "If we had left earlier, we’d be there now.",
+      "pl": "Gdybyśmy wyjechali wcześniej, już byśmy tam byli."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have known, I’d have come.",
+      "right": "If I had known, I’d have come.",
+      "why": "Po „if” Past Perfect, bez „would”."
+    },
+    {
+      "wrong": "She would have went.",
+      "right": "She would have gone.",
+      "why": "Po „would have” stoi III forma."
+    }
+  ]
+}

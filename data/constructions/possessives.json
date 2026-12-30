@@ -1,0 +1,337 @@
+{
+  "id": "possessives",
+  "section": "2.11-2.12",
+  "title": "Formy dzierżawcze",
+  "why": "Do kogo coś należy: ’s, of albo mine, yours, hers.",
+  "pattern": "osoba + ’s: Ola’s bike. Rzecz: of. Bez rzeczownika: mine, yours, his, hers, ours, theirs",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Osoba: ’s",
+        "scene": "rowerOli",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This is",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "Ola’s bike.",
+            "role": "subject"
+          }
+        ],
+        "pl": "To jest rower Oli.",
+        "caption": "Najpierw właściciel z ’s, potem rzecz."
+      },
+      {
+        "title": "Rzecz: of",
+        "scene": "nogaStolu",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The leg of the table",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "broken.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Noga stołu jest złamana.",
+        "caption": "Przy rzeczach i pojęciach zwykle „of”."
+      },
+      {
+        "title": "Bez rzeczownika",
+        "scene": "kubki",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This cup is",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "mine",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "and that one is",
+            "role": "rest"
+          },
+          {
+            "id": "s2",
+            "text": "yours.",
+            "role": "subject"
+          }
+        ],
+        "pl": "Ten kubek jest mój, a tamten twój.",
+        "caption": "„My” wymaga rzeczownika, „mine” go zastępuje."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Gdzie postawić apostrof?",
+    "steps": [
+      {
+        "title": "Jedna osoba",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "the",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "girl’s",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "room",
+            "role": "rest"
+          }
+        ],
+        "pl": "pokój dziewczyny",
+        "caption": "Liczba pojedyncza: apostrof przed s."
+      },
+      {
+        "title": "Kilka osób",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "the",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "girls’",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "room",
+            "role": "rest"
+          }
+        ],
+        "pl": "pokój dziewczyn",
+        "caption": "Liczba mnoga na -s: sam apostrof na końcu."
+      },
+      {
+        "title": "Nieregularna liczba mnoga",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "the",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "children’s",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "room",
+            "role": "rest"
+          }
+        ],
+        "pl": "pokój dzieci",
+        "caption": "Children, men, women: znowu ’s."
+      },
+      {
+        "title": "Mój znajomy",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "a friend",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "of mine",
+            "role": "subject"
+          }
+        ],
+        "pl": "mój znajomy, jeden z wielu",
+        "caption": "Po „of” stoi mine, yours, Tom’s, a nie „me”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "My czy mine?",
+      "items": [
+        {
+          "label": "Przed rzeczownikiem → samodzielnie",
+          "words": [
+            "my → mine",
+            "your → yours",
+            "his → his",
+            "her → hers",
+            "our → ours",
+            "their → theirs"
+          ]
+        },
+        {
+          "label": "Częsta pomyłka",
+          "words": [
+            {
+              "en": "its",
+              "pl": "jego, swój (rzeczy, zwierzęcia)"
+            },
+            {
+              "en": "it’s",
+              "pl": "to jest (it is)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "’s w innych miejscach",
+      "items": [
+        {
+          "label": "Czas",
+          "words": [
+            {
+              "en": "today’s news",
+              "pl": "dzisiejsze wiadomości"
+            },
+            {
+              "en": "an hour’s delay",
+              "pl": "godzinne opóźnienie"
+            },
+            {
+              "en": "ten minutes’ walk",
+              "pl": "dziesięć minut pieszo"
+            }
+          ]
+        },
+        {
+          "label": "Dwie osoby",
+          "words": [
+            {
+              "en": "Mum and Dad’s car",
+              "pl": "wspólne auto mamy i taty"
+            },
+            {
+              "en": "Mum’s and Dad’s cars",
+              "pl": "osobne auta mamy i taty"
+            }
+          ]
+        },
+        {
+          "label": "Obie formy są dobre",
+          "words": [
+            {
+              "en": "Poland’s history",
+              "pl": "historia Polski"
+            },
+            {
+              "en": "the history of Poland",
+              "pl": "historia Polski"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Whose is this?",
+          "pl": "Czyje to jest?",
+          "example": "I found a phone. Whose is this?"
+        },
+        {
+          "en": "He’s a friend of mine.",
+          "pl": "To mój znajomy.",
+          "example": "Do you know Ben? He’s a friend of mine."
+        },
+        {
+          "en": "It’s none of your business.",
+          "pl": "To nie twoja sprawa.",
+          "example": "I won’t tell you. It’s none of your business."
+        },
+        {
+          "en": "at my friend’s",
+          "pl": "u znajomej, znajomego",
+          "example": "I’m staying at my friend’s tonight."
+        },
+        {
+          "en": "I need a good night’s sleep.",
+          "pl": "Muszę się porządnie wyspać.",
+          "example": "I’m exhausted. I need a good night’s sleep."
+        },
+        {
+          "en": "on my own",
+          "pl": "sama, samodzielnie",
+          "example": "I did it on my own."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "the advantages of…",
+          "pl": "zalety…",
+          "example": "The advantages of living in a city are clear."
+        },
+        {
+          "en": "the main cause of…",
+          "pl": "główna przyczyna…",
+          "example": "The main cause of accidents is speed."
+        },
+        {
+          "en": "in today’s world",
+          "pl": "w dzisiejszym świecie",
+          "example": "In today’s world, everyone needs the internet."
+        },
+        {
+          "en": "people’s attitudes",
+          "pl": "postawy ludzi",
+          "example": "People’s attitudes to food are changing."
+        },
+        {
+          "en": "at the end of…",
+          "pl": "pod koniec…",
+          "example": "At the end of the film, she finds her family."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "My parents’ car is older than ours.",
+      "pl": "Samochód moich rodziców jest starszy niż nasz."
+    },
+    {
+      "en": "The dog hurt its leg.",
+      "pl": "Pies zranił się w łapę."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This book is my.",
+      "right": "This book is mine.",
+      "why": "Bez rzeczownika potrzebne jest „mine”."
+    },
+    {
+      "wrong": "He’s a friend of me.",
+      "right": "He’s a friend of mine.",
+      "why": "Po „a friend of” stoi mine, yours, hers."
+    }
+  ]
+}

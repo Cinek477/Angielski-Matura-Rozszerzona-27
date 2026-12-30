@@ -1,0 +1,362 @@
+{
+  "id": "conditional-other",
+  "section": "2.18",
+  "title": "Unless, in case, inwersja",
+  "why": "Inne słowa zamiast „if” oraz inwersja, czyli zdania warunkowe w ogóle bez „if”.",
+  "pattern": "unless = if not. provided that, as long as = pod warunkiem, że. in case = na wypadek, gdyby. Had I known… = If I had known…",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Chyba że",
+        "scene": "bramka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "go in",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "unless",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "you have a ticket.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie wejdziesz, chyba że masz bilet.",
+        "caption": "„Unless” to „if not”, więc bez drugiego przeczenia."
+      },
+      {
+        "title": "Na wypadek, gdyby",
+        "scene": "naWypadek",
+        "tokens": [
+          {
+            "id": "v",
+            "text": "Take",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "an umbrella",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in case",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "it rains.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Weź parasol na wypadek deszczu.",
+        "caption": "Zabezpieczasz się wcześniej. Po „in case” nie ma „will”."
+      },
+      {
+        "title": "Gdyby nie",
+        "scene": "piesObudzil",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "But for",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the dog,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "wouldn’t have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "woken up.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Gdyby nie pies, nie obudziłaby się.",
+        "caption": "But for + rzeczownik. To samo co „If it hadn’t been for…”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Inwersja: znika „if”",
+    "steps": [
+      {
+        "title": "Had",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "known,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "I would have come.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym wiedziała, przyszłabym.",
+        "caption": "If I had known → Had I known."
+      },
+      {
+        "title": "Were",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Were",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "r",
+            "text": "to choose, I’d live in Greece.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybym miała wybierać, mieszkałabym w Grecji.",
+        "caption": "If I were to choose → Were I to choose."
+      },
+      {
+        "title": "Should",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Should",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "need",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "help, call me.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gdybyś potrzebowała pomocy, zadzwoń.",
+        "caption": "If you should need → Should you need. Częste w listach formalnych."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "If",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "known,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "I would have come.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Albo „if”, albo inwersja, nigdy oba naraz."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Zamiast „if”",
+      "items": [
+        {
+          "label": "Pod warunkiem, że",
+          "words": [
+            {
+              "en": "provided (that)",
+              "pl": "pod warunkiem, że"
+            },
+            {
+              "en": "providing (that)",
+              "pl": "pod warunkiem, że"
+            },
+            {
+              "en": "on condition that",
+              "pl": "pod warunkiem, że"
+            },
+            {
+              "en": "as long as",
+              "pl": "o ile, dopóki"
+            }
+          ]
+        },
+        {
+          "label": "Inne",
+          "words": [
+            {
+              "en": "unless",
+              "pl": "chyba że, jeśli nie"
+            },
+            {
+              "en": "in case",
+              "pl": "na wypadek, gdyby"
+            },
+            {
+              "en": "suppose",
+              "pl": "przypuśćmy, że"
+            },
+            {
+              "en": "supposing",
+              "pl": "przypuśćmy, że"
+            },
+            {
+              "en": "but for",
+              "pl": "gdyby nie"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "unless you’re busy",
+          "pl": "chyba że jesteś zajęta",
+          "example": "Let’s meet at six, unless you’re busy."
+        },
+        {
+          "en": "as long as you’re careful",
+          "pl": "o ile będziesz uważać",
+          "example": "You can use my bike as long as you’re careful."
+        },
+        {
+          "en": "just in case",
+          "pl": "na wszelki wypadek",
+          "example": "Take some water, just in case."
+        },
+        {
+          "en": "Suppose we…",
+          "pl": "A gdybyśmy…",
+          "example": "Suppose we went by train instead?"
+        },
+        {
+          "en": "or else",
+          "pl": "bo inaczej",
+          "example": "Hurry up, or else we’ll be late."
+        },
+        {
+          "en": "in that case",
+          "pl": "w takim razie",
+          "example": "You’re tired? In that case, let’s go home."
+        }
+      ]
+    },
+    {
+      "label": "W liście formalnym i wypracowaniu",
+      "items": [
+        {
+          "en": "Should you have any questions, …",
+          "pl": "W razie pytań…",
+          "example": "Should you have any questions, please contact me."
+        },
+        {
+          "en": "Had I known about it, …",
+          "pl": "Gdybym o tym wiedziała…",
+          "example": "Had I known about it, I would have complained earlier."
+        },
+        {
+          "en": "provided that everyone…",
+          "pl": "pod warunkiem, że wszyscy…",
+          "example": "It will work, provided that everyone helps."
+        },
+        {
+          "en": "Unless we do something, …",
+          "pl": "Jeśli czegoś nie zrobimy…",
+          "example": "Unless we do something, the river will die."
+        },
+        {
+          "en": "But for…, … would not have…",
+          "pl": "Gdyby nie…",
+          "example": "But for their help, we would not have finished."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I won’t go unless you come with me.",
+      "pl": "Nie pójdę, chyba że pójdziesz ze mną."
+    },
+    {
+      "en": "Write it down in case you forget.",
+      "pl": "Zapisz to, żebyś nie zapomniała."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Unless you don’t hurry, we’ll be late.",
+      "right": "Unless you hurry, we’ll be late.",
+      "why": "„Unless” ma już w sobie „nie”."
+    },
+    {
+      "wrong": "Take a coat in case it will be cold.",
+      "right": "Take a coat in case it’s cold.",
+      "why": "Po „in case” nie ma „will”."
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "id": "clauses-contrast",
+  "section": "2.22",
+  "title": "Chociaż, pomimo, jednak",
+  "why": "Dwie rzeczy do siebie nie pasują: padało, a ona i tak wyszła.",
+  "pattern": "although / even though + zdanie. despite / in spite of + rzeczownik albo -ing. However, … while / whereas",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Chociaż + zdanie",
+        "scene": "spacerDeszcz",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Although",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "it was raining,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "for a walk.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Chociaż padało, poszła na spacer.",
+        "caption": "Po „although” stoi osoba i czasownik. Mocniej: even though."
+      },
+      {
+        "title": "Pomimo + -ing",
+        "scene": "maratonczyk",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Despite",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "being",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "80, he runs marathons.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mimo że ma 80 lat, biega maratony.",
+        "caption": "Po „despite” i „in spite of” rzeczownik albo -ing."
+      },
+      {
+        "title": "Podczas gdy",
+        "scene": "goryMorze",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She loves the mountains,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "while",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "prefers",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the sea.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ona kocha góry, podczas gdy on woli morze.",
+        "caption": "Porównujesz dwie osoby lub rzeczy. To samo: whereas."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Jedno zdanie na cztery sposoby",
+    "steps": [
+      {
+        "title": "Although",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Although",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "it was raining,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "out.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Chociaż padało, wyszliśmy.",
+        "caption": "Potem osoba i czasownik."
+      },
+      {
+        "title": "Despite + rzecz",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Despite",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the rain,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "out.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pomimo deszczu wyszliśmy.",
+        "caption": "Potem sam rzeczownik."
+      },
+      {
+        "title": "Despite the fact that",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Despite the fact that",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "it was raining,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "out.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mimo że padało, wyszliśmy.",
+        "caption": "Dodajesz „the fact that” i możesz wstawić całe zdanie."
+      },
+      {
+        "title": "Pułapka: despite of",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Despite of",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "the rain,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "out.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Despite jest bez „of”, a in spite z „of”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Co stoi po czym?",
+      "items": [
+        {
+          "label": "Zdanie",
+          "words": [
+            {
+              "en": "although",
+              "pl": "chociaż"
+            },
+            {
+              "en": "though",
+              "pl": "chociaż"
+            },
+            {
+              "en": "even though",
+              "pl": "mimo że"
+            },
+            {
+              "en": "but",
+              "pl": "ale"
+            }
+          ]
+        },
+        {
+          "label": "Rzeczownik lub -ing",
+          "words": [
+            {
+              "en": "despite",
+              "pl": "pomimo"
+            },
+            {
+              "en": "in spite of",
+              "pl": "pomimo"
+            }
+          ]
+        },
+        {
+          "label": "Nowe zdanie",
+          "words": [
+            {
+              "en": "However,",
+              "pl": "jednak"
+            },
+            {
+              "en": "Nevertheless,",
+              "pl": "mimo to"
+            },
+            {
+              "en": "Still,",
+              "pl": "mimo wszystko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Though na końcu",
+      "items": [
+        {
+          "label": "Potocznie",
+          "words": [
+            {
+              "en": "It was expensive. It’s nice, though.",
+              "pl": "Było drogie. Ale za to ładne."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "It was good, though.",
+          "pl": "Ale i tak było dobrze.",
+          "example": "The film was long. It was good, though."
+        },
+        {
+          "en": "even so",
+          "pl": "a jednak, mimo to",
+          "example": "It’s expensive. Even so, I want it."
+        },
+        {
+          "en": "Still, …",
+          "pl": "Ale i tak…",
+          "example": "It rained all day. Still, we had fun."
+        },
+        {
+          "en": "in spite of everything",
+          "pl": "mimo wszystko",
+          "example": "In spite of everything, we’re still friends."
+        },
+        {
+          "en": "on the other hand",
+          "pl": "z drugiej strony",
+          "example": "It’s far. On the other hand, it’s cheap."
+        }
+      ]
+    },
+    {
+      "label": "W rozprawce",
+      "items": [
+        {
+          "en": "However, some people think that…",
+          "pl": "Jednak niektórzy uważają, że…",
+          "example": "However, some people think that it is a waste of time."
+        },
+        {
+          "en": "Although many people…, …",
+          "pl": "Chociaż wielu ludzi…",
+          "example": "Although many people love cars, bikes are healthier."
+        },
+        {
+          "en": "Despite these problems, …",
+          "pl": "Pomimo tych problemów…",
+          "example": "Despite these problems, I believe it is worth trying."
+        },
+        {
+          "en": "Nevertheless, …",
+          "pl": "Niemniej jednak…",
+          "example": "It is difficult. Nevertheless, we should try."
+        },
+        {
+          "en": "…, whereas others…",
+          "pl": "…, podczas gdy inni…",
+          "example": "Some people like cities, whereas others prefer the country."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "In spite of the cold, he wore shorts.",
+      "pl": "Pomimo zimna miał na sobie szorty."
+    },
+    {
+      "en": "She’s rich. However, she isn’t happy.",
+      "pl": "Jest bogata. Jednak nie jest szczęśliwa."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Despite of the noise, I fell asleep.",
+      "right": "Despite the noise, I fell asleep.",
+      "why": "Despite bez „of”."
+    },
+    {
+      "wrong": "Although it was late, but we stayed.",
+      "right": "Although it was late, we stayed.",
+      "why": "Albo although, albo but."
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "modal-deduction-past",
+  "section": "2.6",
+  "title": "Przypuszczenia o przeszłości",
+  "why": "Zgadujesz, co się stało, na podstawie śladów.",
+  "pattern": "must / can’t / may / might / could + have + III forma. Czynność w toku: + have been + -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Na pewno tak było",
+        "scene": "pusteCiasto",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The dog",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "eaten",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the cake.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pies na pewno zjadł ciasto.",
+        "caption": "Ślady nie zostawiają wątpliwości: must have + III forma."
+      },
+      {
+        "title": "Na pewno tak nie było",
+        "scene": "sucho",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can’t have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "rained.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Na pewno nie padało.",
+        "caption": "Wszystko suche, więc to niemożliwe. Tak samo „couldn’t have”."
+      },
+      {
+        "title": "Być może tak było",
+        "scene": "krzeslo",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "might have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "missed",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the bus.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Może uciekł mu autobus.",
+        "caption": "Nie wiesz, dlaczego go nie ma. Tak samo „may have” i „could have”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Jeszcze trzy ważne rzeczy",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "forgot",
+            "role": "verb",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "about it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Między „must” a III formą zawsze stoi „have”."
+      },
+      {
+        "title": "Może nie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "may not have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "noticed",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "us.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Może nas nie zauważyli.",
+        "caption": "Brak pewności: may not have, might not have."
+      },
+      {
+        "title": "Coś wtedy trwało",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must have been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "crying.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Na pewno płakała.",
+        "caption": "Czynność w toku: have been + -ing."
+      },
+      {
+        "title": "Must have czy should have?",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "should have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "called.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Powinien był zadzwonić.",
+        "caption": "To nie przypuszczenie, tylko pretensja. „He must have called” to „na pewno dzwonił”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Jak bardzo jesteś pewna?",
+      "items": [
+        {
+          "label": "Tak",
+          "words": [
+            {
+              "en": "must have left",
+              "pl": "na pewno wyszedł"
+            }
+          ]
+        },
+        {
+          "label": "Nie wiadomo",
+          "words": [
+            {
+              "en": "may have left",
+              "pl": "może wyszedł"
+            },
+            {
+              "en": "might have left",
+              "pl": "może wyszedł"
+            },
+            {
+              "en": "could have left",
+              "pl": "może wyszedł"
+            },
+            {
+              "en": "might not have left",
+              "pl": "może nie wyszedł"
+            }
+          ]
+        },
+        {
+          "label": "Nie",
+          "words": [
+            {
+              "en": "can’t have left",
+              "pl": "na pewno nie wyszedł"
+            },
+            {
+              "en": "couldn’t have left",
+              "pl": "na pewno nie wyszedł"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "To samo innymi słowami",
+      "items": [
+        {
+          "label": "Przydatne w parafrazach",
+          "words": [
+            {
+              "en": "I’m sure he did it",
+              "pl": "na pewno → must have done"
+            },
+            {
+              "en": "I’m sure he didn’t do it",
+              "pl": "na pewno nie → can’t have done"
+            },
+            {
+              "en": "perhaps he did it",
+              "pl": "może → might have done"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I must have left it at home.",
+          "pl": "Musiałam zostawić to w domu.",
+          "example": "I can’t find my phone. I must have left it at home."
+        },
+        {
+          "en": "You must have been terrified!",
+          "pl": "Na pewno byłaś przerażona!",
+          "example": "You saw a bear? You must have been terrified!"
+        },
+        {
+          "en": "It can’t have been easy.",
+          "pl": "To na pewno nie było łatwe.",
+          "example": "You raised three children alone. It can’t have been easy."
+        },
+        {
+          "en": "Something must have happened.",
+          "pl": "Coś musiało się stać.",
+          "example": "He’s never late. Something must have happened."
+        },
+        {
+          "en": "I may have made a mistake.",
+          "pl": "Mogłam popełnić błąd.",
+          "example": "Can you check this? I may have made a mistake."
+        },
+        {
+          "en": "It could have been worse.",
+          "pl": "Mogło być gorzej.",
+          "example": "I only broke a finger. It could have been worse."
+        }
+      ]
+    },
+    {
+      "label": "Opowiadanie i opis",
+      "items": [
+        {
+          "en": "Someone must have…",
+          "pl": "Ktoś na pewno…",
+          "example": "Someone must have opened the window."
+        },
+        {
+          "en": "They might have been waiting for…",
+          "pl": "Może czekali na…",
+          "example": "They might have been waiting for a bus."
+        },
+        {
+          "en": "She must have been feeling…",
+          "pl": "Na pewno czuła się…",
+          "example": "She must have been feeling lonely."
+        },
+        {
+          "en": "He can’t have known that…",
+          "pl": "Na pewno nie wiedział, że…",
+          "example": "He can’t have known that we were there."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "They must have gone out.",
+      "pl": "Na pewno wyszli."
+    },
+    {
+      "en": "She can’t have said that.",
+      "pl": "Ona na pewno tego nie powiedziała."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He must had an accident.",
+      "right": "He must have had an accident.",
+      "why": "Po „must” zawsze „have”, a potem III forma."
+    },
+    {
+      "wrong": "It mustn’t have rained.",
+      "right": "It can’t have rained.",
+      "why": "„Na pewno nie” to „can’t have”."
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makieta: angielski do matury</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tlo:#eceef1; --karta:#fff; --tekst:#2f3038; --cichy:#5c5e6a; --linia:#cfd2d9;
+  --grafit:#3b3c46; --grafit2:#4b4c58; --na-grafit:#f6f3f4;
+  --kwiat:#f2b3c3; --kwiat-ciemny:#a63a5b; --lisc:#8fb39c;
+  --dobrze:#2c6b49; --dobrze-tlo:#dcefe3; --zle:#9c2f3f; --zle-tlo:#f9e0e3;
+  --r-osoba:#d5e2f6; --r-posilkowy:#f8d3dd; --r-czasownik:#d3e8d9; --r-sygnal:#f5e4a8; --r-reszta:#e6e7eb;
+}
+[data-motyw=ciemny]{
+  --tlo:#26272e; --karta:#33343d; --tekst:#f1eff1; --cichy:#b9bac4; --linia:#50525e;
+  --grafit:#1d1e24; --grafit2:#3a3b46; --kwiat-ciemny:#f2b3c3;
+  --dobrze:#a9dcbc; --dobrze-tlo:#2c4537; --zle:#f5b5be; --zle-tlo:#51303a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:400 1.0625rem/1.5 "Atkinson Hyperlegible Next",system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;font-weight:600;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(1.75rem,5vw,2.5rem)} h2{font-size:1.375rem}
+button,input,textarea{font:inherit;color:inherit} button{cursor:pointer}
+:focus-visible{outline:3px solid var(--kwiat-ciemny);outline-offset:3px}
+.cichy{color:var(--cichy)}
+
+/* układ */
+.nawigacja{position:fixed;inset:auto 0 0;z-index:5;display:flex;background:var(--grafit);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.nawigacja button{flex:1;min-width:0;min-height:52px;border:0;border-radius:12px;background:none;color:var(--na-grafit);font-size:.78rem;display:grid;place-items:center;align-content:center;gap:2px}
+.nawigacja svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nawigacja [aria-current]{background:var(--kwiat);color:#2f3038;font-weight:600}
+.nawigacja :focus-visible,.gora :focus-visible{outline-color:var(--kwiat)}
+main{padding:0 16px 104px;max-width:1040px;margin:auto}
+.ekran{padding-top:28px;display:grid;gap:24px}
+.ekran>*{min-width:0}
+
+/* belka i tłumacz */
+.belka{position:sticky;top:0;z-index:4;background:var(--grafit);color:var(--na-grafit);display:flex;justify-content:flex-end;gap:10px;padding:8px 16px}
+.belka button{min-height:44px;border:1px solid #85879a;border-radius:99px;background:none;padding:0 14px;font-size:.9375rem}
+.belka [aria-checked=true]{background:var(--kwiat);border-color:var(--kwiat);color:#2f3038;font-weight:600}
+.belka :focus-visible{outline-color:var(--kwiat)}
+.tl .w{cursor:help;text-decoration:underline dotted 2px var(--lisc);text-underline-offset:5px;border-radius:4px}
+.tl .w:hover,.w.otwarte{background:var(--r-sygnal);color:#2f3038}
+.dymek{position:absolute;z-index:6;width:min(300px,calc(100vw - 24px));background:var(--grafit);color:var(--na-grafit);border:1px solid #85879a;border-radius:16px;padding:14px 16px;display:grid;gap:8px}
+.dymek[hidden]{display:none}
+.dymek strong{font:600 1.25rem/1.2 Gabarito,system-ui,sans-serif}
+.dymek button{min-height:44px;border:1px solid #85879a;border-radius:12px;background:none;padding:0 12px;font-size:.9375rem}
+.dymek :focus-visible{outline-color:var(--kwiat)}
+/* moduły */
+.klocek.przed{background:var(--r-posilkowy)}.klocek.konc{background:var(--r-czasownik)}
+.tekst{font-size:1.1875rem;line-height:1.75;max-width:62ch}
+.luka{display:inline-block;min-width:7em;border-bottom:3px solid var(--kwiat-ciemny);line-height:1.2}
+.wstawione{background:var(--dobrze-tlo);border-radius:4px}
+textarea.pole{min-height:200px;padding:14px 16px;resize:vertical;line-height:1.6}
+.miara{height:12px;border-radius:9px;background:var(--linia);overflow:hidden}.miara i{display:block;height:100%;background:var(--lisc);width:0}
+.spis{border:0;margin:0;padding:0;display:grid;gap:4px}.spis legend{font:600 1.375rem Gabarito,system-ui,sans-serif;margin-bottom:8px}
+.spis label{display:flex;gap:12px;align-items:center;min-height:44px}.spis input{width:22px;height:22px;accent-color:var(--kwiat-ciemny);flex:none}
+.wiersz.modul{grid-template-columns:1fr auto}.modul small{display:block;color:var(--cichy);font-size:.9375rem}
+summary{min-height:44px;cursor:pointer;font-weight:600;padding:8px 0}
+
+/* start */
+.gora{background:var(--grafit);color:var(--na-grafit);margin:0 -16px;padding:24px 20px 20px;border-radius:0 0 28px 28px}
+.szukaj{display:block;width:100%;margin-top:16px;min-height:52px;border:0;border-radius:14px;padding:0 18px;background:#fff;color:#2f3038}
+.szukaj::placeholder{color:#5c5e6a}
+.drzewko{display:block;width:100%;max-width:440px;height:auto;margin:8px auto 0}
+.podpis-drzewka{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;text-align:center}
+.podpis-drzewka button{min-height:44px;border:1px solid #85879a;border-radius:99px;background:none;padding:0 14px;font-size:.9375rem}
+.szybkie{display:grid;gap:12px}
+.dwie{display:grid;gap:32px}
+.powtorki{border:0;text-align:left;border-radius:22px;background:var(--kwiat);color:#2f3038;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.powtorki strong{font:600 1.5rem/1.2 Gabarito,system-ui,sans-serif;display:block}
+.powtorki svg{width:52px;flex:none}
+.wiersze{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--linia)}
+.wiersze li{border-bottom:1px solid var(--linia)}
+.wiersz{width:100%;min-height:56px;border:0;background:none;text-align:left;padding:10px 4px;display:grid;grid-template-columns:3.4rem 1fr auto;gap:8px;align-items:center}
+.wiersz:hover .nazwa{text-decoration:underline;text-underline-offset:4px}
+.numer{font-weight:700;color:var(--kwiat-ciemny);font-variant-numeric:tabular-nums}
+.stan{font-size:.875rem;color:var(--cichy)}
+
+/* przyciski */
+.guzik{min-height:48px;border-radius:14px;border:2px solid var(--grafit2);background:none;padding:8px 18px;font-weight:600}
+.guzik.glowny{background:var(--grafit2);color:#fff}
+.guzik:disabled{opacity:.4;cursor:default}
+[data-motyw=ciemny] .guzik{border-color:#8a8c9b}
+[data-motyw=ciemny] .guzik.glowny{background:var(--kwiat);border-color:var(--kwiat);color:#2f3038}
+.rzad{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* fiszka */
+.scena{perspective:1200px;max-width:560px;width:100%;margin:auto}
+.fiszka{position:relative;display:block;width:100%;height:300px;border:0;background:none;padding:0;transform-style:preserve-3d;transition:transform .45s}
+.fiszka.odwrocona{transform:rotateY(180deg)}
+.strona{position:absolute;inset:0;backface-visibility:hidden;border-radius:26px;padding:24px;display:grid;place-content:center;gap:12px;text-align:center;background:var(--karta);border:1px solid var(--linia)}
+.strona.tyl{transform:rotateY(180deg);background:var(--grafit);color:var(--na-grafit);border:0}
+.slowo{font:600 2rem/1.15 Gabarito,system-ui,sans-serif}
+.oceny{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:560px;width:100%;margin:auto}
+.oceny .guzik{padding:8px 4px}
+.oceny small{display:block;font-weight:400}
+
+/* konstrukcja */
+.plansza{background:var(--karta);border-radius:26px;padding:24px 18px;display:grid;gap:20px;min-width:0}
+.zdanie{display:flex;flex-wrap:wrap;gap:8px;min-height:74px;align-content:start}
+.klocek{display:grid;justify-items:center;gap:2px;color:#2f3038;border-radius:12px;padding:7px 12px;font-size:1.1875rem;font-weight:600;background:var(--r-reszta)}
+.klocek small{font-size:.75rem;font-weight:400}
+.osoba{background:var(--r-osoba)}.posilkowy{background:var(--r-posilkowy)}.czasownik{background:var(--r-czasownik)}.sygnal{background:var(--r-sygnal)}
+.klocek.blad{outline:2px dashed var(--zle)}
+.os{position:relative;height:112px;margin:0 6px}
+.os::before{content:"";position:absolute;left:0;right:0;top:62px;height:3px;border-radius:3px;background:var(--linia)}
+.teraz{position:absolute;left:78%;top:22px;height:58px;border-left:3px solid var(--tekst)}
+.teraz span,.podpis{position:absolute;white-space:nowrap;font-size:.875rem;transform:translateX(-50%)}
+.teraz span{top:-24px;font-weight:700}
+.odcinek{position:absolute;top:56px;height:15px;border-radius:9px;background:var(--lisc);transition:left .6s,width .6s,opacity .4s}
+.kropka{position:absolute;top:51px;width:25px;height:25px;margin-left:-12px;border-radius:50%;background:var(--kwiat);border:3px solid var(--kwiat-ciemny);transition:left .6s}
+.podpis{top:86px;transition:left .6s}
+.objasnienie{font-size:1.125rem;max-width:62ch;min-height:5em}
+.kroki{color:var(--cichy);margin-left:auto;font-variant-numeric:tabular-nums}
+#wyniki:empty{display:none}
+.uwagi{display:grid;align-content:start;gap:12px}
+.porownanie{display:grid;gap:4px;padding-left:16px;border-left:4px solid var(--kwiat)}
+.porownanie del{color:var(--zle)} .porownanie strong{color:var(--dobrze)}
+
+/* quiz i błędy */
+.pytanie{font:600 1.5rem/1.35 Gabarito,system-ui,sans-serif;max-width:32ch}
+.odpowiedzi{display:grid;gap:10px;max-width:560px}
+.odpowiedzi .guzik{text-align:left;background:var(--karta)}
+.pole{min-height:52px;width:100%;border:2px solid var(--grafit2);border-radius:14px;background:var(--karta);padding:0 16px}
+[data-motyw=ciemny] .pole{border-color:#8a8c9b}
+.wynik{border-radius:16px;padding:16px 18px;max-width:62ch}
+.wynik.tak{background:var(--dobrze-tlo)}.wynik.nie{background:var(--zle-tlo)}
+.formularz{display:grid;gap:14px;max-width:560px}
+.formularz label{display:grid;gap:4px;font-weight:600}
+.wpis{padding:16px 0;border-bottom:1px solid var(--linia);display:grid;gap:4px}
+.wpis del{color:var(--zle)}.wpis strong{color:var(--dobrze)}
+
+@media(min-width:860px){
+  body{padding-left:112px}
+  .nawigacja{inset:0 auto 0 0;width:112px;flex-direction:column;justify-content:center;gap:8px;padding:12px}
+  .nawigacja button{flex:none;min-height:72px;font-size:.9375rem}
+  main{padding:0 40px 64px}
+  .ekran{padding-top:44px}
+  .gora{margin:0;padding:28px 36px 24px;border-radius:0 0 36px 36px}
+  .start{padding-top:0}
+  .powitanie{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+  .dwie{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .plansza{padding:36px}
+  .klocek{font-size:1.5rem;padding:10px 16px}
+}
+.start{padding-top:0}
+.stan{display:flex;align-items:center;gap:8px}.stan svg{width:26px;height:26px;flex:none}
+.rosnie .pien{stroke-dasharray:1;stroke-dashoffset:1;animation:pien 1.3s ease-out forwards}
+.rosnie .rozkwit{transform:scale(0);animation:rozkwit .6s cubic-bezier(.3,1.5,.5,1) forwards;animation-delay:calc(.35s + var(--i)*.07s)}
+@keyframes pien{to{stroke-dashoffset:0}}@keyframes rozkwit{to{transform:scale(1)}}
+.koniec{justify-items:center;text-align:center;padding-top:48px}
+.koniec svg{width:190px;height:190px}
+.koniec .rozkwit{animation-delay:calc(var(--i)*.1s)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rosnie .pien{animation:none;stroke-dashoffset:0}.rosnie .rozkwit{animation:none;transform:none}}
+</style>
+</head>
+<body>
+<nav class="nawigacja" aria-label="Główna"></nav>
+<div class="belka"><button id="tl" role="switch" aria-checked="true" aria-label="Tłumacz słówek">Tłumacz: włączony</button><button data-motyw-zmien>Ciemny motyw</button></div>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<div class="dymek" id="dymek" role="dialog" aria-label="Tłumaczenie" hidden></div>
+
+<script>
+// Makieta wyglądu: przykładowe dane, nic się nie zapisuje. Właściwa aplikacja powstanie osobno.
+const $ = s => document.querySelector(s);
+const spokojnie = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+const slowka = [
+  ['1.1','Człowiek',2,'1.1'],['1.2','Życie prywatne',2],['1.3','Miejsce zamieszkania',2],['1.4','Państwo i społeczeństwo',1],
+  ['1.5','Edukacja',1],['1.6','Nauka i technika',0],['1.7','Praca',0],['1.8','Zakupy i usługi',0],['1.9','Żywienie',0],
+  ['1.10','Zdrowie',0],['1.11','Sport',0],['1.12','Świat przyrody',0],['1.13','Podróżowanie i turystyka',0],['1.14','Kultura',0]];
+const gramatyka = [
+  ['2.1','Czasy teraźniejsze',2],['2.2','Czasy Perfect',1,'perfect'],['2.3','Czasy przeszłe, would i used to',0],['2.4','Czasy przyszłe',0],
+  ['2.5','Czasowniki modalne 1',0],['2.6','Czasowniki modalne 2',0],['2.7-2.8','Rzeczownik, przedimki',0],['2.9','Składnia czasowników',0],['2.10','Strona bierna',0],
+  ['2.11-2.12','Formy dzierżawcze, inwersja i formy emfatyczne',0,'inwersja'],['2.13','Przymiotniki',0],['2.14','Przysłówki',0],['2.15','Mowa zależna',0],['2.16','Pytania pośrednie',0],
+  ['2.17','Pytania rozłączne, dopowiedzenia',0],['2.18','Zdania warunkowe',0],['2.19','Wyrażanie życzeń i preferencji',0],['2.20','Przyimki',0],['2.21','Zdania przydawkowe',0],
+  ['2.22','Zdania okolicznikowe',0],['2.23','Zaimki',0],['2.24','There is, it is',0]];
+const moje=[];
+const stany = ['nowy','w trakcie','opanowany'];
+
+const fiszki = [
+  ['outgoing','towarzyski, otwarty','She’s so outgoing that she makes friends everywhere.'],
+  ['take after somebody','być podobnym do kogoś z rodziny','Everyone says I take after my grandmother.'],
+  ['short-tempered','porywczy','He gets short-tempered when he’s tired.'],
+  ['get on with somebody','dogadywać się z kimś','I get on really well with my cousin.'],
+  ['self-confident','pewny siebie','Acting classes made her more self-confident.']];
+
+const konstrukcje = {
+  perfect:{numer:'2.2',tytul:'Present Perfect czy Past Simple?',po:'Oba mówią o przeszłości. Różnica: czy łączysz ją z „teraz”.',
+    kroki:[
+      {z:[['i','I','osoba'],['v','lost','czasownik'],['r','my keys',''],['s','yesterday.','sygnal']],os:{k:30,p:'wczoraj'},o:'Past Simple. Wiadomo kiedy, a ten moment już się skończył. Na osi to jeden punkt, bez związku z „teraz”.'},
+      {z:[['i','I','osoba'],['h','have','posilkowy'],['v','lost','czasownik'],['r','my keys.','']],os:{k:30,p:'kiedyś',od:30,do:78},o:'Present Perfect. Nie mówisz kiedy, bo liczy się skutek: nadal nie masz kluczy. Dlatego odcinek sięga do „teraz”.'},
+      {z:[['i','I','osoba'],['h','have','posilkowy'],['v','lived','czasownik'],['r','here',''],['s','for six years.','sygnal']],os:{k:14,p:'6 lat temu',od:14,do:78},o:'Coś zaczęło się w przeszłości i trwa. Po polsku powiesz „mieszkam tu od sześciu lat”, a po angielsku potrzebujesz Perfect.'}],
+    wzor:'have / has + III forma',
+    zle:'I have lost my keys yesterday.',dobrze:'I lost my keys yesterday.',czemu:'„Yesterday” zamyka moment w przeszłości, więc Perfect tu nie pasuje.'},
+  inwersja:{numer:'2.11-2.12',tytul:'Inwersja po „never”',po:'Podkreśla to, co mówisz, i brzmi bardziej formalnie.',
+    kroki:[
+      {z:[['i','I','osoba'],['h','had','posilkowy'],['n','never','sygnal'],['v','seen','czasownik'],['r','such a view.','']],o:'Zwykłe zdanie: najpierw osoba, potem „had”.'},
+      {z:[['n','Never','sygnal'],['i','I','osoba'],['h','had','posilkowy'],['v','seen','czasownik'],['r','such a view.','']],zle:['i','h'],o:'Przenosisz „never” na początek, żeby je podkreślić. To jeszcze nie jest poprawne zdanie.'},
+      {z:[['n','Never','sygnal'],['h','had','posilkowy'],['i','I','osoba'],['v','seen','czasownik'],['r','such a view.','']],o:'„Had” wskakuje przed osobę, tak jak w pytaniu. Gotowe.'}],
+    wzor:'Never + had + osoba + III forma',
+    zle:'Never I had seen such a view.',dobrze:'Never had I seen such a view.',czemu:'Po „never” na początku zdania potrzebny jest szyk pytania.'},
+  decide:{numer:'3.3.7',tytul:'Rodzina słowa „decide”',po:'Jedno słowo, a z niego kolejne. Zobacz, co się dokleja i jak zmienia się pisownia.',
+    kroki:[
+      {z:[['s','decide','rdzen']],o:'Czasownik: decydować.'},
+      {z:[['s','deci','rdzen'],['k','sion','konc']],o:'Rzeczownik: decyzja. Końcówka „-de” znika, a wchodzi „-sion”.'},
+      {z:[['s','deci','rdzen'],['k','sive','konc']],o:'Przymiotnik: zdecydowany, stanowczy.'},
+      {z:[['p','in','przed'],['s','deci','rdzen'],['k','sive','konc']],o:'Przeciwieństwo: niezdecydowany. Dokładasz „in-” z przodu.'},
+      {z:[['p','in','przed'],['s','deci','rdzen'],['k','sive','konc'],['l','ly','konc']],o:'Przysłówek: w sposób niezdecydowany. „-ly” dochodzi na końcu.'}],
+    wzor:'-sion: rzeczownik, -sive: przymiotnik, -ly: przysłówek, in-: przeciwieństwo',
+    zle:'She made a difficult decide.',dobrze:'She made a difficult decision.',czemu:'Po „a difficult” potrzebny jest rzeczownik.'}
+};
+const slownik={
+  'moved out':['wyprowadziła się','move out'],'parents’':['rodziców','parent'],'flat':['mieszkanie','flat'],'expected':['spodziewała się','expect'],'hardest':['najtrudniejszy','hard'],'instead':['zamiast tego','instead'],'silence':['cisza','silence'],
+  'kept the radio on':['nie wyłączała radia','keep something on'],'voice':['głos','voice'],'knocked on':['zapukała do','knock on'],'neighbour’s':['sąsiadki','neighbour'],'borrow':['pożyczyć od kogoś','borrow'],'salt':['sól','salt'],
+  'sharing dinners':['jeść razem kolacje','share'],'gradually':['stopniowo','gradually'],'feel like home':['stawać się domem','feel like'],'looking back':['z perspektywy czasu','look back'],'admits':['przyznaje','admit'],'loneliness':['samotność','loneliness'],'taught':['nauczyła','teach'],'reach out to':['otwierać się na, wychodzić do','reach out to somebody'],
+  'rent':['czynsz','rent'],'lost':['zgubiłam','lose'],'keys':['klucze','key'],'yesterday':['wczoraj','yesterday'],'lived':['mieszkałam','live'],'view':['widok','view'],'seen':['widziałam','see'],'difficult':['trudny','difficult'],'decision':['decyzja','decision'],'phone':['telefon','phone']};
+const wzorzec=new RegExp('(?<![\\p{L}’])('+Object.keys(slownik).sort((a,b)=>b.length-a.length).join('|')+')(?!\\p{L})','giu');
+const en=t=>t.replace(wzorzec,m=>'<span class="w" lang="en" data-w="'+m.toLowerCase()+'">'+m+'</span>');
+const pytaniaUstne=['What do you do to relax after a long day?','Would you rather live in a city or in the country? Why?','Tell me about a person who has influenced you.'];
+const role = {osoba:'osoba',posilkowy:'posiłkowy',czasownik:'czasownik',sygnal:'sygnał','':'reszta',rdzen:'rdzeń',przed:'przedrostek',konc:'końcówka'};
+
+const quiz = [
+  {p:'I ___ here for six years and I still love it.',o:['live','have lived','lived'],d:['have lived'],w:'Coś zaczęło się w przeszłości i nadal trwa, a „for six years” mówi, jak długo.'},
+  {p:'She ___ (lose) her phone yesterday.',d:['lost'],w:'„Yesterday” zamyka moment w przeszłości, więc Past Simple.'},
+  {p:'Never ___ such a beautiful view. (I / see, przed tamtą chwilą)',d:['had i seen'],w:'Po „never” na początku zdania potrzebny jest szyk pytania: had + I + seen.'}];
+const bledy = [{z:'I have seen him last week.',d:'I saw him last week.',s:'książka, s. 100',t:'2.2'}];
+
+const S = {pelne:false,umie:0,ust:0,czyt:null,ekran:'start',fiszka:0,odwr:false,kon:null,krok:0,pyt:0,odp:null,formularz:false};
+const esc = t => t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const ikony = {
+  start:['Start','<path d="M4 11 12 4l8 7v9H4z"/>'],
+  slowka:['Słówka','<rect x="4" y="7" width="13" height="13" rx="2"/><path d="M8 4h12v12"/>'],
+  gramatyka:['Gramatyka','<path d="M3 12h18M7 8v8M16 8v8"/>'],
+  cwicz:['Ćwicz','<path d="m5 12 5 5L20 6"/>'],
+  bledy:['Błędy','<path d="M6 3h12v18l-6-4-6 4z"/>']};
+
+const platki=(a,b,srodek='#a63a5b')=>[0,72,144,216,288].map((k,i)=>`<g transform="rotate(${k})"><path class="rozkwit" style="--i:${i}" d="M0 0C-9-3-10-14-4-17Q0-13 4-17C10-14 9-3 0 0Z" fill="${i%2?a:b}"/></g>`).join('')+[36,108,180,252,324].map(k=>`<g transform="rotate(${k})" stroke="${srodek}"><path d="M0-3V-8" stroke-width="1"/><circle cy="-8.5" r=".9" fill="${srodek}"/></g>`).join('')+`<circle r="3" fill="${srodek}"/>`;
+function kwiat(x,y,stan){
+  const w=stan===2?platki('#f2b3c3','#f8cdd8'):stan===1?'<path d="M0 8C-10 4-8-8-2-12Q0-9 2-12C8-8 10 4 0 8Z" fill="#f2b3c3"/><path d="M0 8C-4 2-3-6 0-10 3-6 4 2 0 8Z" fill="#f8cdd8"/><path d="M-7 4Q0 13 7 4L0 10Z" fill="#8fb39c" stroke="#8fb39c" stroke-width="2" stroke-linejoin="round"/>':'<path d="M0 6C-6 3-5-5 0-8 5-5 6 3 0 6Z" fill="#8fb39c"/>';
+  return `<g transform="translate(${x} ${y})">${w}</g>`;
+}
+const ikonaStanu=n=>`<svg viewBox="-19 -19 38 38" aria-hidden="true">${kwiat(0,n===2?0:2,n)}</svg>`;
+let uroslo=false;
+// czubki gałęzi w kolejności działów 1.1-1.14: [x, y, skąd wyrasta x, y]
+const czubki=[[150,122,152,181],[264,120,246,174],[200,36,201,90],[76,108,100,147],[332,112,298,147],[146,58,199,128],[240,62,202,108],[112,84,126,161],[292,88,280,160],[174,90,198,152],[230,104,198,152],[56,150,104,150],[346,158,298,147],[108,200,146,178]];
+function drzewko(){
+  const P='#b9a2a8',grube=[['M200 298C205 256 189 230 198 178',13],['M197 212C172 182 132 178 100 147',7],['M198 206C228 176 266 172 298 147',7],['M198 192C195 150 205 116 201 88',9]];
+  let g=grube.map(([d,w])=>`<path class="pien" pathLength="1" d="${d}" stroke="${P}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`).join('');
+  let galezie='',liscie='',kwiaty='',n=0;
+  const w=(x,y,i,t,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><g class="rozkwit" style="--i:${i}">${t.replace(/class="rozkwit" /g,'')}</g></g>`;
+  slowka.forEach((d,i)=>{
+    const [x,y,sx,sy]=czubki[i],st=S.pelne?2:d[2],kat=Math.atan2(y-sy,x-sx)*180/Math.PI,mx=(x+sx)/2+(y-sy)*.12,my=(y+sy)/2-(x-sx)*.12;
+    galezie+=`<path class="pien" pathLength="1" d="M${sx} ${sy}Q${mx.toFixed(1)} ${my.toFixed(1)} ${x} ${y}" stroke="${P}" stroke-width="3.5" fill="none" stroke-linecap="round"/>`;
+    [-48,48].forEach((o,j)=>{liscie+=`<g transform="translate(${mx.toFixed(1)} ${my.toFixed(1)}) rotate(${(kat+o).toFixed(0)})"><g class="rozkwit" style="--i:${i}"><path d="M0 0C5-8 16-8 23 0 16 7 5 7 0 0Z" fill="${(i+j)%3?'#7da08a':'#8fb39c'}"/></g></g>`});
+    if(st===2){n++;[[-22,8,.7],[20,12,.62],[3,-23,.66]].forEach(([a,b,k],j)=>kwiaty+=w(x+a,y+b,i+j+5,kwiat(0,0,2),k))}
+    kwiaty+=w(x,y,i+4,kwiat(0,0,st),st===2?1.3:st===1?1.25:1.1);
+  });
+  const k=uroslo?'':'rosnie';uroslo=true;
+  return `<svg class="drzewko ${k}" viewBox="26 0 350 304" role="img" aria-label="Drzewko: rozkwitło ${n} z 14 działów słownictwa"><path d="M120 299Q200 288 282 299" stroke="#7da08a" stroke-width="5" fill="none" stroke-linecap="round"/>${g}${galezie}${liscie}${kwiaty}</svg>`;
+}
+const brak=()=>{const [,n,a]=S.kon.split('|');return `<div class="ekran"><div><button class="guzik" data-idz="${S.ekran}">Wszystkie działy</button></div><div><p class="numer">${n}</p><h1>${a}</h1></div><p>Ten dział dostanie treść we właściwej aplikacji. W makiecie możesz zobaczyć gotowy przykład.</p><div><button class="guzik glowny" data-idz="${S.ekran}" data-kon="${S.ekran==='slowka'?'1.1':'perfect'}">Pokaż przykład</button></div></div>`};
+const lista = (t,cel) => `<ul class="wiersze">${t.map(([n,a,s,k])=>`<li><button class="wiersz" data-idz="${cel}" data-kon="${k||'brak|'+n+'|'+a}"><span class="numer">${n}</span><span class="nazwa">${a}</span><span class="stan">${stany[s]}${ikonaStanu(s)}</span></button></li>`).join('')}</ul>`;
+
+const widoki = {
+  start(){
+    const dni=Math.max(0,Math.ceil((new Date(2027,4,7)-new Date())/864e5));
+    return `<div class="ekran start"><header class="gora">
+      <div class="powitanie"><div><p style="margin-bottom:14px">${dni} dni do matury</p>
+      <h1>Cześć!<br>Co dziś ćwiczysz?</h1>
+      <input class="szukaj" type="search" aria-label="Szukaj działu" placeholder="Numer z książki albo temat, np. 2.2"></div>
+      <div><div id="drzewko">${drzewko()}</div><div class="podpis-drzewka"><span>Każdy opanowany dział słownictwa zakwita.</span><button data-pelne>${S.pelne?'Pokaż obecny stan':'Zobacz całe w kwiatach'}</button></div></div></div></header>
+      <div id="wyniki"></div>
+      <div class="szybkie">
+        <button class="powtorki" data-idz="slowka" data-kon="1.1"><span><strong>5 fiszek do powtórki</strong>Około minuty</span><svg viewBox="-20 -20 40 40" aria-hidden="true">${platki('#fff','#fdeef2')}</svg></button>
+        <div class="rzad"><button class="guzik" data-idz="gramatyka" data-kon="perfect">Wróć do 2.2 Czasy Perfect</button><button class="guzik" data-dodaj>Dopisz błąd z książki</button></div>
+      </div>
+      <div class="dwie"><section><h2>Słownictwo</h2>${lista(slowka.slice(0,5),'slowka')}</section><section><h2>Gramatyka</h2>${lista(gramatyka.slice(0,5),'gramatyka')}</section></div></div>`;
+  },
+  slowka(){
+    if(!S.kon) return `<div class="ekran"><h1>Słówka</h1>${moje.length?`<button class="powtorki" data-idz="slowka" data-kon="moje"><span><strong>Moje słówka</strong>Dodane z tłumacza: ${moje.length}</span></button>`:'<p class="cichy">Słówka dodane z tłumacza pojawią się tutaj jako osobny zestaw.</p>'}${lista(slowka,'slowka')}</div>`;
+    if(S.kon.startsWith('brak')) return brak();
+    const talia=S.kon==='moje'?moje:fiszki,f=talia[S.fiszka];
+    if(!f) return `<div class="ekran koniec"><svg class="rosnie" viewBox="-20 -20 40 40" aria-hidden="true">${platki('#f2b3c3','#f8cdd8')}</svg><h1>Zrobione!</h1><p>Umiesz: ${S.umie} z ${talia.length}. Reszta wróci w kolejnych powtórkach.</p><div class="rzad"><button class="guzik glowny" data-idz="start">Wróć na start</button><button class="guzik" data-idz="slowka" data-kon="${S.kon}">Jeszcze raz</button></div></div>`;
+    return `<div class="ekran"><div><button class="guzik" data-idz="slowka">Wszystkie działy</button></div><div><h1>${S.kon==='moje'?'Moje słówka':'1.1 Człowiek'}</h1><p class="cichy">Fiszka ${S.fiszka+1} z ${talia.length}</p></div>
+      <div class="scena"><button class="fiszka ${S.odwr?'odwrocona':''}" data-odwroc aria-label="${S.odwr?esc(f[1]+'. '+f[2]):f[0]+'. Pokaż tłumaczenie'}">
+        <span class="strona"><span class="slowo">${f[0]}</span><span class="cichy">Dotknij, żeby odwrócić</span></span>
+        <span class="strona tyl"><span class="slowo">${f[1]}</span><span>${f[2]}</span></span></button></div>
+      <div class="oceny" ${S.odwr?'':'style="visibility:hidden"'}>
+        <button class="guzik" data-ocen>Nie umiem<small>jutro</small></button><button class="guzik" data-ocen>Prawie<small>za 3 dni</small></button><button class="guzik glowny" data-ocen="1">Umiem<small>za tydzień</small></button></div>
+      <div class="rzad" style="justify-content:center"><button class="guzik" data-mow>Posłuchaj wymowy</button></div></div>`;
+  },
+  gramatyka(){
+    if(!S.kon) return `<div class="ekran"><h1>Gramatyka</h1><p class="cichy">Przykłady z animacją: 2.2 i 2.11-2.12.</p>${lista(gramatyka,'gramatyka')}</div>`;
+    if(S.kon.startsWith('brak')) return brak();
+    const k=konstrukcje[S.kon];
+    return `<div class="ekran"><div><button class="guzik" ${S.ekran==='gramatyka'?'data-lista':'data-idz="cwicz"'}>${S.ekran==='gramatyka'?'Wszystkie działy':'Wszystkie ćwiczenia'}</button></div>
+      <div><p class="numer">${k.numer}</p><h1>${k.tytul}</h1><p class="cichy">${k.po}</p></div>
+      <section class="plansza" aria-label="Animacja krok po kroku"><div class="zdanie" id="zdanie"></div>
+        ${k.kroki[0].os?`<div class="os" id="os" aria-hidden="true"><div class="teraz"><span>teraz</span></div><div class="odcinek"></div><div class="kropka"></div><div class="podpis"></div></div>`:''}
+        <p class="objasnienie" id="obj" aria-live="polite"></p>
+        <div class="rzad"><button class="guzik" id="wstecz" data-krok="-1">Wstecz</button><button class="guzik glowny" id="dalej" data-krok="1">Dalej</button><span class="kroki" id="licznik"></span></div></section>
+      <div class="dwie"><section class="uwagi"><h2>Wzór</h2><p>${k.wzor}</p></section>
+      <section class="uwagi"><h2>Częsty błąd</h2><div class="porownanie"><del>${k.zle}</del><strong>${en(k.dobrze)}</strong><span>${k.czemu}</span></div></section></div>
+      ${S.ekran==='gramatyka'?'<div><button class="guzik glowny" data-idz="quiz">Przećwicz w quizie</button></div>':''}</div>`;
+  },
+  quiz(){
+    if(S.pyt>=quiz.length) return `<div class="ekran"><h1>Koniec quizu</h1><p>Pomyłki znajdziesz w zeszycie błędów.</p><div class="rzad"><button class="guzik glowny" data-od-nowa>Jeszcze raz</button><button class="guzik" data-idz="bledy">Zobacz błędy</button></div></div>`;
+    const q=quiz[S.pyt];
+    return `<div class="ekran"><p class="cichy">Pytanie ${S.pyt+1} z ${quiz.length}</p><h1 class="pytanie">${S.odp?en(q.p):q.p}</h1>
+      ${q.o?`<div class="odpowiedzi">${q.o.map(o=>`<button class="guzik" data-odp="${o}" ${S.odp?'disabled':''}>${o}</button>`).join('')}</div>`
+      :`<form class="formularz" id="odpowiedz"><label>Uzupełnij lukę<input class="pole" name="o" autocomplete="off" autocapitalize="off" spellcheck="false" value="${S.odp?esc(S.odp.t):''}" ${S.odp?'disabled':''}></label><div><button class="guzik glowny" ${S.odp?'disabled':''}>Sprawdź</button></div></form>`}
+      <div aria-live="polite">${S.odp?`<div class="wynik ${S.odp.ok?'tak':'nie'}"><strong>${S.odp.ok?'Dobrze!':'Jeszcze nie. Poprawnie: '+q.d[0].replace(' i ',' I ')}</strong><p>${q.w}</p></div>`:''}</div>
+      ${S.odp?'<div><button class="guzik glowny" data-nast>Następne</button></div>':''}</div>`;
+  },
+  cwicz(){
+    const m=[['quiz','Quizy','zadania na środki językowe','23% punktów'],['slowotworstwo','Słowotwórstwo','rodziny słów, końcówki, przedrostki','23% punktów'],['czytanie','Czytanie','krótkie teksty i wstawianie zdań','30% punktów'],['sluch','Słuch','dyktanda i szybka mowa','25% punktów'],['pisanie','Pisanie','akapity, licznik słów, samoocena','22% punktów'],['ustna','Ustna','pytania i stoper','osobny egzamin']];
+    const p=['Łączenie słów','Parafrazy','Strategie','Mini-matura','Mapa wymagań'];
+    return `<div class="ekran"><h1>Co ćwiczysz?</h1><ul class="wiersze">${m.map(([k,n,o,x])=>`<li><button class="wiersz modul" data-idz="${k}"><span><span class="nazwa">${n}</span><small>${o}</small></span><span class="stan">${x}</span></button></li>`).join('')}</ul><p class="cichy">Quizy i słowotwórstwo należą do tej samej części egzaminu. W planie są też: ${p.join(', ')}.</p></div>`;
+  },
+  slowotworstwo(){
+    S.kon='decide';
+    return widoki.gramatyka().replace(/<\/div>$/,'')+`<section class="uwagi"><h2>Uzupełnij lukę</h2><p class="pytanie">He’s too ___ to lead a team. (DECIDE)</p>
+      <details><summary>Podpowiedz mi trzema pytaniami</summary><ol><li>Jaka część mowy? Po „too” pasuje przymiotnik.</li><li>Inna forma lub liczba? Nie.</li><li>Sens przeczący? Tak, bo ktoś taki nie nadaje się na lidera.</li></ol></details>
+      ${mini('indecisive','Potrzebny jest przymiotnik o przeciwnym znaczeniu: in + decisive.')}</section></div>`;
+  },
+  czytanie(){
+    const o=['Then one evening she knocked on her neighbour’s door to borrow some salt.','However, the rent was far too high for her.','That is why she had never learnt to cook.'],w=S.czyt;
+    return `<div class="ekran"><div><button class="guzik" data-idz="cwicz">Wszystkie ćwiczenia</button></div><div><h1>A place of her own</h1><p class="cichy">1.3 Miejsce zamieszkania. Wstaw brakujące zdanie.</p></div>
+      <p class="tekst" lang="en">${en('When Maya moved out of her parents’ flat, she expected cooking to be the hardest part. Instead, it was the silence. For the first few weeks she kept the radio on just to hear somebody’s voice.')} ${w===0?'<span class="wstawione">'+en(o[0])+'</span>':'<span class="luka" role="img" aria-label="luka"></span>'} ${en('They started sharing dinners on Sundays, and gradually the new place began to feel like home. Looking back, Maya admits that loneliness taught her to reach out to other people.')}</p>
+      <div class="odpowiedzi" lang="en">${o.map((t,i)=>`<button class="guzik" data-czyt="${i}" ${w===0?'disabled':''}>${t}</button>`).join('')}</div>
+      <div aria-live="polite">${w==null?'':w===0?'<div class="wynik tak"><strong>Dobrze!</strong><p>Następne zdanie zaczyna się od „They”, więc wcześniej musi pojawić się druga osoba: sąsiadka.</p></div>':'<div class="wynik nie"><strong>Jeszcze nie.</strong><p>Spójrz na zdanie po luce. Kim są „They”?</p></div>'}</div></div>`;
+  },
+  sluch(){
+    return `<div class="ekran"><div><button class="guzik" data-idz="cwicz">Wszystkie ćwiczenia</button></div><div><h1>Dyktando</h1><p class="cichy">Posłuchaj i zapisz całe zdanie. Możesz słuchać dowolną liczbę razy.</p></div>
+      <div class="rzad"><button class="guzik glowny" data-graj="1">Odtwórz</button><button class="guzik" data-graj="0.6">Odtwórz wolniej</button></div>
+      ${mini('You should’ve told me earlier.','„Should have” w szybkiej mowie skraca się do „should’ve” i brzmi prawie jak „should of”. Zapis „should of” jest błędem.','Co słyszysz?')}</div>`;
+  },
+  pisanie(){
+    return `<div class="ekran"><div><button class="guzik" data-idz="cwicz">Wszystkie ćwiczenia</button></div><div><h1>Pracownia akapitu</h1><p class="cichy">Temat ćwiczenia: czy uczniowie powinni pracować w wakacje?</p></div>
+      <div class="dwie"><div class="formularz"><label>Twój akapit<textarea class="pole" id="praca" lang="en" spellcheck="false" placeholder="One advantage of having a summer job is…"></textarea></label>
+      <div class="miara" aria-hidden="true"><i></i></div><p id="slowa" aria-live="polite">0 słów. Cała praca na maturze: 200-250.</p></div>
+      <div class="uwagi"><fieldset class="spis"><legend>Co już masz?</legend>${['Argument w pierwszym zdaniu','Wyjaśnienie, dlaczego tak jest','Konkretny przykład','Spójnik łączący z resztą pracy'].map(x=>`<label><input type="checkbox">${x}</label>`).join('')}</fieldset>
+      <h2>Zamień nudne słowo</h2><p id="zamiana">Summer jobs give students a <strong>good</strong> experience.</p><div class="rzad">${['valuable','rewarding','useful'].map(x=>`<button class="guzik" data-zamien="${x}">${x}</button>`).join('')}</div></div></div></div>`;
+  },
+  ustna(){
+    return `<div class="ekran"><div><button class="guzik" data-idz="cwicz">Wszystkie ćwiczenia</button></div><div><h1>Rozmowa wstępna</h1><p class="cichy">Odpowiedz na głos, najlepiej kilkoma zdaniami.</p></div><p class="pytanie" lang="en">${pytaniaUstne[S.ust]}</p>
+      <div class="rzad"><button class="guzik glowny" data-graj-pyt>Posłuchaj pytania</button><button class="guzik" data-stoper>Włącz stoper na minutę</button><button class="guzik" data-inne>Inne pytanie</button></div></div>`;
+  },
+  bledy(){
+    return `<div class="ekran"><div><h1>Zeszyt błędów</h1><p class="cichy">Pomyłki z quizów trafiają tu same. Te z książki dopiszesz ręcznie.</p></div>
+      ${S.formularz?`<form class="formularz" id="nowy"><label>Co było źle?<input class="pole" name="z" required autocomplete="off"></label><label>Poprawna wersja<input class="pole" name="d" required autocomplete="off"></label><label>Dział lub strona<input class="pole" name="s" placeholder="np. 2.2 albo s. 100" autocomplete="off"></label><div class="rzad"><button class="guzik glowny">Zapisz błąd</button><button type="button" class="guzik" data-anuluj>Anuluj</button></div></form>`
+      :'<div><button class="guzik glowny" data-dodaj>Dopisz błąd</button></div>'}
+      <div>${bledy.map(b=>`<article class="wpis"><del>${esc(b.z)}</del><strong>${esc(b.d)}</strong><span class="stan">${esc([b.t,b.s].filter(Boolean).join(', '))}</span></article>`).join('')}</div></div>`;
+  }
+};
+
+const mini=(d,w,l='Twoja odpowiedź')=>`<form class="formularz" data-mini data-d="${d}" data-wyj="${w}"><label>${l}<input class="pole" name="o" autocomplete="off" autocapitalize="off" spellcheck="false"></label><div><button class="guzik glowny">Sprawdź</button></div><div aria-live="polite" class="odzew"></div></form>`;
+const norm=t=>t.toLowerCase().replace(/[’`´]/g,"'").replace(/[.!?]+$/,'').replace(/\s+/g,' ').trim();
+function odleglosc(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(p[j]+1,n[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=n}return p[b.length]}
+const mow=(t,v=1)=>{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=v;speechSynthesis.cancel();speechSynthesis.speak(u)};
+const dymek=$('#dymek');let przypiety=false,zegar,stoper;
+function ustawTl(){const on=$('#tl').getAttribute('aria-checked')==='true';document.body.classList.toggle('tl',on);$('#tl').textContent='Tłumacz: '+(on?'włączony':'wyłączony');
+  document.querySelectorAll('.w').forEach(e=>{if(on){e.tabIndex=0;e.setAttribute('role','button')}else{e.removeAttribute('tabindex');e.removeAttribute('role')}});if(!on)zamknij()}
+function zamknij(){dymek.hidden=true;przypiety=false;document.querySelector('.w.otwarte')?.classList.remove('otwarte')}
+function pokaz(e,pin){if(!document.body.classList.contains('tl'))return;zamknij();clearTimeout(zegar);przypiety=pin;e.classList.add('otwarte');
+  const [pl,baza]=slownik[e.dataset.w];
+  dymek.innerHTML=`<strong>${pl}</strong><span>Forma podstawowa: ${baza}</span><div class="rzad"><button data-slowo="${baza}">Posłuchaj</button><button data-do-fiszek="${e.dataset.w}" ${moje.some(m=>m[0]===baza)?'disabled':''}>${moje.some(m=>m[0]===baza)?'Jest w fiszkach':'Dodaj do fiszek'}</button></div>`;
+  dymek.hidden=false;const b=e.getBoundingClientRect(),W=document.documentElement.clientWidth,menu=innerWidth<860?80:0;
+  dymek.style.left=Math.max(12,Math.min(b.left,W-dymek.offsetWidth-12))+'px';
+  dymek.style.top=scrollY+(b.bottom+dymek.offsetHeight+8<innerHeight-menu?b.bottom+6:b.top-dymek.offsetHeight-6)+'px'}
+document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const w=e.target.closest('.w');if(w&&!przypiety)pokaz(w,false);else if(e.target.closest('#dymek'))clearTimeout(zegar)});
+document.addEventListener('pointerout',e=>{if(e.pointerType==='mouse'&&!przypiety&&e.target.closest('.w,#dymek')){clearTimeout(zegar);zegar=setTimeout(()=>{if(!przypiety)zamknij()},300)}});
+document.addEventListener('click',e=>{const w=e.target.closest('.w');if(w)pokaz(w,true);else if(!e.target.closest('#dymek'))zamknij()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const w=$('.w.otwarte');zamknij();w?.focus()}
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('.w')){e.preventDefault();pokaz(e.target,true);dymek.querySelector('button').focus()}});
+$('#tl').addEventListener('click',e=>{const b=e.currentTarget;b.setAttribute('aria-checked',b.getAttribute('aria-checked')!=='true');ustawTl()});
+
+function pokazKrok(){
+  const k=konstrukcje[S.kon],s=k.kroki[S.krok],box=$('#zdanie'),stare={};
+  box.querySelectorAll('.klocek').forEach(e=>stare[e.dataset.id]=e.getBoundingClientRect());
+  box.innerHTML=s.z.map(([id,t,r])=>`<span class="klocek ${r} ${s.zle?.includes(id)?'blad':''}" data-id="${id}"><span>${en(t)}</span><small>${role[r]}</small></span>`).join('');
+  if(!spokojnie&&Object.keys(stare).length) box.querySelectorAll('.klocek').forEach(e=>{
+    const a=stare[e.dataset.id],b=e.getBoundingClientRect();
+    e.animate(a?[{transform:`translate(${a.x-b.x}px,${a.y-b.y}px)`},{transform:'none'}]:[{opacity:0,transform:'scale(.6)'},{opacity:1,transform:'none'}],{duration:650,easing:'cubic-bezier(.3,.9,.3,1)'})});
+  if(s.os){const o=s.os,od=$('.odcinek');$('.kropka').style.left=o.k+'%';$('.podpis').style.left=o.k+'%';$('.podpis').textContent=o.p;
+    od.style.left=(o.od??o.k)+'%';od.style.width=((o.do??o.k)-(o.od??o.k))+'%';od.style.opacity=o.do?1:0}
+  $('#obj').textContent=s.o;$('#licznik').textContent=`${S.krok+1} z ${k.kroki.length}`;
+  $('#wstecz').disabled=!S.krok;$('#dalej').textContent=S.krok===k.kroki.length-1?'Od początku':'Dalej';ustawTl();
+}
+function rysuj(){
+  $('.nawigacja').innerHTML=Object.entries(ikony).map(([k,[n,i]])=>`<button data-idz="${k}" ${(ikony[S.ekran]?S.ekran:'cwicz')===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg>${n}</button>`).join('');
+  $('#main').innerHTML=widoki[S.ekran]();
+  if(S.kon&&$('#zdanie')) pokazKrok();
+  zamknij();ustawTl();
+}
+function idz(e,kon=null){Object.assign(S,{ekran:e,kon,krok:0,fiszka:0,umie:0,odwr:false,formularz:false,czyt:null});clearInterval(stoper);if(e==='quiz')Object.assign(S,{pyt:0,odp:null});rysuj();scrollTo(0,0);$('#main').focus({preventScroll:true})}
+function ocen(t){const q=quiz[S.pyt],n=t.trim().toLowerCase().replace(/\s+/g,' ').replace(/\.$/,''),ok=q.d.includes(n);S.odp={t,ok};
+  if(!ok)bledy.unshift({z:q.p.replace('___',t||'(brak odpowiedzi)'),d:q.p.replace('___',q.d[0].replace(' i ',' I ')),s:'quiz',t:''});rysuj();$('[data-nast]').focus()}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if('idz' in d) idz(d.idz,d.kon||null);
+  else if('motywZmien' in d){const h=document.documentElement;h.dataset.motyw=h.dataset.motyw==='ciemny'?'jasny':'ciemny';b.textContent=h.dataset.motyw==='ciemny'?'Jasny motyw':'Ciemny motyw'}
+  else if('odwroc' in d){S.odwr=!S.odwr;b.classList.toggle('odwrocona',S.odwr);$('.oceny').style.visibility=S.odwr?'':'hidden'}
+  else if('ocen' in d){S.fiszka++;S.umie+=+d.ocen||0;S.odwr=false;rysuj();($('.fiszka')||$('#main')).focus()}
+  else if('mow' in d) mow((S.kon==='moje'?moje:fiszki)[S.fiszka][0]);
+  else if('pelne' in d){S.pelne=!S.pelne;uroslo=false;$('#drzewko').innerHTML=drzewko();b.textContent=S.pelne?'Pokaż obecny stan':'Zobacz całe w kwiatach'}
+  else if('slowo' in d) mow(d.slowo);
+  else if('doFiszek' in d){const [pl,baza]=slownik[d.doFiszek];moje.push([baza,pl,'W tekście: '+d.doFiszek]);b.textContent='Dodano do fiszek';b.disabled=true}
+  else if('graj' in d) mow('You should’ve told me earlier.',+d.graj);
+  else if('grajPyt' in d) mow(pytaniaUstne[S.ust]);
+  else if('inne' in d){S.ust=(S.ust+1)%pytaniaUstne.length;clearInterval(stoper);rysuj()}
+  else if('stoper' in d){clearInterval(stoper);let n=60;const t=()=>{b.textContent=n?'Zostało '+n+' s':'Koniec czasu. Jeszcze raz?';if(!n--)clearInterval(stoper)};t();stoper=setInterval(t,1000)}
+  else if('czyt' in d){S.czyt=+d.czyt;rysuj()}
+  else if('zamien' in d) $('#zamiana strong').textContent=d.zamien;
+  else if('lista' in d) idz('gramatyka');
+  else if('krok' in d){const n=konstrukcje[S.kon].kroki.length;S.krok=(S.krok+ +d.krok+n)%n;pokazKrok()}
+  else if('odp' in d) ocen(d.odp);
+  else if('nast' in d){S.pyt++;S.odp=null;rysuj()}
+  else if('odNowa' in d) idz('quiz');
+  else if('dodaj' in d){idz('bledy');S.formularz=true;rysuj();$('.pole').focus()}
+  else if('anuluj' in d){S.formularz=false;rysuj()}
+});
+document.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+  if('mini' in e.target.dataset){const {d,wyj}=e.target.dataset,a=norm(f.get('o')),p=norm(d),box=e.target.querySelector('.odzew');
+    if(!a){box.innerHTML='<p>Najpierw wpisz odpowiedź.</p>';return}
+    const ok=a===p,blisko=!ok&&odleglosc(a,p)<=2;
+    box.innerHTML=ok?`<div class="wynik tak"><strong>Dobrze!</strong><p>${wyj}</p></div>`:`<div class="wynik nie"><strong>${blisko?'Prawie! Sprawdź pisownię.':'Jeszcze nie.'}</strong><p>${blisko?'Na maturze literówka to 0 punktów, więc popraw i spróbuj jeszcze raz.':'Spróbuj jeszcze raz.'}</p></div>`}
+  else if(e.target.id==='odpowiedz') ocen(f.get('o'));
+  else{bledy.unshift({z:f.get('z'),d:f.get('d'),s:f.get('s'),t:''});S.formularz=false;rysuj()}});
+document.addEventListener('input',e=>{if(e.target.id==='praca'){const n=e.target.value.trim().split(/\s+/).filter(Boolean).length;$('#slowa').textContent=n+(n===1?' słowo':n%10>1&&n%10<5&&(n%100<12||n%100>14)?' słowa':' słów')+'. Cała praca na maturze: 200-250.';$('.miara i').style.width=Math.min(100,n/2.5)+'%';return}
+  if(!e.target.matches('.szukaj'))return;const q=e.target.value.trim().toLowerCase();
+  const szuk=t=>t.filter(x=>(x[0]+' '+x[1]).toLowerCase().includes(q));
+  const a=szuk(slowka),g=szuk(gramatyka);
+  $('#wyniki').innerHTML=!q?'':a.length+g.length?(a.length?lista(a,'slowka'):'')+(g.length?lista(g,'gramatyka'):''):'<p>Nie ma takiego działu. Spróbuj numeru z książki, np. 2.2.</p>'});
+rysuj();
+</script>
+</body>
+</html>

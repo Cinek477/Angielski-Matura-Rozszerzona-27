@@ -1,0 +1,329 @@
+{
+  "id": "relative-defining",
+  "section": "2.21",
+  "title": "Who, which, where, whose",
+  "why": "Mówisz, o którą osobę lub rzecz ci chodzi. Bez tej informacji zdanie byłoby niejasne.",
+  "pattern": "osoba: who / that. rzecz: which / that. miejsce: where. czas: when. czyj: whose",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Osoba: who",
+        "scene": "kucharz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "A chef is a person",
+            "role": "subject"
+          },
+          {
+            "id": "t",
+            "text": "who",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "cooks.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Kucharz to osoba, która gotuje.",
+        "caption": "O ludziach: who albo that."
+      },
+      {
+        "title": "Rzecz: which",
+        "scene": "ciastoKtore",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This is the cake",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "which",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "made.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To jest ciasto, które zrobiłam.",
+        "caption": "O rzeczach i zwierzętach: which albo that."
+      },
+      {
+        "title": "Miejsce: where",
+        "scene": "kawiarnia",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This is the café",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "where",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "met.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To kawiarnia, w której się poznaliśmy.",
+        "caption": "Po „where” stoi osoba i czasownik."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Kiedy można to słowo pominąć?",
+    "steps": [
+      {
+        "title": "Można",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This is the cake",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "made.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To ciasto, które zrobiłam.",
+        "caption": "Zaraz po who, which, that stoi inna osoba (I), więc słowo może zniknąć."
+      },
+      {
+        "title": "Nie można",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I know a girl",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "who",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "speaks",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "Korean.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Znam dziewczynę, która mówi po koreańsku.",
+        "caption": "Zaraz potem stoi czasownik, więc „who” musi zostać."
+      },
+      {
+        "title": "Pułapka: podwójne it",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "This is the cake which",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "it.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "„Which” to już to ciasto, więc bez „it”."
+      },
+      {
+        "title": "Whose: czyj",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "That’s the boy",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "whose",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "dog",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is lost.",
+            "role": "verb"
+          }
+        ],
+        "pl": "To chłopak, którego pies się zgubił.",
+        "caption": "Po „whose” od razu rzeczownik, bez „the”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Które słowo?",
+      "items": [
+        {
+          "label": "Ludzie i rzeczy",
+          "words": [
+            {
+              "en": "who",
+              "pl": "który, która (człowiek)"
+            },
+            {
+              "en": "which",
+              "pl": "który, która (rzecz)"
+            },
+            {
+              "en": "that",
+              "pl": "jedno i drugie"
+            },
+            {
+              "en": "whose",
+              "pl": "którego, której (czyj?)"
+            }
+          ]
+        },
+        {
+          "label": "Miejsce i czas",
+          "words": [
+            {
+              "en": "where",
+              "pl": "gdzie, w którym"
+            },
+            {
+              "en": "when",
+              "pl": "kiedy, w którym"
+            }
+          ]
+        },
+        {
+          "label": "Bez przecinka",
+          "words": [
+            {
+              "en": "The man who called is my uncle.",
+              "pl": "po angielsku tu go nie ma"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Gdy nie znasz słowa",
+      "items": [
+        {
+          "en": "It’s a person who…",
+          "pl": "To osoba, która…",
+          "example": "It’s a person who repairs cars."
+        },
+        {
+          "en": "It’s a thing that you use to…",
+          "pl": "To rzecz, której używa się do…",
+          "example": "It’s a thing that you use to open bottles."
+        },
+        {
+          "en": "It’s a place where…",
+          "pl": "To miejsce, w którym…",
+          "example": "It’s a place where you can borrow books."
+        },
+        {
+          "en": "It’s the time when…",
+          "pl": "To czas, kiedy…",
+          "example": "It’s the time when people go on holiday."
+        }
+      ]
+    },
+    {
+      "label": "Na ustnej i w wypracowaniu",
+      "items": [
+        {
+          "en": "The person who I admire most is…",
+          "pl": "Osoba, którą najbardziej podziwiam, to…",
+          "example": "The person who I admire most is my grandma."
+        },
+        {
+          "en": "the reason why…",
+          "pl": "powód, dla którego…",
+          "example": "That’s the reason why I chose this picture."
+        },
+        {
+          "en": "People who… should…",
+          "pl": "Ludzie, którzy…, powinni…",
+          "example": "People who live in cities should walk more."
+        },
+        {
+          "en": "the first thing that…",
+          "pl": "pierwsza rzecz, która…",
+          "example": "The first thing that I noticed was the noise."
+        },
+        {
+          "en": "all (that) I need",
+          "pl": "wszystko, czego potrzebuję",
+          "example": "A quiet room is all that I need."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Do you remember the day when we met?",
+      "pl": "Pamiętasz dzień, w którym się poznaliśmy?"
+    },
+    {
+      "en": "The bag I bought is too small.",
+      "pl": "Torba, którą kupiłam, jest za mała."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The man which lives here is nice.",
+      "right": "The man who lives here is nice.",
+      "why": "O ludziach: who albo that."
+    },
+    {
+      "wrong": "That’s the film what I like.",
+      "right": "That’s the film that I like.",
+      "why": "„What” nie łączy się z rzeczownikiem."
+    }
+  ]
+}

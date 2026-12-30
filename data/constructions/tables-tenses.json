@@ -1,0 +1,603 @@
+{
+  "id": "tables-tenses",
+  "section": "2.25",
+  "title": "Wszystkie czasy",
+  "why": "Dwanaście czasów obok siebie. Zaznaczone jest to, co się zmienia.",
+  "pattern": "Simple: zwykły czasownik. Continuous: be + -ing. Perfect: have + III forma. Perfect Continuous: have been + -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Simple: fakt, zwyczaj",
+        "scene": "goryMorze",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "loves",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the mountains.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ona kocha góry.",
+        "caption": "Zwykły czasownik, tu z końcówką -s."
+      },
+      {
+        "title": "Continuous: w trakcie",
+        "scene": "spacerDeszcz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "walking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the dog.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wyprowadza psa.",
+        "caption": "Be + -ing: ktoś jest w środku czynności."
+      },
+      {
+        "title": "Perfect: skutek",
+        "scene": "samaUpiekla",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a cake.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Upiekła ciasto.",
+        "caption": "Have + III forma: ciasto już jest."
+      }
+    ]
+  },
+  "tables": [
+    {
+      "title": "Present Simple",
+      "head": [
+        "",
+        "I, you, we, they",
+        "he, she, it"
+      ],
+      "rows": [
+        [
+          "+",
+          "play",
+          "play*s*"
+        ],
+        [
+          "−",
+          "*don’t* play",
+          "*doesn’t* play"
+        ],
+        [
+          "?",
+          "*Do* you play?",
+          "*Does* she play?"
+        ],
+        [
+          "Tak",
+          "Yes, I *do*.",
+          "Yes, she *does*."
+        ],
+        [
+          "Nie",
+          "No, I *don’t*.",
+          "No, she *doesn’t*."
+        ]
+      ],
+      "note": "Zwyczaje i fakty.",
+      "link": "2.1/present-simple",
+      "group": "Czasy teraźniejsze",
+      "tone": "teraz"
+    },
+    {
+      "title": "Present Continuous",
+      "head": [
+        "",
+        "I",
+        "he, she, it",
+        "you, we, they"
+      ],
+      "rows": [
+        [
+          "+",
+          "*am* playing",
+          "*is* playing",
+          "*are* playing"
+        ],
+        [
+          "−",
+          "*’m not* playing",
+          "*isn’t* playing",
+          "*aren’t* playing"
+        ],
+        [
+          "?",
+          "*Am* I playing?",
+          "*Is* he playing?",
+          "*Are* you playing?"
+        ],
+        [
+          "Tak",
+          "Yes, I *am*.",
+          "Yes, he *is*.",
+          "Yes, we *are*."
+        ],
+        [
+          "Nie",
+          "No, I*’m not*.",
+          "No, he *isn’t*.",
+          "No, we *aren’t*."
+        ]
+      ],
+      "note": "Teraz, w tej chwili.",
+      "link": "2.1/present-continuous",
+      "group": "Czasy teraźniejsze",
+      "tone": "teraz"
+    },
+    {
+      "title": "Past Simple",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "play*ed*, *went*"
+        ],
+        [
+          "−",
+          "*didn’t* play, *didn’t* go"
+        ],
+        [
+          "?",
+          "*Did* you play? *Did* you go?"
+        ],
+        [
+          "Tak",
+          "Yes, I *did*."
+        ],
+        [
+          "Nie",
+          "No, I *didn’t*."
+        ]
+      ],
+      "note": "Skończone, wiadomo kiedy. Po „did” forma podstawowa.",
+      "link": "2.3/past-simple",
+      "group": "Czasy przeszłe",
+      "tone": "dawniej"
+    },
+    {
+      "title": "Past Continuous",
+      "head": [
+        "",
+        "I, he, she, it",
+        "you, we, they"
+      ],
+      "rows": [
+        [
+          "+",
+          "*was* playing",
+          "*were* playing"
+        ],
+        [
+          "−",
+          "*wasn’t* playing",
+          "*weren’t* playing"
+        ],
+        [
+          "?",
+          "*Was* she playing?",
+          "*Were* you playing?"
+        ],
+        [
+          "Tak",
+          "Yes, she *was*.",
+          "Yes, we *were*."
+        ],
+        [
+          "Nie",
+          "No, she *wasn’t*.",
+          "No, we *weren’t*."
+        ]
+      ],
+      "note": "W trakcie, o konkretnej porze w przeszłości.",
+      "link": "2.3/past-simple-continuous",
+      "group": "Czasy przeszłe",
+      "tone": "dawniej"
+    },
+    {
+      "title": "Present Perfect",
+      "head": [
+        "",
+        "I, you, we, they",
+        "he, she, it"
+      ],
+      "rows": [
+        [
+          "+",
+          "*have* played",
+          "*has* played"
+        ],
+        [
+          "−",
+          "*haven’t* played",
+          "*hasn’t* played"
+        ],
+        [
+          "?",
+          "*Have* you played?",
+          "*Has* he played?"
+        ],
+        [
+          "Tak",
+          "Yes, I *have*.",
+          "Yes, he *has*."
+        ],
+        [
+          "Nie",
+          "No, I *haven’t*.",
+          "No, he *hasn’t*."
+        ]
+      ],
+      "note": "Skutek dziś, doświadczenie, od kiedyś do teraz.",
+      "link": "2.2/present-perfect",
+      "group": "Czasy teraźniejsze",
+      "tone": "teraz"
+    },
+    {
+      "title": "Present Perfect Continuous",
+      "head": [
+        "",
+        "I, you, we, they",
+        "he, she, it"
+      ],
+      "rows": [
+        [
+          "+",
+          "*have been* playing",
+          "*has been* playing"
+        ],
+        [
+          "−",
+          "*haven’t been* playing",
+          "*hasn’t been* playing"
+        ],
+        [
+          "?",
+          "*Have* you *been* playing?",
+          "*Has* she *been* playing?"
+        ],
+        [
+          "Tak",
+          "Yes, I *have*.",
+          "Yes, she *has*."
+        ],
+        [
+          "Nie",
+          "No, I *haven’t*.",
+          "No, she *hasn’t*."
+        ]
+      ],
+      "note": "Trwa od jakiegoś czasu.",
+      "link": "2.2/present-perfect-continuous",
+      "group": "Czasy teraźniejsze",
+      "tone": "teraz"
+    },
+    {
+      "title": "Past Perfect",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "*had* played"
+        ],
+        [
+          "−",
+          "*hadn’t* played"
+        ],
+        [
+          "?",
+          "*Had* you played?"
+        ],
+        [
+          "Tak",
+          "Yes, I *had*."
+        ],
+        [
+          "Nie",
+          "No, I *hadn’t*."
+        ]
+      ],
+      "note": "Wcześniej niż inne wydarzenie w przeszłości.",
+      "link": "2.3/past-perfect",
+      "group": "Czasy przeszłe",
+      "tone": "dawniej"
+    },
+    {
+      "title": "Past Perfect Continuous",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "*had been* playing"
+        ],
+        [
+          "−",
+          "*hadn’t been* playing"
+        ],
+        [
+          "?",
+          "*Had* you *been* playing?"
+        ],
+        [
+          "Tak",
+          "Yes, I *had*."
+        ],
+        [
+          "Nie",
+          "No, I *hadn’t*."
+        ]
+      ],
+      "note": "Trwało już jakiś czas przed innym wydarzeniem.",
+      "link": "2.3/past-perfect-continuous",
+      "group": "Czasy przeszłe",
+      "tone": "dawniej"
+    },
+    {
+      "title": "Future Simple",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "*will* play"
+        ],
+        [
+          "−",
+          "*won’t* play"
+        ],
+        [
+          "?",
+          "*Will* you play?"
+        ],
+        [
+          "Tak",
+          "Yes, I *will*."
+        ],
+        [
+          "Nie",
+          "No, I *won’t*."
+        ]
+      ],
+      "note": "Decyzja w chwili mówienia, przypuszczenie, obietnica.",
+      "link": "2.4/future-simple",
+      "group": "Czasy przyszłe",
+      "tone": "potem"
+    },
+    {
+      "title": "Future Continuous",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "*will be* playing"
+        ],
+        [
+          "−",
+          "*won’t be* playing"
+        ],
+        [
+          "?",
+          "*Will* you *be* playing?"
+        ],
+        [
+          "Tak",
+          "Yes, I *will*."
+        ],
+        [
+          "Nie",
+          "No, I *won’t*."
+        ]
+      ],
+      "note": "W trakcie, o konkretnej porze w przyszłości.",
+      "link": "2.4/future-continuous",
+      "group": "Czasy przyszłe",
+      "tone": "potem"
+    },
+    {
+      "title": "Future Perfect",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "*will have* played"
+        ],
+        [
+          "−",
+          "*won’t have* played"
+        ],
+        [
+          "?",
+          "*Will* you *have* played?"
+        ],
+        [
+          "Tak",
+          "Yes, I *will*."
+        ],
+        [
+          "Nie",
+          "No, I *won’t*."
+        ]
+      ],
+      "note": "Skończone przed jakąś chwilą w przyszłości.",
+      "link": "2.4/future-perfect",
+      "group": "Czasy przyszłe",
+      "tone": "potem"
+    },
+    {
+      "title": "Future Perfect Continuous",
+      "head": [
+        "",
+        "wszystkie osoby"
+      ],
+      "rows": [
+        [
+          "+",
+          "*will have been* playing"
+        ],
+        [
+          "−",
+          "*won’t have been* playing"
+        ],
+        [
+          "?",
+          "*Will* you *have been* playing?"
+        ],
+        [
+          "Tak",
+          "Yes, I *will*."
+        ],
+        [
+          "Nie",
+          "No, I *won’t*."
+        ]
+      ],
+      "note": "Będzie już trwało od jakiegoś czasu.",
+      "group": "Czasy przyszłe",
+      "tone": "potem"
+    }
+  ],
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają czas",
+      "items": [
+        {
+          "label": "Present Simple",
+          "words": [
+            "every day",
+            "usually",
+            "always"
+          ]
+        },
+        {
+          "label": "Present Continuous",
+          "words": [
+            "now",
+            "at the moment",
+            "Look!"
+          ]
+        },
+        {
+          "label": "Past Simple",
+          "words": [
+            "yesterday",
+            "last week",
+            "two days ago"
+          ]
+        },
+        {
+          "label": "Present Perfect",
+          "words": [
+            "just",
+            "already",
+            "yet",
+            "ever",
+            "since",
+            "for"
+          ]
+        },
+        {
+          "label": "Past Perfect",
+          "words": [
+            "by the time",
+            "before",
+            "after"
+          ]
+        },
+        {
+          "label": "Future Perfect",
+          "words": [
+            "by Friday",
+            "by 2030"
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "By June, we’ll have been learning English for ten years.",
+      "pl": "W czerwcu minie dziesięć lat, odkąd uczymy się angielskiego."
+    },
+    {
+      "en": "He had left before I arrived.",
+      "pl": "Wyszedł, zanim przyszłam."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Did you went out?",
+      "right": "Did you go out?",
+      "why": "Po „did” forma podstawowa."
+    },
+    {
+      "wrong": "She have finished.",
+      "right": "She has finished.",
+      "why": "He, she, it: has."
+    }
+  ]
+}

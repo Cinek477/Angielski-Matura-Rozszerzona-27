@@ -1,0 +1,566 @@
+{
+  "id": "past-simple-continuous",
+  "section": "2.3",
+  "title": "Past Continuous i Past Simple",
+  "why": "Continuous rysuje tło: coś trwało. Simple wchodzi w to tło z nowym wydarzeniem.",
+  "pattern": "was / were + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "O tej godzinie trwało",
+        "scene": "spanie",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "At ten last night",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "sleeping.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Wczoraj o dziesiątej spał.",
+        "caption": "Wybierasz moment w przeszłości i mówisz, co wtedy trwało."
+      },
+      {
+        "title": "Tło i wydarzenie",
+        "scene": "prysznic",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "having",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a shower",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the phone",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "rang.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Brałam prysznic, kiedy zadzwonił telefon.",
+        "caption": "Długa czynność to Continuous, krótkie wydarzenie to Simple."
+      },
+      {
+        "title": "Dwie naraz",
+        "scene": "razem",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "While",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "cooking,",
+            "role": "verb"
+          },
+          {
+            "id": "s2",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a2",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "laying",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the table.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedy ona gotowała, on nakrywał do stołu.",
+        "caption": "Obie trwały równocześnie, więc dwa razy Continuous."
+      },
+      {
+        "title": "Opis scenerii",
+        "scene": "poranek",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The sun",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "shining",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "and",
+            "role": "rest"
+          },
+          {
+            "id": "s2",
+            "text": "the birds",
+            "role": "subject"
+          },
+          {
+            "id": "a2",
+            "text": "were",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "singing.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Świeciło słońce i śpiewały ptaki.",
+        "caption": "Tak zaczyna się opowiadania i opisuje nastrój."
+      },
+      {
+        "title": "Uwaga: jedno po drugim",
+        "scene": "poTelefonie",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "When",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the phone",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "rang,",
+            "role": "verb"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v2",
+            "text": "got",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "out of the shower.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedy zadzwonił telefon, wyszłam spod prysznica.",
+        "caption": "Najpierw telefon, potem wyjście. Nic nie jest tłem, więc dwa razy Past Simple."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "was",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "sleeping.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "wasn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "sleeping.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Was",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "sleeping?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "I, he, she, it: was. You, we, they: were.",
+  "extra": {
+    "title": "When czy while?",
+    "steps": [
+      {
+        "title": "When + krótkie wydarzenie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "reading",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "he",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "came",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "in.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Czytałam, kiedy wszedł.",
+        "caption": "Po „when” zwykle stoi Past Simple."
+      },
+      {
+        "title": "While + długa czynność",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "While",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "reading,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "he",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "came",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "in.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedy czytałam, wszedł.",
+        "caption": "Po „while” stoi to, co trwało: Past Continuous."
+      },
+      {
+        "title": "As: tak jak while",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "As",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "leaving,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "started",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "to rain.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedy wychodziłam, zaczęło padać.",
+        "caption": "„As” działa podobnie i jest częste w opowiadaniach."
+      },
+      {
+        "title": "Bez statycznych",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "knew",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when I was at school.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Znałam go, kiedy chodziłam do szkoły.",
+        "caption": "„Know”, „want” czy „like” zostają w Past Simple."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Moment w przeszłości",
+          "words": [
+            {
+              "en": "at 3 pm yesterday",
+              "pl": "wczoraj o piętnastej"
+            },
+            {
+              "en": "this time last week",
+              "pl": "tydzień temu o tej porze"
+            },
+            {
+              "en": "at midnight",
+              "pl": "o północy"
+            },
+            {
+              "en": "all day yesterday",
+              "pl": "cały wczorajszy dzień"
+            }
+          ]
+        },
+        {
+          "label": "Łączniki",
+          "words": [
+            {
+              "en": "while",
+              "pl": "podczas gdy"
+            },
+            {
+              "en": "when",
+              "pl": "kiedy"
+            },
+            {
+              "en": "as",
+              "pl": "gdy, kiedy"
+            },
+            {
+              "en": "just as",
+              "pl": "akurat gdy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What were you doing when…?",
+          "pl": "Co robiłaś, kiedy…?",
+          "example": "What were you doing when I called?"
+        },
+        {
+          "en": "I was just about to…",
+          "pl": "Właśnie miałam…",
+          "example": "I was just about to call you."
+        },
+        {
+          "en": "I was wondering if…",
+          "pl": "Zastanawiałam się, czy… (uprzejma prośba)",
+          "example": "I was wondering if you could help me."
+        },
+        {
+          "en": "I was hoping to…",
+          "pl": "Miałam nadzieję…",
+          "example": "I was hoping to talk to you today."
+        },
+        {
+          "en": "I wasn’t paying attention.",
+          "pl": "Nie uważałam.",
+          "example": "Sorry, could you repeat that? I wasn’t paying attention."
+        },
+        {
+          "en": "You weren’t listening!",
+          "pl": "Nie słuchałaś!",
+          "example": "I told you yesterday. You weren’t listening!"
+        }
+      ]
+    },
+    {
+      "label": "Początek opowiadania",
+      "items": [
+        {
+          "en": "It was getting dark when…",
+          "pl": "Robiło się ciemno, kiedy…",
+          "example": "It was getting dark when we finally found the hotel."
+        },
+        {
+          "en": "I was walking home when suddenly…",
+          "pl": "Szłam do domu, gdy nagle…",
+          "example": "I was walking home when suddenly I heard a scream."
+        },
+        {
+          "en": "Everyone was having a great time.",
+          "pl": "Wszyscy świetnie się bawili.",
+          "example": "The music was loud and everyone was having a great time."
+        },
+        {
+          "en": "While we were waiting for…",
+          "pl": "Kiedy czekaliśmy na…",
+          "example": "While we were waiting for the train, we played cards."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "We were watching a film when the lights went out.",
+      "pl": "Oglądaliśmy film, kiedy zgasło światło."
+    },
+    {
+      "en": "What were you doing at midnight?",
+      "pl": "Co robiłaś o północy?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I had a shower when the phone rang.",
+      "right": "I was having a shower when the phone rang.",
+      "why": "Bez „was having” wychodzi, że prysznic zaczął się dopiero po telefonie."
+    },
+    {
+      "wrong": "They was playing chess.",
+      "right": "They were playing chess.",
+      "why": "Przy „they” zawsze „were”."
+    }
+  ]
+}

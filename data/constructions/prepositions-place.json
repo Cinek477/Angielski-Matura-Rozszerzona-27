@@ -1,0 +1,430 @@
+{
+  "id": "prepositions-place",
+  "section": "2.20",
+  "title": "Przyimki miejsca i ruchu",
+  "why": "Gdzie coś jest i dokąd się porusza.",
+  "pattern": "at: punkt. on: powierzchnia. in: wnętrze. Ruch: to, into, onto, across, through, towards",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Gdzie jest?",
+        "scene": "kotPodStolem",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The cat",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "under",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the table.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kot jest pod stołem.",
+        "caption": "Tu nic się nie rusza: in, on, under, behind, next to."
+      },
+      {
+        "title": "Do środka",
+        "scene": "kotDoPudla",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The cat",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is jumping",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "into",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the box.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kot wskakuje do pudła.",
+        "caption": "Ruch do środka: into. Ruch na powierzchnię: onto."
+      },
+      {
+        "title": "Na drugą stronę",
+        "scene": "pasy",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is walking",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "across",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "the street.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przechodzi przez ulicę.",
+        "caption": "Z jednej strony na drugą: across. Przez środek czegoś: through."
+      }
+    ]
+  },
+  "extra": {
+    "title": "At, on czy in?",
+    "steps": [
+      {
+        "title": "At: punkt, miejsce spotkania",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I’m",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "at",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the bus stop.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jestem na przystanku.",
+        "caption": "At the station, at school, at work, at a concert."
+      },
+      {
+        "title": "On: powierzchnia",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the wall.",
+            "role": "rest"
+          }
+        ],
+        "pl": "To wisi na ścianie.",
+        "caption": "On the table, on the floor, on the second floor."
+      },
+      {
+        "title": "In: wewnątrz",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She’s",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "the kitchen.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest w kuchni.",
+        "caption": "In a room, in a city, in Poland, in the car."
+      },
+      {
+        "title": "Arrive at czy in?",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "We arrived",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "London.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przyjechaliśmy do Londynu.",
+        "caption": "Miasto i kraj: arrive in. Budynek, dworzec: arrive at. Nigdy „arrive to”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Miejsce",
+      "items": [
+        {
+          "label": "Gdzie?",
+          "words": [
+            {
+              "en": "under",
+              "pl": "pod"
+            },
+            {
+              "en": "over",
+              "pl": "nad"
+            },
+            {
+              "en": "behind",
+              "pl": "za"
+            },
+            {
+              "en": "in front of",
+              "pl": "przed"
+            },
+            {
+              "en": "next to, beside",
+              "pl": "obok"
+            },
+            {
+              "en": "between",
+              "pl": "między (dwoma)"
+            },
+            {
+              "en": "opposite",
+              "pl": "naprzeciwko"
+            },
+            {
+              "en": "near",
+              "pl": "blisko"
+            }
+          ]
+        },
+        {
+          "label": "At",
+          "words": [
+            {
+              "en": "at the front",
+              "pl": "z przodu"
+            },
+            {
+              "en": "at the back",
+              "pl": "z tyłu"
+            },
+            {
+              "en": "at the top",
+              "pl": "na górze"
+            },
+            {
+              "en": "at the end",
+              "pl": "na końcu"
+            },
+            {
+              "en": "at the door",
+              "pl": "przy drzwiach"
+            },
+            {
+              "en": "at the airport",
+              "pl": "na lotnisku"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ruch",
+      "items": [
+        {
+          "label": "Dokąd, którędy?",
+          "words": [
+            {
+              "en": "from",
+              "pl": "z"
+            },
+            {
+              "en": "to",
+              "pl": "do"
+            },
+            {
+              "en": "into",
+              "pl": "do środka"
+            },
+            {
+              "en": "out of",
+              "pl": "ze środka"
+            },
+            {
+              "en": "onto",
+              "pl": "na (powierzchnię)"
+            },
+            {
+              "en": "off",
+              "pl": "z (powierzchni)"
+            },
+            {
+              "en": "towards",
+              "pl": "w stronę"
+            },
+            {
+              "en": "across",
+              "pl": "przez, na drugą stronę"
+            },
+            {
+              "en": "through",
+              "pl": "przez środek"
+            },
+            {
+              "en": "along",
+              "pl": "wzdłuż"
+            },
+            {
+              "en": "up",
+              "pl": "w górę"
+            },
+            {
+              "en": "down",
+              "pl": "w dół"
+            }
+          ]
+        },
+        {
+          "label": "Pojazdy",
+          "words": [
+            {
+              "en": "get on the bus",
+              "pl": "wsiąść do autobusu"
+            },
+            {
+              "en": "get off the bus",
+              "pl": "wysiąść z autobusu"
+            },
+            {
+              "en": "get into the car",
+              "pl": "wsiąść do auta"
+            },
+            {
+              "en": "get out of the car",
+              "pl": "wysiąść z auta"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Jak trafić?",
+      "items": [
+        {
+          "en": "Go straight on.",
+          "pl": "Idź prosto.",
+          "example": "Go straight on and turn left at the lights."
+        },
+        {
+          "en": "It’s round the corner.",
+          "pl": "To za rogiem.",
+          "example": "The bank isn’t far. It’s round the corner."
+        },
+        {
+          "en": "on the left",
+          "pl": "po lewej",
+          "example": "You’ll see the shop on the left."
+        },
+        {
+          "en": "on the way to…",
+          "pl": "w drodze do…",
+          "example": "I met Tom on the way to school."
+        },
+        {
+          "en": "in the middle of nowhere",
+          "pl": "na końcu świata, na odludziu",
+          "example": "Their house is in the middle of nowhere."
+        },
+        {
+          "en": "Come in!",
+          "pl": "Wejdź!",
+          "example": "Hi! Come in!"
+        }
+      ]
+    },
+    {
+      "label": "Opis ilustracji na ustnej",
+      "items": [
+        {
+          "en": "In the foreground, …",
+          "pl": "Na pierwszym planie…",
+          "example": "In the foreground, there is a boy with a dog."
+        },
+        {
+          "en": "In the background, …",
+          "pl": "W tle…",
+          "example": "In the background, I can see some mountains."
+        },
+        {
+          "en": "On the right, …",
+          "pl": "Po prawej…",
+          "example": "On the right, there is a woman in a red coat."
+        },
+        {
+          "en": "at the top of the picture",
+          "pl": "na górze zdjęcia",
+          "example": "There is a sign at the top of the picture."
+        },
+        {
+          "en": "They are standing in front of…",
+          "pl": "Stoją przed…",
+          "example": "They are standing in front of a museum."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He got off the bus.",
+      "pl": "Wysiadł z autobusu."
+    },
+    {
+      "en": "The ball flew through the window.",
+      "pl": "Piłka wleciała przez okno."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "We arrived to the airport.",
+      "right": "We arrived at the airport.",
+      "why": "Arrive at albo arrive in, nigdy „to”."
+    },
+    {
+      "wrong": "There’s a picture in the wall.",
+      "right": "There’s a picture on the wall.",
+      "why": "Powierzchnia: on."
+    }
+  ]
+}

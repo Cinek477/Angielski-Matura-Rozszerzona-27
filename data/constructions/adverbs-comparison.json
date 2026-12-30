@@ -1,0 +1,349 @@
+{
+  "id": "adverbs-comparison",
+  "section": "2.14",
+  "title": "Przysłówki w porównaniach",
+  "why": "Kto robi coś szybciej, lepiej, za cicho albo tak samo dobrze.",
+  "pattern": "more slowly than. faster than. as well as. too quietly. clearly enough",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Szybciej niż",
+        "scene": "wyscig",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "runs",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "faster",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "than him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Biega szybciej niż on.",
+        "caption": "Krótkie przysłówki dostają -er: faster, harder, a także earlier."
+      },
+      {
+        "title": "Za cicho",
+        "scene": "zaCicho",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "speaks",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "too quietly.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Mówi za cicho.",
+        "caption": "Too + przysłówek. Przeciwnie: not loudly enough."
+      },
+      {
+        "title": "Tak samo dobrze",
+        "scene": "jakMama",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "cooks",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "as well as",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "her mum.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gotuje tak samo dobrze jak jej mama.",
+        "caption": "As + przysłówek + as. „Good” opisuje rzecz, „well” czynność."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Jeszcze cztery wzory",
+    "steps": [
+      {
+        "title": "Z -ly: more",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Could",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "speak",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "more slowly?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Możesz mówić wolniej?",
+        "caption": "Przysłówki z -ly stopniujesz przez „more”."
+      },
+      {
+        "title": "Dużo uważniej",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "drives",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "far more carefully.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jeździ dużo uważniej.",
+        "caption": "Much, a lot, far, a bit: tak jak przy przymiotnikach."
+      },
+      {
+        "title": "Tak ciężko, że",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "worked",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "so hard",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "that he fell ill.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pracował tak ciężko, że zachorował.",
+        "caption": "So + przysłówek + that."
+      },
+      {
+        "title": "Nie dość jasno",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "didn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "explain",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "clearly enough.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Nie wyjaśnili tego wystarczająco jasno.",
+        "caption": "„Enough” stoi po przysłówku."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Stopniowanie",
+      "items": [
+        {
+          "label": "Z -ly",
+          "words": [
+            "quickly → more quickly → the most quickly"
+          ]
+        },
+        {
+          "label": "Krótkie, także early",
+          "words": [
+            "fast → faster → the fastest",
+            "hard → harder → the hardest",
+            "early → earlier → the earliest"
+          ]
+        },
+        {
+          "label": "Nieregularne",
+          "words": [
+            "well → better → the best",
+            "badly → worse → the worst",
+            "little → less → the least",
+            "far → further → the furthest"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jak duża różnica?",
+      "items": [
+        {
+          "label": "Mała",
+          "words": [
+            {
+              "en": "a bit faster",
+              "pl": "trochę szybciej"
+            },
+            {
+              "en": "slightly better",
+              "pl": "odrobinę lepiej"
+            }
+          ]
+        },
+        {
+          "label": "Duża",
+          "words": [
+            {
+              "en": "much faster",
+              "pl": "dużo szybciej"
+            },
+            {
+              "en": "far more often",
+              "pl": "dużo częściej"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Could you speak more slowly, please?",
+          "pl": "Czy może pan mówić wolniej?",
+          "example": "Sorry, I don’t understand. Could you speak more slowly, please?"
+        },
+        {
+          "en": "as quickly as possible",
+          "pl": "jak najszybciej",
+          "example": "Please come as quickly as possible."
+        },
+        {
+          "en": "I like tea better than coffee.",
+          "pl": "Wolę herbatę od kawy.",
+          "example": "No coffee for me. I like tea better than coffee."
+        },
+        {
+          "en": "You should go out more often.",
+          "pl": "Powinnaś częściej wychodzić.",
+          "example": "You look pale. You should go out more often."
+        },
+        {
+          "en": "as far as I remember",
+          "pl": "o ile pamiętam",
+          "example": "As far as I remember, he lives in Gdynia."
+        },
+        {
+          "en": "less and less",
+          "pl": "coraz mniej",
+          "example": "We talk less and less."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Young people learn more quickly than…",
+          "pl": "Młodzi uczą się szybciej niż…",
+          "example": "Young people learn more quickly than adults."
+        },
+        {
+          "en": "We should think more carefully about…",
+          "pl": "Powinniśmy uważniej myśleć o…",
+          "example": "We should think more carefully about the future."
+        },
+        {
+          "en": "more and more often",
+          "pl": "coraz częściej",
+          "example": "People work from home more and more often."
+        },
+        {
+          "en": "the more… the more…",
+          "pl": "im więcej… tym bardziej…",
+          "example": "The more we travel, the more we learn."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He got up earlier than usual.",
+      "pl": "Wstał wcześniej niż zwykle."
+    },
+    {
+      "en": "She did better than me in the test.",
+      "pl": "W teście poszło jej lepiej niż mnie."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Drive more careful!",
+      "right": "Drive more carefully!",
+      "why": "Opisujesz czynność, więc -ly."
+    },
+    {
+      "wrong": "She cooks as good as her mum.",
+      "right": "She cooks as well as her mum.",
+      "why": "Jak gotuje? Well."
+    }
+  ]
+}

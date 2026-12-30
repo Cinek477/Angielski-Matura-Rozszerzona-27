@@ -1,0 +1,426 @@
+{
+  "id": "nouns",
+  "section": "2.7-2.8",
+  "title": "Rzeczowniki",
+  "why": "Co da się policzyć, co nie, i kiedy liczba mnoga zaskakuje.",
+  "pattern": "policzalne: a chair, two chairs. Niepoliczalne: furniture is…, bez „a” i bez -s",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Niepoliczalne",
+        "scene": "bagaz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My luggage",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "very heavy.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mój bagaż jest bardzo ciężki.",
+        "caption": "Choć walizek jest kilka, „luggage” zawsze ma liczbę pojedynczą."
+      },
+      {
+        "title": "Nieregularna liczba mnoga",
+        "scene": "myszy",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "s",
+            "text": "three mice",
+            "role": "subject"
+          },
+          {
+            "id": "r2",
+            "text": "in the kitchen.",
+            "role": "rest"
+          }
+        ],
+        "pl": "W kuchni są trzy myszy.",
+        "caption": "Mouse → mice. Podobnie: foot → feet, tooth → teeth, child → children."
+      },
+      {
+        "title": "Tylko liczba mnoga",
+        "scene": "nozyczki",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "These scissors",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "sharp.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Te nożyczki są ostre.",
+        "caption": "Rzeczy z dwóch części: scissors, trousers, glasses, pyjamas."
+      },
+      {
+        "title": "Grupa ludzi",
+        "scene": "policja",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The police",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "looking for him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Policja go szuka.",
+        "caption": "„Police” zawsze łączy się z „are”. „Team” i „family” mogą mieć „is” albo „are”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Jak policzyć niepoliczalne?",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "need",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "an advice.",
+            "role": "rest",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "Po polsku „rada” jest policzalna, po angielsku nie."
+      },
+      {
+        "title": "Some albo any",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "need",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "some advice.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Potrzebuję rady.",
+        "caption": "Zamiast „a / an” stoi „some”, a w pytaniu zwykle „any”."
+      },
+      {
+        "title": "A piece of",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "gave",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me two pieces of advice.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dała mi dwie rady.",
+        "caption": "Tak samo: a piece of information, a piece of furniture."
+      },
+      {
+        "title": "Opakowania i kawałki",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "bought",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "two loaves of bread.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kupiliśmy dwa bochenki chleba.",
+        "caption": "A bottle of water, a slice of cake, a pair of trousers."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Niepoliczalne, choć po polsku policzalne",
+      "items": [
+        {
+          "label": "Zawsze z „is”",
+          "words": [
+            {
+              "en": "information",
+              "pl": "informacje"
+            },
+            {
+              "en": "advice",
+              "pl": "rady"
+            },
+            {
+              "en": "news",
+              "pl": "wiadomości"
+            },
+            {
+              "en": "furniture",
+              "pl": "meble"
+            },
+            {
+              "en": "luggage",
+              "pl": "bagaże"
+            },
+            {
+              "en": "money",
+              "pl": "pieniądze"
+            },
+            {
+              "en": "homework",
+              "pl": "zadania domowe"
+            },
+            {
+              "en": "equipment",
+              "pl": "sprzęt"
+            },
+            {
+              "en": "knowledge",
+              "pl": "wiedza"
+            }
+          ]
+        },
+        {
+          "label": "Mają -s, ale to liczba pojedyncza",
+          "words": [
+            {
+              "en": "news is",
+              "pl": "wiadomości są"
+            },
+            {
+              "en": "maths is",
+              "pl": "matematyka jest"
+            },
+            {
+              "en": "politics is",
+              "pl": "polityka jest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tylko liczba mnoga",
+      "items": [
+        {
+          "label": "Zawsze z „are”",
+          "words": [
+            {
+              "en": "clothes",
+              "pl": "ubrania"
+            },
+            {
+              "en": "trousers",
+              "pl": "spodnie"
+            },
+            {
+              "en": "glasses",
+              "pl": "okulary"
+            },
+            {
+              "en": "belongings",
+              "pl": "rzeczy osobiste"
+            },
+            {
+              "en": "earnings",
+              "pl": "zarobki"
+            },
+            {
+              "en": "outskirts",
+              "pl": "obrzeża"
+            },
+            {
+              "en": "goods",
+              "pl": "towary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pisownia liczby mnogiej",
+      "items": [
+        {
+          "label": "Zmiany",
+          "words": [
+            "box → boxes",
+            "baby → babies",
+            "potato → potatoes",
+            "knife → knives"
+          ]
+        },
+        {
+          "label": "Wyjątki",
+          "words": [
+            "piano → pianos",
+            "roof → roofs",
+            "giraffe → giraffes"
+          ]
+        },
+        {
+          "label": "Rzeczowniki złożone",
+          "words": [
+            "travel guide → travel guides",
+            "brother-in-law → brothers-in-law",
+            "passer-by → passers-by"
+          ],
+          "note": "-s dostaje najważniejsze słowo."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What’s the news?",
+          "pl": "Jakie wieści?",
+          "example": "You look excited. What’s the news?"
+        },
+        {
+          "en": "That’s good news!",
+          "pl": "To dobra wiadomość!",
+          "example": "You passed? That’s good news!"
+        },
+        {
+          "en": "Can you give me some advice?",
+          "pl": "Możesz mi coś doradzić?",
+          "example": "I don’t know what to do. Can you give me some advice?"
+        },
+        {
+          "en": "Where are my glasses?",
+          "pl": "Gdzie są moje okulary?",
+          "example": "I can’t read this. Where are my glasses?"
+        },
+        {
+          "en": "a piece of cake",
+          "pl": "bułka z masłem (coś łatwego)",
+          "example": "The test was a piece of cake."
+        },
+        {
+          "en": "I need some information about…",
+          "pl": "Potrzebuję informacji o…",
+          "example": "I need some information about train times."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i liście",
+      "items": [
+        {
+          "en": "The majority of people…",
+          "pl": "Większość ludzi…",
+          "example": "The majority of people use the internet every day."
+        },
+        {
+          "en": "The number of … is…",
+          "pl": "Liczba … jest…",
+          "example": "The number of tourists is growing."
+        },
+        {
+          "en": "I would like some information about…",
+          "pl": "Chciałabym uzyskać informacje o…",
+          "example": "I would like some information about the course."
+        },
+        {
+          "en": "a wide range of…",
+          "pl": "szeroki wybór…",
+          "example": "The school offers a wide range of activities."
+        },
+        {
+          "en": "the outskirts of…",
+          "pl": "obrzeża…",
+          "example": "We live on the outskirts of Kraków."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Maths is my favourite subject.",
+      "pl": "Matematyka to mój ulubiony przedmiot."
+    },
+    {
+      "en": "His clothes were wet.",
+      "pl": "Jego ubrania były mokre."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She gave me a good advice.",
+      "right": "She gave me some good advice.",
+      "why": "„Advice” jest niepoliczalne, więc bez „a”."
+    },
+    {
+      "wrong": "The news are bad.",
+      "right": "The news is bad.",
+      "why": "„News” ma -s, ale to liczba pojedyncza."
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "modal-should",
+  "section": "2.5",
+  "title": "Powinność: should, ought to, be supposed to",
+  "why": "Rady, zasady i oczekiwania. Także żal, że było inaczej.",
+  "pattern": "should + czasownik. ought to + czasownik. be supposed to + czasownik",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Rada",
+        "scene": "woda",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "should",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "drink",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "more water.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powinnaś pić więcej wody.",
+        "caption": "Tak radzisz. „Ought to” znaczy prawie to samo, brzmi formalniej."
+      },
+      {
+        "title": "Tego się oczekuje",
+        "scene": "buty",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are supposed to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "take off",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "your shoes.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Należy zdjąć buty.",
+        "caption": "Taka jest zasada albo umowa: be supposed to."
+      },
+      {
+        "title": "Żal, że było inaczej",
+        "scene": "autobusUciekl",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "should have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "got up",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "earlier.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powinnam była wstać wcześniej.",
+        "caption": "Nie wstałaś i żałujesz: should have + III forma."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "You",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "should",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "go.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "You",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "shouldn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "go.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Should",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "I",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "go?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "Przeczenie z „ought”: ought not to. W pytaniach prawie zawsze „should”.",
+  "extra": {
+    "title": "Powinność w przeszłości",
+    "steps": [
+      {
+        "title": "Pretensja",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "should have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "told",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powinieneś był mi powiedzieć.",
+        "caption": "Nie powiedział, a ty masz żal."
+      },
+      {
+        "title": "Niepotrzebnie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "shouldn’t have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "said",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "that.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie powinnam była tego mówić.",
+        "caption": "Powiedziałaś i żałujesz."
+      },
+      {
+        "title": "Miało być inaczej",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "were supposed to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "meet",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "at six.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mieliśmy się spotkać o szóstej.",
+        "caption": "Taki był plan, ale nie wyszło."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "should",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "to",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "rest.",
+            "role": "verb"
+          }
+        ],
+        "pl": "",
+        "caption": "Po „should” nie ma „to”. Jest tylko w „ought to” i „supposed to”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Inne sposoby na radę",
+      "items": [
+        {
+          "label": "Zamiast „should”",
+          "words": [
+            {
+              "en": "you’d better go",
+              "pl": "lepiej idź"
+            },
+            {
+              "en": "if I were you, I’d…",
+              "pl": "na twoim miejscu…"
+            },
+            {
+              "en": "why don’t you…?",
+              "pl": "może byś…?"
+            },
+            {
+              "en": "it’s time to…",
+              "pl": "czas na to, żeby…"
+            }
+          ]
+        },
+        {
+          "label": "Must have czy should have?",
+          "words": [
+            {
+              "en": "he must have studied",
+              "pl": "na pewno się uczył"
+            },
+            {
+              "en": "he should have studied",
+              "pl": "powinien był się uczyć"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "You should have seen it!",
+          "pl": "Szkoda, że tego nie widziałaś!",
+          "example": "The view was amazing. You should have seen it!"
+        },
+        {
+          "en": "You shouldn’t have!",
+          "pl": "Nie trzeba było! (przy prezencie)",
+          "example": "Flowers for me? You shouldn’t have!"
+        },
+        {
+          "en": "What should I do?",
+          "pl": "Co mam zrobić?",
+          "example": "I’ve lost my keys. What should I do?"
+        },
+        {
+          "en": "I should have known.",
+          "pl": "Mogłam się domyślić.",
+          "example": "He lied again. I should have known."
+        },
+        {
+          "en": "What are we supposed to do?",
+          "pl": "Co mamy robić?",
+          "example": "The teacher’s ill. What are we supposed to do?"
+        },
+        {
+          "en": "You’d better hurry.",
+          "pl": "Lepiej się pospiesz.",
+          "example": "The bus leaves at six. You’d better hurry."
+        }
+      ]
+    },
+    {
+      "label": "Opinia w wypracowaniu",
+      "items": [
+        {
+          "en": "In my opinion, … should…",
+          "pl": "Moim zdaniem … powinno się…",
+          "example": "In my opinion, schools should start later."
+        },
+        {
+          "en": "More should be done to…",
+          "pl": "Trzeba zrobić więcej, żeby…",
+          "example": "More should be done to protect animals."
+        },
+        {
+          "en": "Parents ought to…",
+          "pl": "Rodzice powinni…",
+          "example": "Parents ought to talk to their children more."
+        },
+        {
+          "en": "People should be encouraged to…",
+          "pl": "Należy zachęcać ludzi, żeby…",
+          "example": "People should be encouraged to use public transport."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Should I call him?",
+      "pl": "Powinnam do niego zadzwonić?"
+    },
+    {
+      "en": "You ought to be more careful.",
+      "pl": "Powinnaś bardziej uważać."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You should to rest.",
+      "right": "You should rest.",
+      "why": "Po „should” nie ma „to”."
+    },
+    {
+      "wrong": "I should have went earlier.",
+      "right": "I should have gone earlier.",
+      "why": "Po „should have” stoi III forma."
+    }
+  ]
+}

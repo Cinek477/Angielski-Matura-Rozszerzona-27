@@ -1,0 +1,463 @@
+{
+  "id": "present-for-future",
+  "section": "2.4",
+  "title": "Czasy teraźniejsze o przyszłości",
+  "why": "Rozkłady i plany lekcji w Present Simple, umówione sprawy w Present Continuous.",
+  "pattern": "Present Simple: rozkład, a także po when, until, as soon as. Present Continuous: umowa",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Rozkład, plan lekcji",
+        "scene": "lekcje",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My first lesson",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "starts",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "at eight tomorrow.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Moja pierwsza lekcja zaczyna się jutro o ósmej.",
+        "caption": "Godzinę ustala plan, a nie ty: Present Simple."
+      },
+      {
+        "title": "Umówione i załatwione",
+        "scene": "samolot",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "flying",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to Rome",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on Saturday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "W sobotę lecą do Rzymu.",
+        "caption": "Bilety kupione, dzień ustalony: Present Continuous."
+      },
+      {
+        "title": "Po when, as soon as, until",
+        "scene": "ladowanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "text",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "as soon as",
+            "role": "trigger"
+          },
+          {
+            "id": "s2",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v2",
+            "text": "lands.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Napisze do niego, gdy tylko wyląduje.",
+        "caption": "Mówisz o przyszłości, ale po tych słowach nie ma „will”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Zdania z when, until, as soon as",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "call",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you when I",
+            "role": "rest"
+          },
+          {
+            "id": "a2",
+            "text": "will",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "r2",
+            "text": "get home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Kusi, bo po polsku mówisz „kiedy wrócę”, w czasie przyszłym."
+      },
+      {
+        "title": "Poprawnie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "call",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "s2",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v2",
+            "text": "get",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zadzwonię, kiedy wrócę do domu.",
+        "caption": "„Will” jest tylko w głównej części zdania."
+      },
+      {
+        "title": "Dopiero po zakończeniu",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "call",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "s2",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a2",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "finished.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zadzwonię, kiedy skończę.",
+        "caption": "Możesz użyć też Present Perfect, żeby podkreślić zakończenie."
+      },
+      {
+        "title": "When w pytaniu",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "When",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "get",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "home?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedy wrócisz do domu?",
+        "caption": "To pytanie o czas, więc tu „will” jest poprawne."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Po tych słowach bez will",
+      "items": [
+        {
+          "label": "Łączniki czasu",
+          "words": [
+            {
+              "en": "when",
+              "pl": "kiedy"
+            },
+            {
+              "en": "as soon as",
+              "pl": "gdy tylko"
+            },
+            {
+              "en": "until",
+              "pl": "dopóki nie, aż"
+            },
+            {
+              "en": "till",
+              "pl": "aż (potocznie)"
+            },
+            {
+              "en": "after",
+              "pl": "po tym, jak"
+            },
+            {
+              "en": "before",
+              "pl": "zanim"
+            },
+            {
+              "en": "as long as",
+              "pl": "tak długo, jak"
+            },
+            {
+              "en": "by the time",
+              "pl": "zanim, do czasu gdy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Co często tak zapowiadamy",
+      "items": [
+        {
+          "label": "Present Simple: ustalony rozkład",
+          "words": [
+            {
+              "en": "leave",
+              "pl": "odjeżdżać"
+            },
+            {
+              "en": "arrive",
+              "pl": "przyjeżdżać"
+            },
+            {
+              "en": "start",
+              "pl": "zaczynać się"
+            },
+            {
+              "en": "finish",
+              "pl": "kończyć się"
+            },
+            {
+              "en": "open",
+              "pl": "otwierać się"
+            },
+            {
+              "en": "close",
+              "pl": "zamykać się"
+            }
+          ]
+        },
+        {
+          "label": "Present Continuous: umowa",
+          "words": [
+            {
+              "en": "meet",
+              "pl": "spotykać się"
+            },
+            {
+              "en": "see the doctor",
+              "pl": "iść do lekarza"
+            },
+            {
+              "en": "have dinner with",
+              "pl": "jeść kolację z"
+            },
+            {
+              "en": "get married",
+              "pl": "brać ślub"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Umawianie się",
+      "items": [
+        {
+          "en": "Are you doing anything on…?",
+          "pl": "Robisz coś w…?",
+          "example": "Are you doing anything on Friday evening?"
+        },
+        {
+          "en": "What are you up to tonight?",
+          "pl": "Co robisz dziś wieczorem?",
+          "example": "What are you up to tonight? Fancy a film?"
+        },
+        {
+          "en": "I’m meeting…",
+          "pl": "Spotykam się z…",
+          "example": "I’m meeting Kate at the station."
+        },
+        {
+          "en": "What time does it start?",
+          "pl": "O której się zaczyna?",
+          "example": "The concert is tomorrow. What time does it start?"
+        },
+        {
+          "en": "I’m having a party on…",
+          "pl": "Robię imprezę w…",
+          "example": "I’m having a party on Saturday. Can you come?"
+        },
+        {
+          "en": "Let’s wait until…",
+          "pl": "Poczekajmy, aż…",
+          "example": "Let’s wait until the rain stops."
+        }
+      ]
+    },
+    {
+      "label": "W wiadomości i liście",
+      "items": [
+        {
+          "en": "As soon as I know, …",
+          "pl": "Gdy tylko będę wiedzieć, …",
+          "example": "As soon as I know, I’ll text you."
+        },
+        {
+          "en": "I’ll write again when…",
+          "pl": "Napiszę znowu, kiedy…",
+          "example": "I’ll write again when I have more news."
+        },
+        {
+          "en": "Before you leave, …",
+          "pl": "Zanim wyjdziesz, …",
+          "example": "Before you leave, close the windows, please."
+        },
+        {
+          "en": "The course starts on…",
+          "pl": "Kurs zaczyna się…",
+          "example": "The course starts on 1 September."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "What time does your plane land?",
+      "pl": "O której ląduje twój samolot?"
+    },
+    {
+      "en": "We’re getting married in June.",
+      "pl": "W czerwcu bierzemy ślub."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I’ll tell you when I will know.",
+      "right": "I’ll tell you when I know.",
+      "why": "Po „when” w zdaniu czasowym nie ma „will”."
+    },
+    {
+      "wrong": "I meet Kate tonight.",
+      "right": "I’m meeting Kate tonight.",
+      "why": "Umówione spotkanie to Present Continuous."
+    }
+  ]
+}

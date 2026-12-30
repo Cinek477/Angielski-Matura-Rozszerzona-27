@@ -1,0 +1,433 @@
+{
+  "id": "inwersja",
+  "section": "2.11-2.12",
+  "title": "Inwersja",
+  "advanced": true,
+  "why": "Podkreśla to, co mówisz, i brzmi bardziej formalnie. Świetna do wypracowania i częsta w parafrazach.",
+  "pattern": "never, rarely, not only… na początku + szyk pytania: have I, did he, should you",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Never, rarely, seldom",
+        "scene": "widok",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Never",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "such a view.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nigdy nie widziałam takiego widoku.",
+        "caption": "Po „never” na początku szyk jest jak w pytaniu."
+      },
+      {
+        "title": "Under no circumstances",
+        "scene": "zakazWejscia",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Under no circumstances",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "should",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "open",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "this door.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pod żadnym pozorem nie otwieraj tych drzwi.",
+        "caption": "Przeczenie jest już w „no”, więc bez „not”."
+      },
+      {
+        "title": "Not only … but also",
+        "scene": "piosenkarka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Not only",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "does",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "sing,",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "but she also plays the guitar.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie tylko śpiewa, ale też gra na gitarze.",
+        "caption": "W Present Simple dochodzi do lub does, a w Past Simple did."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Krok po kroku",
+    "steps": [
+      {
+        "title": "Zwykłe zdanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "t",
+            "text": "never",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nigdy tego nie widziałam.",
+        "caption": "Zwykły szyk."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Never",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Samo przeniesienie „never” nie wystarczy."
+      },
+      {
+        "title": "Inwersja",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Never",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nigdy tego nie widziałam.",
+        "caption": "Zamieniasz miejscami osobę i „have”."
+      },
+      {
+        "title": "Druga część zdania",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Only after he left",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "did",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "understand.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Dopiero gdy wyszedł, zrozumiałam.",
+        "caption": "Po only after, only when, only if i not until szyk zmienia się w drugiej części."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Co na początku wymaga inwersji?",
+      "items": [
+        {
+          "label": "Rzadko, nigdy, ledwie",
+          "words": [
+            {
+              "en": "never",
+              "pl": "nigdy"
+            },
+            {
+              "en": "rarely",
+              "pl": "rzadko"
+            },
+            {
+              "en": "seldom",
+              "pl": "rzadko"
+            },
+            {
+              "en": "hardly … when",
+              "pl": "ledwie…, a już"
+            },
+            {
+              "en": "no sooner … than",
+              "pl": "ledwie…, a już"
+            },
+            {
+              "en": "little",
+              "pl": "wcale nie (wiedzieć)"
+            }
+          ]
+        },
+        {
+          "label": "Z „no” i „not”",
+          "words": [
+            {
+              "en": "under no circumstances",
+              "pl": "pod żadnym pozorem"
+            },
+            {
+              "en": "on no account",
+              "pl": "w żadnym wypadku"
+            },
+            {
+              "en": "in no way",
+              "pl": "w żaden sposób"
+            },
+            {
+              "en": "at no time",
+              "pl": "nigdy, ani przez chwilę"
+            },
+            {
+              "en": "not only",
+              "pl": "nie tylko"
+            },
+            {
+              "en": "not until",
+              "pl": "dopiero gdy"
+            }
+          ]
+        },
+        {
+          "label": "Z „only”",
+          "words": [
+            {
+              "en": "only then",
+              "pl": "dopiero wtedy"
+            },
+            {
+              "en": "only after",
+              "pl": "dopiero po"
+            },
+            {
+              "en": "only when",
+              "pl": "dopiero kiedy"
+            },
+            {
+              "en": "only if",
+              "pl": "tylko jeśli"
+            },
+            {
+              "en": "only by",
+              "pl": "tylko przez"
+            }
+          ]
+        },
+        {
+          "label": "So i such",
+          "words": [
+            {
+              "en": "so tired was he that…",
+              "pl": "był tak zmęczony, że…"
+            },
+            {
+              "en": "such was the noise that…",
+              "pl": "hałas był taki, że…"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Do wypracowania",
+      "items": [
+        {
+          "en": "Not only is it…, but it is also…",
+          "pl": "Nie tylko jest…, ale także…",
+          "example": "Not only is it cheap, but it is also healthy."
+        },
+        {
+          "en": "Never before have we…",
+          "pl": "Nigdy wcześniej nie…",
+          "example": "Never before have we had so much information."
+        },
+        {
+          "en": "Rarely do people…",
+          "pl": "Rzadko ludzie…",
+          "example": "Rarely do people think about it."
+        },
+        {
+          "en": "Only by … can we…",
+          "pl": "Tylko przez … możemy…",
+          "example": "Only by working together can we save the planet."
+        },
+        {
+          "en": "Under no circumstances should we…",
+          "pl": "Pod żadnym pozorem nie powinniśmy…",
+          "example": "Under no circumstances should we forget about it."
+        },
+        {
+          "en": "In no way does it…",
+          "pl": "W żaden sposób nie…",
+          "example": "In no way does it help young people."
+        }
+      ]
+    },
+    {
+      "label": "W opowiadaniu",
+      "items": [
+        {
+          "en": "Little did I know that…",
+          "pl": "Nie miałam pojęcia, że…",
+          "example": "Little did I know that my life was about to change."
+        },
+        {
+          "en": "No sooner had I … than…",
+          "pl": "Ledwie…, a już…",
+          "example": "No sooner had I sat down than the phone rang."
+        },
+        {
+          "en": "Hardly had we … when…",
+          "pl": "Ledwie…, gdy…",
+          "example": "Hardly had we left when it started to rain."
+        },
+        {
+          "en": "Only then did I realise…",
+          "pl": "Dopiero wtedy zdałam sobie sprawę…",
+          "example": "Only then did I realise my mistake."
+        },
+        {
+          "en": "Not until … did…",
+          "pl": "Dopiero…",
+          "example": "Not until midnight did we get home."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Never had I seen such a view.",
+      "pl": "Nigdy wcześniej nie widziałam takiego widoku."
+    },
+    {
+      "en": "Little did she know what was coming.",
+      "pl": "Nie miała pojęcia, co ją czeka."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Never I had seen such a view.",
+      "right": "Never had I seen such a view.",
+      "why": "Po „never” na początku zdania potrzebny jest szyk pytania."
+    },
+    {
+      "wrong": "No sooner had I left when it rained.",
+      "right": "No sooner had I left than it rained.",
+      "why": "„No sooner” łączy się z „than”, a „hardly” z „when”."
+    }
+  ]
+}

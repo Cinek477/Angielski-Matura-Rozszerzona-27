@@ -1,0 +1,363 @@
+{
+  "id": "tables-numbers",
+  "section": "2.25",
+  "title": "Liczebniki",
+  "why": "Ile i który z kolei, daty, lata i duże liczby.",
+  "pattern": "four → fourth, twenty → twentieth, twenty-one → twenty-first",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Który z kolei?",
+        "scene": "podium",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "came",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "first.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zajęła pierwsze miejsce.",
+        "caption": "First, second, third są nieregularne. Potem końcówka -th."
+      },
+      {
+        "title": "Złożone",
+        "scene": "urodziny21",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s her",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "twenty-first",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "birthday.",
+            "role": "rest"
+          }
+        ],
+        "pl": "To jej dwudzieste pierwsze urodziny.",
+        "caption": "Zmienia się tylko ostatnia część: twenty-first."
+      },
+      {
+        "title": "Duże liczby",
+        "scene": "cenaDomu",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The house costs",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "two hundred and fifty thousand",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "pounds.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dom kosztuje dwieście pięćdziesiąt tysięcy funtów.",
+        "caption": "Hundred i thousand bez -s. Tysiące oddziela przecinek: 250,000."
+      }
+    ]
+  },
+  "tables": [
+    {
+      "title": "1-12",
+      "head": [
+        "",
+        "ile?",
+        "który?"
+      ],
+      "rows": [
+        [
+          "1",
+          "one",
+          "*first* (1st)"
+        ],
+        [
+          "2",
+          "two",
+          "*second* (2nd)"
+        ],
+        [
+          "3",
+          "three",
+          "*third* (3rd)"
+        ],
+        [
+          "4",
+          "four",
+          "fourth (4th)"
+        ],
+        [
+          "5",
+          "five",
+          "fi*fth* (5th)"
+        ],
+        [
+          "6",
+          "six",
+          "sixth (6th)"
+        ],
+        [
+          "7",
+          "seven",
+          "seventh (7th)"
+        ],
+        [
+          "8",
+          "eight",
+          "eigh*th* (8th)"
+        ],
+        [
+          "9",
+          "nine",
+          "ni*nth* (9th)"
+        ],
+        [
+          "10",
+          "ten",
+          "tenth (10th)"
+        ],
+        [
+          "11",
+          "eleven",
+          "eleventh (11th)"
+        ],
+        [
+          "12",
+          "twelve",
+          "twel*fth* (12th)"
+        ]
+      ],
+      "note": "Zaznaczone są te, w których najłatwiej o błąd."
+    },
+    {
+      "title": "13-101",
+      "head": [
+        "",
+        "ile?",
+        "który?"
+      ],
+      "rows": [
+        [
+          "13",
+          "thirteen",
+          "thirteenth"
+        ],
+        [
+          "15",
+          "*fif*teen",
+          "fifteenth"
+        ],
+        [
+          "18",
+          "*eight*een",
+          "eighteenth"
+        ],
+        [
+          "20",
+          "twenty",
+          "twent*ieth*"
+        ],
+        [
+          "21",
+          "twenty-one",
+          "twenty-*first*"
+        ],
+        [
+          "22",
+          "twenty-two",
+          "twenty-*second*"
+        ],
+        [
+          "30",
+          "thirty",
+          "thirt*ieth*"
+        ],
+        [
+          "40",
+          "*for*ty",
+          "fort*ieth*"
+        ],
+        [
+          "50",
+          "fifty",
+          "fift*ieth*"
+        ],
+        [
+          "90",
+          "ninety",
+          "ninet*ieth*"
+        ],
+        [
+          "100",
+          "a hundred",
+          "hundredth"
+        ],
+        [
+          "101",
+          "a hundred and one",
+          "hundred and *first*"
+        ]
+      ],
+      "note": "Forty jest bez „u”, choć fourteen je ma."
+    },
+    {
+      "title": "Duże liczby",
+      "head": [
+        "",
+        "słownie"
+      ],
+      "rows": [
+        [
+          "1,001",
+          "a thousand and one"
+        ],
+        [
+          "2,300",
+          "two thousand three hundred"
+        ],
+        [
+          "4,650",
+          "four thousand six hundred and fifty"
+        ],
+        [
+          "17,120",
+          "seventeen thousand one hundred and twenty"
+        ],
+        [
+          "998,000",
+          "nine hundred and ninety-eight thousand"
+        ],
+        [
+          "1,000,000",
+          "a million"
+        ],
+        [
+          "1,000,000,000",
+          "a billion (polski miliard!)"
+        ]
+      ],
+      "note": "Po setkach „and”: six hundred and fifty."
+    },
+    {
+      "title": "Daty, lata, ułamki",
+      "head": [
+        "Piszesz",
+        "Mówisz"
+      ],
+      "rows": [
+        [
+          "7 May",
+          "the seventh *of* May"
+        ],
+        [
+          "1995",
+          "nineteen ninety-five"
+        ],
+        [
+          "2008",
+          "two thousand *and* eight"
+        ],
+        [
+          "2027",
+          "twenty twenty-seven"
+        ],
+        [
+          "0.5",
+          "(nought) *point* five"
+        ],
+        [
+          "½",
+          "a half"
+        ],
+        [
+          "¼",
+          "a quarter"
+        ],
+        [
+          "20%",
+          "twenty *per cent*"
+        ]
+      ]
+    }
+  ],
+  "boxes": [
+    {
+      "title": "Z -s czy bez?",
+      "items": [
+        {
+          "label": "Dokładna liczba: bez -s",
+          "words": [
+            {
+              "en": "two hundred people",
+              "pl": "dwieście osób"
+            },
+            {
+              "en": "three million pounds",
+              "pl": "trzy miliony funtów"
+            }
+          ]
+        },
+        {
+          "label": "Niedokładna: -s i of",
+          "words": [
+            {
+              "en": "hundreds of people",
+              "pl": "setki osób"
+            },
+            {
+              "en": "thousands of stars",
+              "pl": "tysiące gwiazd"
+            },
+            {
+              "en": "millions of pounds",
+              "pl": "miliony funtów"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Hundreds of people came.",
+      "pl": "Przyszły setki ludzi."
+    },
+    {
+      "en": "He lives on the fifth floor.",
+      "pl": "Mieszka na piątym piętrze."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "two hundreds people",
+      "right": "two hundred people",
+      "why": "Po dokładnej liczbie bez -s."
+    },
+    {
+      "wrong": "fourty",
+      "right": "forty",
+      "why": "Forty jest bez „u”."
+    }
+  ]
+}

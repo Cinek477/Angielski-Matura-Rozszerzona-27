@@ -1,0 +1,368 @@
+{
+  "id": "wish",
+  "section": "2.19",
+  "title": "I wish, if only",
+  "why": "Szkoda, że jest, jak jest, albo że było, jak było.",
+  "pattern": "wish + Past Simple: teraz. wish + Past Perfect: przeszłość. wish + would: niech ktoś to zmieni",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Szkoda, że teraz…",
+        "scene": "oknoDeszcz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "wish",
+            "role": "verb"
+          },
+          {
+            "id": "s2",
+            "text": "it",
+            "role": "subject"
+          },
+          {
+            "id": "v2",
+            "text": "wasn’t raining.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Szkoda, że pada.",
+        "caption": "Mówisz o teraz, ale w formie przeszłej. Znak jest odwrotny niż po polsku."
+      },
+      {
+        "title": "Szkoda, że wtedy…",
+        "scene": "zalujeFryzury",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "wish",
+            "role": "verb"
+          },
+          {
+            "id": "s2",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "hadn’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "cut",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my hair.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Szkoda, że obcięłam włosy.",
+        "caption": "Żal o przeszłość: Past Perfect."
+      },
+      {
+        "title": "Niech przestaną!",
+        "scene": "glosniSasiedzi",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "wish",
+            "role": "verb"
+          },
+          {
+            "id": "s2",
+            "text": "they",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "stop",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "making noise!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mogliby przestać hałasować!",
+        "caption": "Would: denerwuje cię czyjeś zachowanie i chcesz zmiany."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Dlaczego na odwrót?",
+    "steps": [
+      {
+        "title": "Nie mam → wish I had",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I don’t have time.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "wish",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "I",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "had",
+            "role": "verb"
+          },
+          {
+            "id": "r3",
+            "text": "time.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Szkoda, że nie mam czasu.",
+        "caption": "Dosłownie: chciałabym mieć. Dlatego bez „nie”."
+      },
+      {
+        "title": "Jest ciemno → wish it wasn’t",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s dark.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "wish",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "it",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "wasn’t",
+            "role": "verb"
+          },
+          {
+            "id": "r3",
+            "text": "dark.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Szkoda, że jest ciemno.",
+        "caption": "Dosłownie: chciałabym, żeby nie było."
+      },
+      {
+        "title": "If only: mocniej",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "If only",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "listened!",
+            "role": "verb"
+          }
+        ],
+        "pl": "Gdybym tylko posłuchała!",
+        "caption": "To samo co „wish”, tylko z większym żalem."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "wish",
+            "role": "verb"
+          },
+          {
+            "id": "s2",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "would",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v2",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "taller.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "O sobie nie mówimy z „would”. Poprawnie: I wish I were taller."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Od faktu do życzenia",
+      "items": [
+        {
+          "label": "Teraz",
+          "words": [
+            "I can’t swim. → I wish I could swim.",
+            "He isn’t here. → I wish he were here.",
+            "I have to go. → I wish I didn’t have to go."
+          ]
+        },
+        {
+          "label": "Przeszłość",
+          "words": [
+            "I told her. → I wish I hadn’t told her.",
+            "I didn’t go. → I wish I had gone."
+          ]
+        },
+        {
+          "label": "Czyjeś zachowanie",
+          "words": [
+            "He shouts. → I wish he wouldn’t shout.",
+            "It’s raining. → I wish it would stop."
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I wish I could.",
+          "pl": "Chciałabym, ale nie mogę.",
+          "example": "Can you stay longer? I wish I could."
+        },
+        {
+          "en": "I wish I knew.",
+          "pl": "Chciałabym wiedzieć.",
+          "example": "Where is he? I wish I knew."
+        },
+        {
+          "en": "I wish you were here.",
+          "pl": "Szkoda, że cię tu nie ma.",
+          "example": "The sea is beautiful. I wish you were here."
+        },
+        {
+          "en": "If only it were that easy!",
+          "pl": "Gdyby to było takie proste!",
+          "example": "Just talk to him! If only it were that easy!"
+        },
+        {
+          "en": "I wish you wouldn’t do that.",
+          "pl": "Wolałabym, żebyś tego nie robił.",
+          "example": "You’re biting your nails again. I wish you wouldn’t do that."
+        },
+        {
+          "en": "I wish I had known.",
+          "pl": "Szkoda, że nie wiedziałam.",
+          "example": "It was his birthday? I wish I had known."
+        }
+      ]
+    },
+    {
+      "label": "Ważna różnica",
+      "items": [
+        {
+          "en": "I wish you good luck.",
+          "pl": "Życzę ci powodzenia.",
+          "example": "The exam is tomorrow! I wish you good luck."
+        },
+        {
+          "en": "I hope you feel better soon.",
+          "pl": "Mam nadzieję, że szybko poczujesz się lepiej.",
+          "example": "Get some rest. I hope you feel better soon."
+        },
+        {
+          "en": "We wish you a happy birthday!",
+          "pl": "Życzymy ci wszystkiego najlepszego!",
+          "example": "Dear Kate, we wish you a happy birthday!"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I wish I had a sister.",
+      "pl": "Szkoda, że nie mam siostry."
+    },
+    {
+      "en": "He wishes he had studied more.",
+      "pl": "Żałuje, że nie uczył się więcej."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I wish I can fly.",
+      "right": "I wish I could fly.",
+      "why": "Po „wish” forma przeszła: could."
+    },
+    {
+      "wrong": "I wish I didn’t say it yesterday.",
+      "right": "I wish I hadn’t said it yesterday.",
+      "why": "Żal o przeszłość: Past Perfect."
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "relative-non-defining",
+  "section": "2.21",
+  "title": "Dodatkowa informacja, przecinki",
+  "why": "Wtrącenie, bez którego zdanie dalej jest jasne. Dlatego stoi między przecinkami.",
+  "pattern": "…, who / which / whose / where …, … Zawsze przecinki, nigdy „that”",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Wtrącenie",
+        "scene": "babcia80",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "My grandma,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "who",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "80, plays the guitar.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Moja babcia, która ma 80 lat, gra na gitarze.",
+        "caption": "Bez wtrącenia też wiadomo, o kogo chodzi."
+      },
+      {
+        "title": "Komentarz: which",
+        "scene": "piesCiasto",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The dog ate the cake,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "which",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "a disaster.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pies zjadł ciasto, co było katastrofą.",
+        "caption": "Polskie „co” o całym zdaniu to „which”, nigdy „what”."
+      },
+      {
+        "title": "Rzecz",
+        "scene": "stareAuto",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Tom’s car,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "which",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "very old, has broken down.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Auto Toma, które jest bardzo stare, się zepsuło.",
+        "caption": "Nie można tu użyć „that”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Z przecinkiem czy bez?",
+    "steps": [
+      {
+        "title": "Bez: który brat?",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "My brother",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "who",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "lives",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "in York is a vet.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mój brat, ten, który mieszka w Yorku, jest weterynarzem.",
+        "caption": "Mam kilku braci i mówię, o którego chodzi."
+      },
+      {
+        "title": "Z: i tak wiadomo",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "My brother,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "who",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "lives",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "in York, is a vet.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mój brat, który mieszka w Yorku, jest weterynarzem.",
+        "caption": "Mam jednego brata. York to tylko dodatek."
+      },
+      {
+        "title": "Pułapka: that",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "My mum,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "that",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "a nurse, works at night.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po przecinku nie ma „that”."
+      },
+      {
+        "title": "Pułapka: what",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "He was late,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "what",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "me angry.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Komentarz do całego zdania: which."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Dwa rodzaje obok siebie",
+      "items": [
+        {
+          "label": "Informacja konieczna",
+          "words": [
+            "bez przecinków",
+            "można użyć „that”",
+            "słowo czasem znika"
+          ]
+        },
+        {
+          "label": "Informacja dodatkowa",
+          "words": [
+            "przecinki z obu stron",
+            "nigdy „that”",
+            "słowo musi zostać"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kiedy przecinki są pewne?",
+      "items": [
+        {
+          "label": "Wiadomo, o kogo chodzi",
+          "words": [
+            {
+              "en": "Paris, which…",
+              "pl": "imię lub nazwa"
+            },
+            {
+              "en": "my mum, who…",
+              "pl": "jedyna taka osoba"
+            },
+            {
+              "en": "this book, which…",
+              "pl": "już wskazana rzecz"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Komentarz do całego zdania",
+      "items": [
+        {
+          "en": "…, which is great.",
+          "pl": "…, co jest świetne.",
+          "example": "We’ve got no homework, which is great."
+        },
+        {
+          "en": "…, which is a pity.",
+          "pl": "…, a szkoda.",
+          "example": "She can’t come, which is a pity."
+        },
+        {
+          "en": "…, which means that…",
+          "pl": "…, co oznacza, że…",
+          "example": "The bus is late, which means that we’ll have to wait."
+        },
+        {
+          "en": "…, which surprised me.",
+          "pl": "…, co mnie zdziwiło.",
+          "example": "He said yes, which surprised me."
+        },
+        {
+          "en": "…, which is why…",
+          "pl": "…, i właśnie dlatego…",
+          "example": "I missed the bus, which is why I’m late."
+        }
+      ]
+    },
+    {
+      "label": "W opowiadaniu i rozprawce",
+      "items": [
+        {
+          "en": "My best friend, who…, …",
+          "pl": "Moja najlepsza przyjaciółka, która…",
+          "example": "My best friend, who lives next door, came to help."
+        },
+        {
+          "en": "The museum, which was built in…, …",
+          "pl": "Muzeum, które zbudowano w…",
+          "example": "The museum, which was built in 1900, is worth visiting."
+        },
+        {
+          "en": "…, where I spent…",
+          "pl": "…, gdzie spędziłam…",
+          "example": "We went to Gdynia, where I spent my childhood."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "London, where my aunt lives, is expensive.",
+      "pl": "Londyn, gdzie mieszka moja ciocia, jest drogi."
+    },
+    {
+      "en": "He helped me, which was nice of him.",
+      "pl": "Pomógł mi, co było miłe z jego strony."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Rome, that is in Italy, is beautiful.",
+      "right": "Rome, which is in Italy, is beautiful.",
+      "why": "Po przecinku nie ma „that”."
+    },
+    {
+      "wrong": "I lost my keys, what was stupid.",
+      "right": "I lost my keys, which was stupid.",
+      "why": "„Co” o całym zdaniu to which."
+    }
+  ]
+}

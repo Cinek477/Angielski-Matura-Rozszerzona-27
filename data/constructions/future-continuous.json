@@ -1,0 +1,404 @@
+{
+  "id": "future-continuous",
+  "section": "2.4",
+  "title": "Future Continuous",
+  "advanced": true,
+  "why": "Coś będzie trwało w konkretnym momencie w przyszłości. Także uprzejme pytanie o czyjeś plany.",
+  "pattern": "will be + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Za tydzień o tej porze",
+        "scene": "plaza",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "This time next week",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "lying",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "on the beach.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Za tydzień o tej porze będzie leżał na plaży.",
+        "caption": "Wybierasz moment i mówisz, co wtedy będzie trwało."
+      },
+      {
+        "title": "Jutro o dziewiątej",
+        "scene": "egzaminJutro",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "At nine tomorrow",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "writing",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "an exam.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jutro o dziewiątej będzie pisała egzamin.",
+        "caption": "O tej godzinie egzamin będzie w toku."
+      },
+      {
+        "title": "Uprzejme pytanie",
+        "scene": "autoPytanie",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "a2",
+            "text": "be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "using",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the car",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "tonight?",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Będziesz dziś wieczorem korzystać z auta?",
+        "caption": "Pytasz o plany, zanim o coś poprosisz. Delikatniej niż „Can I take it?”."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "will be",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "working.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "won’t be",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "working.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Will",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "be",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "working?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "extra": {
+    "title": "Will do czy will be doing?",
+    "steps": [
+      {
+        "title": "Zacznie się wtedy",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "have",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "dinner",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when he arrives.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Zjemy kolację, kiedy przyjdzie.",
+        "caption": "Najpierw przyjdzie, potem siadamy do stołu."
+      },
+      {
+        "title": "Będzie już trwało",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "having",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "dinner",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when he arrives.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Kiedy przyjdzie, będziemy jeść kolację.",
+        "caption": "Kolacja zacznie się przed jego przyjściem."
+      },
+      {
+        "title": "Bez statycznych",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the results",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "tomorrow.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jutro będę znać wyniki.",
+        "caption": "„Know”, „want” czy „need” zostają bez -ing."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Konkretny moment",
+          "words": [
+            {
+              "en": "this time tomorrow",
+              "pl": "jutro o tej porze"
+            },
+            {
+              "en": "this time next month",
+              "pl": "za miesiąc o tej porze"
+            },
+            {
+              "en": "tomorrow at 3",
+              "pl": "jutro o trzeciej"
+            },
+            {
+              "en": "at midnight",
+              "pl": "o północy"
+            },
+            {
+              "en": "at that time",
+              "pl": "o tej godzinie, wtedy"
+            }
+          ]
+        },
+        {
+          "label": "Cały okres",
+          "words": [
+            {
+              "en": "all day tomorrow",
+              "pl": "cały jutrzejszy dzień"
+            },
+            {
+              "en": "between two and four",
+              "pl": "między drugą a czwartą"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Uprzejme pytania i odpowiedzi",
+      "items": [
+        {
+          "en": "Will you be using…?",
+          "pl": "Będziesz używać…?",
+          "example": "Will you be using the computer this afternoon?"
+        },
+        {
+          "en": "Will you be joining us?",
+          "pl": "Dołączysz do nas?",
+          "example": "We’re having lunch at one. Will you be joining us?"
+        },
+        {
+          "en": "I’ll be waiting for you at…",
+          "pl": "Będę na ciebie czekać o… / przy…",
+          "example": "I’ll be waiting for you at the entrance."
+        },
+        {
+          "en": "I’ll be wearing…",
+          "pl": "Będę mieć na sobie…",
+          "example": "You’ll recognise me easily. I’ll be wearing a red coat."
+        },
+        {
+          "en": "I’ll be thinking of you!",
+          "pl": "Będę trzymać kciuki, myśleć o tobie!",
+          "example": "Good luck tomorrow! I’ll be thinking of you!"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu o przyszłości",
+      "items": [
+        {
+          "en": "In twenty years’ time, people will be…",
+          "pl": "Za dwadzieścia lat ludzie będą…",
+          "example": "In twenty years’ time, people will be living longer."
+        },
+        {
+          "en": "This time next year, I will be…",
+          "pl": "Za rok o tej porze będę…",
+          "example": "This time next year, I will be studying at university."
+        },
+        {
+          "en": "Soon we will all be…",
+          "pl": "Wkrótce wszyscy będziemy…",
+          "example": "Soon we will all be driving electric cars."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Don’t call at eight. We’ll be having dinner.",
+      "pl": "Nie dzwoń o ósmej. Będziemy jeść kolację."
+    },
+    {
+      "en": "Will you be going past the shop?",
+      "pl": "Będziesz przechodzić obok sklepu?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This time tomorrow I will flying.",
+      "right": "This time tomorrow I will be flying.",
+      "why": "Między „will” a -ing zawsze stoi „be”."
+    },
+    {
+      "wrong": "At nine I will be write an exam.",
+      "right": "At nine I will be writing an exam.",
+      "why": "Po „will be” potrzebne jest -ing."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "reporting-verbs",
+  "section": "2.15",
+  "title": "Czasowniki wprowadzające",
+  "why": "Zamiast „said” użyj czasownika, który od razu mówi, o co chodziło: obiecał, odmówił, przyznał się.",
+  "pattern": "refuse to do. invite somebody to do. admit doing. apologise for doing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Czasownik + to",
+        "scene": "odmowa",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "refused to apologise.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Odmówił przeprosin.",
+        "caption": "Tak samo: agree, offer, promise, threaten."
+      },
+      {
+        "title": "Osoba + to",
+        "scene": "zaproszenie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "invited",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "to come",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "to her party.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zaprosiła go na swoją imprezę.",
+        "caption": "Tak samo: advise, encourage, remind, warn."
+      },
+      {
+        "title": "Czasownik + -ing",
+        "scene": "rozbityWazon",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "admitted breaking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the vase.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przyznał się do rozbicia wazonu.",
+        "caption": "Tak samo: deny, suggest, recommend."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Z przyimkiem i z „that”",
+    "steps": [
+      {
+        "title": "Accuse of",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "accused",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "of lying.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Oskarżyli go o kłamstwo.",
+        "caption": "Osoba + of + -ing."
+      },
+      {
+        "title": "Apologise for",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "apologised",
+            "role": "verb"
+          },
+          {
+            "id": "v2",
+            "text": "for being",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "late.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Przeprosiła za spóźnienie.",
+        "caption": "For + -ing."
+      },
+      {
+        "title": "Congratulate on",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "congratulated",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "on winning.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Pogratulowaliśmy jej wygranej.",
+        "caption": "Osoba + on + -ing."
+      },
+      {
+        "title": "Claim, explain, complain that",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "claimed",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "that he knew nothing.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Twierdził, że nic nie wie.",
+        "caption": "Po „that” zwykłe zdanie."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Z „to”",
+      "items": [
+        {
+          "label": "Od razu",
+          "words": [
+            {
+              "en": "agree",
+              "pl": "zgodzić się"
+            },
+            {
+              "en": "offer",
+              "pl": "zaproponować"
+            },
+            {
+              "en": "promise",
+              "pl": "obiecać"
+            },
+            {
+              "en": "refuse",
+              "pl": "odmówić"
+            },
+            {
+              "en": "threaten",
+              "pl": "zagrozić"
+            }
+          ]
+        },
+        {
+          "label": "Z osobą",
+          "words": [
+            {
+              "en": "advise",
+              "pl": "doradzić"
+            },
+            {
+              "en": "ask",
+              "pl": "poprosić"
+            },
+            {
+              "en": "encourage",
+              "pl": "zachęcić"
+            },
+            {
+              "en": "invite",
+              "pl": "zaprosić"
+            },
+            {
+              "en": "remind",
+              "pl": "przypomnieć"
+            },
+            {
+              "en": "warn … not",
+              "pl": "ostrzec, żeby nie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Z -ing",
+      "items": [
+        {
+          "label": "Od razu",
+          "words": [
+            {
+              "en": "admit",
+              "pl": "przyznać się"
+            },
+            {
+              "en": "deny",
+              "pl": "zaprzeczyć"
+            },
+            {
+              "en": "suggest",
+              "pl": "zaproponować"
+            },
+            {
+              "en": "recommend",
+              "pl": "polecić"
+            }
+          ]
+        },
+        {
+          "label": "Z przyimkiem",
+          "words": [
+            {
+              "en": "accuse sb of",
+              "pl": "oskarżyć o"
+            },
+            {
+              "en": "apologise for",
+              "pl": "przeprosić za"
+            },
+            {
+              "en": "blame sb for",
+              "pl": "obwinić za"
+            },
+            {
+              "en": "congratulate sb on",
+              "pl": "pogratulować"
+            },
+            {
+              "en": "insist on",
+              "pl": "nalegać na"
+            },
+            {
+              "en": "thank sb for",
+              "pl": "podziękować za"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Z „that”",
+      "items": [
+        {
+          "label": "Zdanie po nich",
+          "words": [
+            {
+              "en": "claim",
+              "pl": "twierdzić"
+            },
+            {
+              "en": "complain",
+              "pl": "skarżyć się"
+            },
+            {
+              "en": "explain",
+              "pl": "wyjaśnić"
+            },
+            {
+              "en": "announce",
+              "pl": "ogłosić"
+            },
+            {
+              "en": "assure sb",
+              "pl": "zapewnić kogoś"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Opowiadanie, co ktoś zrobił",
+      "items": [
+        {
+          "en": "He offered to help.",
+          "pl": "Zaproponował pomoc.",
+          "example": "My bag was heavy, so he offered to help."
+        },
+        {
+          "en": "She reminded me to…",
+          "pl": "Przypomniała mi, żebym…",
+          "example": "She reminded me to lock the door."
+        },
+        {
+          "en": "They warned us not to…",
+          "pl": "Ostrzegli nas, żebyśmy nie…",
+          "example": "They warned us not to swim there."
+        },
+        {
+          "en": "He keeps complaining about…",
+          "pl": "Ciągle narzeka na…",
+          "example": "He keeps complaining about the food."
+        },
+        {
+          "en": "She blamed me for…",
+          "pl": "Obwiniła mnie za…",
+          "example": "She blamed me for losing the match."
+        },
+        {
+          "en": "He denied it.",
+          "pl": "Zaprzeczył.",
+          "example": "I asked if he took it, but he denied it."
+        }
+      ]
+    },
+    {
+      "label": "W liście formalnym",
+      "items": [
+        {
+          "en": "I would like to apologise for…",
+          "pl": "Chciałabym przeprosić za…",
+          "example": "I would like to apologise for the delay."
+        },
+        {
+          "en": "I am writing to complain about…",
+          "pl": "Piszę, żeby złożyć skargę na…",
+          "example": "I am writing to complain about the service."
+        },
+        {
+          "en": "I would like to thank you for…",
+          "pl": "Chciałabym podziękować za…",
+          "example": "I would like to thank you for your help."
+        },
+        {
+          "en": "I insist on…",
+          "pl": "Nalegam na…",
+          "example": "I insist on getting my money back."
+        },
+        {
+          "en": "I strongly recommend…",
+          "pl": "Gorąco polecam…",
+          "example": "I strongly recommend visiting this museum."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "She promised to write.",
+      "pl": "Obiecała, że napisze."
+    },
+    {
+      "en": "He denied stealing the bike.",
+      "pl": "Zaprzeczył, że ukradł rower."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He denied to steal it.",
+      "right": "He denied stealing it.",
+      "why": "Po „deny” stoi -ing."
+    },
+    {
+      "wrong": "They accused him for lying.",
+      "right": "They accused him of lying.",
+      "why": "Accuse łączy się z „of”, a blame z „for”."
+    }
+  ]
+}

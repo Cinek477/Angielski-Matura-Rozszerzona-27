@@ -1,0 +1,366 @@
+{
+  "id": "modal-permission",
+  "section": "2.5",
+  "title": "Pozwolenie, prośby, propozycje",
+  "why": "Pytasz, czy wolno, prosisz o coś albo proponujesz pomoc.",
+  "pattern": "can / may / be allowed to: wolno. could / would you: prośba. shall I / we: propozycja",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Wolno",
+        "scene": "wstepPies",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "You",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are allowed to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "bring",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "your dog.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wolno przyprowadzić psa.",
+        "caption": "Zasada lub regulamin: be allowed to. W rozmowie zwykle „can”, formalnie „may”."
+      },
+      {
+        "title": "Prośba",
+        "scene": "okno",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Could",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "open",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the window, please?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Czy mogłabyś otworzyć okno?",
+        "caption": "„Could” i „would” są grzeczniejsze niż „can” i „will”."
+      },
+      {
+        "title": "Propozycja",
+        "scene": "torby",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Shall",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "carry",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "those bags?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ponieść ci te torby?",
+        "caption": "„Shall I…?” to propozycja pomocy, „Shall we…?” wspólny pomysł."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Coraz grzeczniej",
+    "steps": [
+      {
+        "title": "Do kolegi",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Can",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "borrow",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "your pen?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mogę pożyczyć długopis?",
+        "caption": "Swobodnie i zupełnie poprawnie."
+      },
+      {
+        "title": "Uprzejmie",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Could",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "ask",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you something?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Czy mogłabym o coś zapytać?",
+        "caption": "Dobre w sklepie, w biurze, do nauczyciela."
+      },
+      {
+        "title": "Formalnie",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "May",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "come",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "in?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Czy mogę wejść?",
+        "caption": "Bardzo uprzejmie. Prosząc kogoś o pomoc, nie mówimy „May you…?”, tylko „Could you…?”."
+      },
+      {
+        "title": "Would you mind + -ing",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Would",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you mind",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "waiting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a moment?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Czy mogłabyś chwilę poczekać?",
+        "caption": "Dosłownie: „czy miałabyś coś przeciwko”. Zgoda to „Not at all”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Wolno i nie wolno w różnych czasach",
+      "items": [
+        {
+          "label": "Teraz",
+          "words": [
+            {
+              "en": "you can park here",
+              "pl": "możesz tu parkować"
+            },
+            {
+              "en": "you aren’t allowed to park here",
+              "pl": "nie wolno tu parkować"
+            }
+          ]
+        },
+        {
+          "label": "Kiedyś",
+          "words": [
+            {
+              "en": "we were allowed to stay",
+              "pl": "pozwolono nam zostać"
+            },
+            {
+              "en": "I wasn’t allowed to go",
+              "pl": "nie pozwolono mi iść"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jak odpowiedzieć na prośbę",
+      "items": [
+        {
+          "label": "Zgoda",
+          "words": [
+            {
+              "en": "Sure, no problem.",
+              "pl": "Jasne."
+            },
+            {
+              "en": "Of course.",
+              "pl": "Oczywiście."
+            },
+            {
+              "en": "Here you are.",
+              "pl": "Proszę. (podając)"
+            }
+          ]
+        },
+        {
+          "label": "Odmowa",
+          "words": [
+            {
+              "en": "I’m afraid not.",
+              "pl": "Niestety nie."
+            },
+            {
+              "en": "I’m sorry, but…",
+              "pl": "Przykro mi, ale…"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Prośby",
+      "items": [
+        {
+          "en": "Could you do me a favour?",
+          "pl": "Mogłabyś zrobić mi przysługę?",
+          "example": "Could you do me a favour? I need some help."
+        },
+        {
+          "en": "Could you repeat that, please?",
+          "pl": "Czy może pan powtórzyć?",
+          "example": "I didn’t hear you. Could you repeat that, please?"
+        },
+        {
+          "en": "Would you mind…?",
+          "pl": "Czy mogłabyś…?",
+          "example": "Would you mind turning the music down?"
+        },
+        {
+          "en": "Can I have…, please?",
+          "pl": "Poproszę…",
+          "example": "Can I have a glass of water, please?"
+        },
+        {
+          "en": "Do you mind if I…?",
+          "pl": "Czy mogę…? (nie przeszkadza ci?)",
+          "example": "Do you mind if I sit here?"
+        },
+        {
+          "en": "Can I give you a hand?",
+          "pl": "Pomóc ci?",
+          "example": "That looks heavy. Can I give you a hand?"
+        }
+      ]
+    },
+    {
+      "label": "Propozycje i zasady",
+      "items": [
+        {
+          "en": "Shall we…?",
+          "pl": "Może…? (razem)",
+          "example": "Shall we go for a walk?"
+        },
+        {
+          "en": "What shall we do?",
+          "pl": "Co robimy?",
+          "example": "It’s raining. What shall we do?"
+        },
+        {
+          "en": "Feel free to…",
+          "pl": "Śmiało możesz…",
+          "example": "Feel free to ask questions."
+        },
+        {
+          "en": "You are not allowed to…",
+          "pl": "Nie wolno…",
+          "example": "You are not allowed to use your phone."
+        },
+        {
+          "en": "Children should be allowed to…",
+          "pl": "Dzieci powinny mieć prawo…",
+          "example": "Children should be allowed to make their own mistakes."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Are we allowed to take photos?",
+      "pl": "Wolno robić zdjęcia?"
+    },
+    {
+      "en": "Would you pass me the salt?",
+      "pl": "Podasz mi sól?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "We are allow to use phones.",
+      "right": "We are allowed to use phones.",
+      "why": "Zwrot to „be allowed to”, z -ed."
+    },
+    {
+      "wrong": "Would you mind to wait?",
+      "right": "Would you mind waiting?",
+      "why": "Po „mind” stoi -ing."
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "id": "prepositions-manner",
+  "section": "2.20",
+  "title": "Przyimki sposobu: by, with, in",
+  "why": "Czym jedziesz, czym coś robisz i w jaki sposób.",
+  "pattern": "by + transport lub sposób. with + narzędzie. in + in private, in detail",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "By: środek transportu",
+        "scene": "roweremDoSzkoly",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "goes",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to school",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "by bike.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jeździ do szkoły rowerem.",
+        "caption": "Po „by” nie ma „a” ani „the”. Wyjątek: on foot (pieszo)."
+      },
+      {
+        "title": "With: narzędzie",
+        "scene": "otwieraKluczem",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is opening",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the door",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "with a key.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Otwiera drzwi kluczem.",
+        "caption": "Coś, co trzymasz w ręce: with."
+      },
+      {
+        "title": "In: w jaki sposób",
+        "scene": "naOsobnosci",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are talking",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "in private.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Rozmawiają na osobności.",
+        "caption": "Stałe zwroty: in private, in person, in detail, in a hurry."
+      }
+    ]
+  },
+  "extra": {
+    "title": "By bus czy on the bus?",
+    "steps": [
+      {
+        "title": "Czym jedziesz?",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I go",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "by bus.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jeżdżę autobusem.",
+        "caption": "Ogólnie, bez przedimka."
+      },
+      {
+        "title": "Gdzie wtedy jesteś?",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I was",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "on the bus",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "when you called.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Byłam w autobusie, kiedy zadzwoniłeś.",
+        "caption": "W dużym pojeździe: on the bus, on the train, on a plane."
+      },
+      {
+        "title": "Auto i taksówka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I was",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in the car.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Byłam w samochodzie.",
+        "caption": "W małym pojeździe: in the car, in a taxi."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I go to school",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "by foot.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "Pieszo to „on foot”."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "By",
+      "items": [
+        {
+          "label": "Transport",
+          "words": [
+            {
+              "en": "by car",
+              "pl": "samochodem"
+            },
+            {
+              "en": "by train",
+              "pl": "pociągiem"
+            },
+            {
+              "en": "by plane, by air",
+              "pl": "samolotem"
+            },
+            {
+              "en": "by sea",
+              "pl": "morzem"
+            }
+          ]
+        },
+        {
+          "label": "Kontakt i sposób",
+          "words": [
+            {
+              "en": "by phone",
+              "pl": "telefonicznie"
+            },
+            {
+              "en": "by email",
+              "pl": "mailem"
+            },
+            {
+              "en": "by post",
+              "pl": "pocztą"
+            },
+            {
+              "en": "by hand",
+              "pl": "ręcznie"
+            },
+            {
+              "en": "by card",
+              "pl": "kartą"
+            },
+            {
+              "en": "by appointment",
+              "pl": "po umówieniu się"
+            },
+            {
+              "en": "by mistake",
+              "pl": "przez pomyłkę"
+            },
+            {
+              "en": "by accident",
+              "pl": "przypadkiem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In",
+      "items": [
+        {
+          "label": "W jaki sposób?",
+          "words": [
+            {
+              "en": "in person",
+              "pl": "osobiście"
+            },
+            {
+              "en": "in writing",
+              "pl": "na piśmie"
+            },
+            {
+              "en": "in detail",
+              "pl": "szczegółowo"
+            },
+            {
+              "en": "in brief",
+              "pl": "w skrócie"
+            },
+            {
+              "en": "in private",
+              "pl": "na osobności"
+            },
+            {
+              "en": "in public",
+              "pl": "publicznie"
+            },
+            {
+              "en": "in a hurry",
+              "pl": "w pośpiechu"
+            },
+            {
+              "en": "in moderation",
+              "pl": "z umiarem"
+            },
+            {
+              "en": "in disguise",
+              "pl": "w przebraniu"
+            },
+            {
+              "en": "in pencil",
+              "pl": "ołówkiem"
+            },
+            {
+              "en": "in ink",
+              "pl": "atramentem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "With",
+      "items": [
+        {
+          "label": "Narzędzia",
+          "words": [
+            {
+              "en": "with a knife",
+              "pl": "nożem"
+            },
+            {
+              "en": "with a hammer",
+              "pl": "młotkiem"
+            },
+            {
+              "en": "with a key",
+              "pl": "kluczem"
+            },
+            {
+              "en": "with your hands",
+              "pl": "rękami"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Can I pay by card?",
+          "pl": "Mogę zapłacić kartą?",
+          "example": "How much is it? Can I pay by card?"
+        },
+        {
+          "en": "I’m in a hurry.",
+          "pl": "Spieszę się.",
+          "example": "Sorry, I can’t talk now. I’m in a hurry."
+        },
+        {
+          "en": "Can we talk in private?",
+          "pl": "Możemy porozmawiać na osobności?",
+          "example": "I need to tell you something. Can we talk in private?"
+        },
+        {
+          "en": "It happened by accident.",
+          "pl": "To się stało przypadkiem.",
+          "example": "I didn’t mean to break it. It happened by accident."
+        },
+        {
+          "en": "by the way",
+          "pl": "przy okazji, a tak w ogóle",
+          "example": "By the way, how is your sister?"
+        },
+        {
+          "en": "on purpose",
+          "pl": "celowo",
+          "example": "He did it on purpose."
+        }
+      ]
+    },
+    {
+      "label": "W liście i wypracowaniu",
+      "items": [
+        {
+          "en": "You can contact me by email or by phone.",
+          "pl": "Można się ze mną skontaktować mailem lub telefonicznie.",
+          "example": "I’m free in the mornings. You can contact me by email or by phone."
+        },
+        {
+          "en": "in detail",
+          "pl": "szczegółowo",
+          "example": "The article describes the problem in detail."
+        },
+        {
+          "en": "in this way",
+          "pl": "w ten sposób",
+          "example": "Walk more. In this way, you will save money."
+        },
+        {
+          "en": "in moderation",
+          "pl": "z umiarem",
+          "example": "Sweets are fine in moderation."
+        },
+        {
+          "en": "in general",
+          "pl": "ogólnie",
+          "example": "In general, people prefer to travel by car."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "We went there on foot.",
+      "pl": "Poszliśmy tam pieszo."
+    },
+    {
+      "en": "Please answer in writing.",
+      "pl": "Proszę odpowiedzieć na piśmie."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I go to work with car.",
+      "right": "I go to work by car.",
+      "why": "Środek transportu: by."
+    },
+    {
+      "wrong": "He opened it by a knife.",
+      "right": "He opened it with a knife.",
+      "why": "Narzędzie: with."
+    }
+  ]
+}

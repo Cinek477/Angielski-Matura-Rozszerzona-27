@@ -1,0 +1,320 @@
+{
+  "id": "adjective-comparison",
+  "section": "2.13",
+  "title": "Stopniowanie przymiotników",
+  "why": "Porównujesz dwie rzeczy albo wybierasz tę „naj”.",
+  "pattern": "krótkie: -er than, the -est. Długie: more … than, the most …",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Najwyższa z trzech",
+        "scene": "wzrost",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "the tallest",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "of the three.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest najwyższa z całej trójki.",
+        "caption": "Stopień najwyższy zwykle z „the”. Po „my” albo „Ola’s” bez: my best friend."
+      },
+      {
+        "title": "Szybszy niż",
+        "scene": "zolw",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The hare",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "much faster",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "than the tortoise.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zając jest dużo szybszy od żółwia.",
+        "caption": "Porównanie dwóch: -er i „than”. „Much” wzmacnia różnicę."
+      },
+      {
+        "title": "Coraz bardziej",
+        "scene": "dniDluzsze",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The days",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "are getting",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "longer and longer.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Dni robią się coraz dłuższe.",
+        "caption": "Powtarzasz stopień wyższy: longer and longer, more and more expensive."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Jak duża jest różnica?",
+    "steps": [
+      {
+        "title": "Trochę",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "a bit cheaper.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jest trochę tańsze.",
+        "caption": "A bit, a little, slightly + stopień wyższy."
+      },
+      {
+        "title": "Dużo",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "far cheaper.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jest dużo tańsze.",
+        "caption": "Much, a lot, far + stopień wyższy. „Very” tu nie pasuje."
+      },
+      {
+        "title": "Zdecydowanie naj",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "by far the best.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jest zdecydowanie najlepsze.",
+        "caption": "By far + stopień najwyższy."
+      },
+      {
+        "title": "Mniej",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "less expensive.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jest mniej drogie.",
+        "caption": "Less i the least: w drugą stronę."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Pisownia",
+      "items": [
+        {
+          "label": "Krótkie",
+          "words": [
+            "slow → slower → the slowest",
+            "big → bigger → the biggest",
+            "lazy → lazier → the laziest"
+          ]
+        },
+        {
+          "label": "Długie",
+          "words": [
+            "interesting → more interesting → the most interesting"
+          ]
+        },
+        {
+          "label": "Nieregularne",
+          "words": [
+            "good → better → the best",
+            "bad → worse → the worst",
+            "far → further → the furthest"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Im…, tym…",
+      "items": [
+        {
+          "label": "The + stopień wyższy, dwa razy",
+          "words": [
+            {
+              "en": "the sooner, the better",
+              "pl": "im szybciej, tym lepiej"
+            },
+            {
+              "en": "the more you read, the more you know",
+              "pl": "im więcej czytasz, tym więcej wiesz"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "The sooner, the better.",
+          "pl": "Im szybciej, tym lepiej.",
+          "example": "When should I come? The sooner, the better."
+        },
+        {
+          "en": "It could be worse.",
+          "pl": "Mogłoby być gorzej.",
+          "example": "How are you? It could be worse."
+        },
+        {
+          "en": "better late than never",
+          "pl": "lepiej późno niż wcale",
+          "example": "You’re an hour late! Better late than never."
+        },
+        {
+          "en": "I feel much better.",
+          "pl": "Czuję się dużo lepiej.",
+          "example": "I had a rest and now I feel much better."
+        },
+        {
+          "en": "at least",
+          "pl": "przynajmniej",
+          "example": "It’s small, but at least it’s cheap."
+        },
+        {
+          "en": "one of the best…",
+          "pl": "jeden z najlepszych…",
+          "example": "It’s one of the best films I’ve seen."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "The most important thing is…",
+          "pl": "Najważniejsze jest…",
+          "example": "The most important thing is your health."
+        },
+        {
+          "en": "It is much easier to…",
+          "pl": "Dużo łatwiej jest…",
+          "example": "It is much easier to learn when you are young."
+        },
+        {
+          "en": "… is becoming more and more…",
+          "pl": "… staje się coraz bardziej…",
+          "example": "Life is becoming more and more expensive."
+        },
+        {
+          "en": "compared to…",
+          "pl": "w porównaniu z…",
+          "example": "The city is noisy compared to the village."
+        },
+        {
+          "en": "The biggest disadvantage is…",
+          "pl": "Największą wadą jest…",
+          "example": "The biggest disadvantage is the price."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "This is the most difficult question.",
+      "pl": "To najtrudniejsze pytanie."
+    },
+    {
+      "en": "Today is colder than yesterday.",
+      "pl": "Dziś jest zimniej niż wczoraj."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She is more taller than me.",
+      "right": "She is taller than me.",
+      "why": "Albo „more”, albo -er, nigdy oba."
+    },
+    {
+      "wrong": "It’s bigger that mine.",
+      "right": "It’s bigger than mine.",
+      "why": "Po stopniu wyższym stoi „than”."
+    }
+  ]
+}

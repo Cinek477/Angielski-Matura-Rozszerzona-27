@@ -1,0 +1,603 @@
+/* Wzór: makieta/index.html, opis: docs/WYGLAD.md */
+:root{
+  --tlo:#eceef1;--karta:#fff;--tekst:#2f3038;--cichy:#5c5e6a;--linia:#cfd2d9;
+  --grafit:#3b3c46;--grafit2:#4b4c58;--na-grafit:#f6f3f4;--ramka:#4b4c58;--ramka-grafit:#85879a;
+  --kwiat:#f2b3c3;--kwiat-ciemny:#a63a5b;--lisc:#8fb39c;--ciemny:#2f3038;
+  --dobrze:#2c6b49;--dobrze-tlo:#dcefe3;--zle:#9c2f3f;--zle-tlo:#f9e0e3;
+  --r-osoba:#d5e2f6;--r-posilkowy:#f8d3dd;--r-czasownik:#d3e8d9;--r-sygnal:#f5e4a8;--r-reszta:#e6e7eb;
+  --naglowki:Gabarito,system-ui,sans-serif;
+  color-scheme:light;
+}
+[data-motyw=ciemny]{
+  --tlo:#26272e;--karta:#33343d;--tekst:#f1eff1;--cichy:#b9bac4;--linia:#50525e;
+  --grafit:#1d1e24;--grafit2:#3a3b46;--ramka:#8a8c9b;--kwiat-ciemny:#f2b3c3;
+  --dobrze:#a9dcbc;--dobrze-tlo:#2c4537;--zle:#f5b5be;--zle-tlo:#51303a;
+  color-scheme:dark;
+}
+[data-tekst=duzy]{font-size:112.5%}
+[data-tekst=najwiekszy]{font-size:125%}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+/* Zapas na górną belkę z licznikiem i dolne menu, żeby fokus nie chował się pod nimi. */
+html{-webkit-text-size-adjust:100%;scroll-padding:130px 0 100px}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:400 1.0625rem/1.5 "Atkinson Hyperlegible Next",system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,p,ol,ul,fieldset{margin:0}
+h1,h2,h3{font-family:var(--naglowki);font-weight:600;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(1.75rem,5vw,2.5rem)}h2{font-size:1.375rem}h3{font-size:1.125rem}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--kwiat-ciemny);outline-offset:3px}
+main:focus{outline:0}
+.menu :focus-visible,.belka :focus-visible,.gora :focus-visible,.dymek :focus-visible{outline-color:var(--kwiat)}
+.cichy{color:var(--cichy)}
+.pomin{position:fixed;left:12px;top:-80px;z-index:20;min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--kwiat);color:var(--ciemny)}
+.pomin:focus{top:8px}
+.wczytywanie{padding:48px 0;text-align:center}
+
+/* układ */
+.menu{position:fixed;inset:auto 0 0;z-index:5;display:flex;background:var(--grafit);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.menu a{flex:1;min-width:0;min-height:52px;border-radius:12px;color:var(--na-grafit);text-decoration:none;font-size:min(.78rem,3.8vw);display:grid;place-items:center;align-content:center;gap:2px}
+.ikona svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.menu [aria-current]{background:var(--kwiat);color:var(--ciemny);font-weight:600}
+.belka{position:sticky;top:0;z-index:4;background:var(--grafit);color:var(--na-grafit);display:flex;justify-content:flex-end;gap:8px;padding:8px 16px}
+.guzik-belki{min-height:44px;border:1px solid var(--ramka-grafit);border-radius:99px;background:none;color:inherit;text-decoration:none;padding:0 14px;font-size:.9375rem;display:inline-flex;align-items:center;justify-content:center}
+.guzik-belki.ikona{width:44px;padding:0;flex:none}
+.guzik-belki[aria-checked=true]{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny);font-weight:600}
+.belka-koniec{margin-right:auto}
+main{padding:0 16px 112px;max-width:1040px;margin:auto}
+.ekran{padding-top:28px;display:grid;gap:24px}
+.ekran>*{min-width:0}
+.dwie{display:grid;gap:32px}.dwie>*{min-width:0}
+.sekcja{display:grid;gap:12px;align-content:start}
+.rzad{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.skupienie .menu{display:none}.skupienie main{padding-bottom:32px}
+
+/* przyciski i pola */
+.guzik{min-height:48px;border-radius:14px;border:2px solid var(--ramka);background:none;padding:8px 18px;font-weight:600;color:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.guzik.glowny{background:var(--grafit2);color:#fff}
+[data-motyw=ciemny] .guzik.glowny{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny)}
+.guzik:disabled{opacity:.55;cursor:default}.odpowiedzi .guzik:disabled{opacity:1}
+.guzik:has(input:focus-visible){outline:3px solid var(--kwiat-ciemny);outline-offset:3px}
+.guzik.maly{min-height:44px;padding:4px 14px;font-size:.9375rem;border-width:1px}
+.guzik[aria-pressed=true]{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny)}
+.wroc{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600;text-underline-offset:4px}
+.wroc::before{content:"←";margin-right:8px}
+.pole{min-height:52px;width:100%;border:2px solid var(--ramka);border-radius:14px;background:var(--karta);padding:0 16px}
+textarea.pole{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.6}
+.formularz{display:grid;gap:14px;max-width:560px}
+.formularz>label,.etykieta{display:grid;gap:4px;font-weight:600}
+.formularz small{font-weight:400;color:var(--cichy)}
+.grupa{border:0;padding:0;min-width:0}.grupa legend{font-weight:600;padding:0;margin-bottom:8px}
+.wybory{display:flex;flex-wrap:wrap;gap:8px}
+.wybor{position:relative;display:inline-flex}
+.wybor input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.wybor span{min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:4px 16px;border:1px solid var(--ramka);border-radius:99px}
+.wybor input:checked+span{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny);font-weight:600}
+.wybor input:checked+span::before{content:"✓"}
+.wybor input:focus-visible+span{outline:3px solid var(--kwiat-ciemny);outline-offset:3px}
+.haczyk{display:flex;gap:12px;align-items:center;min-height:44px}.haczyk input{width:22px;height:22px;accent-color:var(--kwiat-ciemny);flex:none}.formularz>.haczyk{display:flex;font-weight:400}
+summary{min-height:44px;cursor:pointer;font-weight:600;padding:8px 0}
+
+/* komunikaty */
+.toast{position:fixed;z-index:12;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));margin:auto;width:fit-content;max-width:min(560px,calc(100vw - 32px));background:var(--grafit);color:var(--na-grafit);border:1px solid var(--ramka-grafit);border-radius:16px;padding:12px 18px;display:flex;gap:16px;align-items:center}
+/* W ćwiczeniach na dole są przyciski oceny, więc komunikat pojawia się u góry. */
+.skupienie .toast{bottom:auto;top:calc(68px + env(safe-area-inset-top))}
+.toast button{min-height:44px;border:0;background:none;color:var(--kwiat);font-weight:700}
+.ostrzezenie{background:var(--zle-tlo);border-radius:16px;padding:16px 18px;margin-top:16px}
+
+/* start */
+.gora{background:var(--grafit);color:var(--na-grafit);margin:0 -16px;padding:16px 20px 20px;border-radius:0 0 28px 28px}
+.start{padding-top:0}
+.szukaj{display:block;width:100%;margin-top:16px;min-height:52px;border:0;border-radius:14px;padding:0 18px;background:#fff;color:#2f3038}
+.szukaj::placeholder{color:#5c5e6a}
+.drzewko-pole{width:100%;max-width:440px;margin:8px auto 0}.drzewko{display:block;width:100%;height:100%}
+.pod-drzewkiem{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;text-align:center}
+.powtorki{text-decoration:none;border-radius:22px;background:var(--kwiat);color:var(--ciemny);padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.powtorki.spokojne{background:var(--karta);color:var(--tekst)}
+.powtorki strong{font:600 1.5rem/1.2 var(--naglowki);display:block}
+.powtorki svg{width:52px;flex:none}
+
+/* listy */
+.wiersze{list-style:none;padding:0;border-top:1px solid var(--linia)}
+.wiersze>li{border-bottom:1px solid var(--linia)}
+.wiersz{min-height:56px;color:inherit;text-decoration:none;padding:10px 4px;display:grid;grid-template-columns:3.4rem minmax(0,1fr) auto;gap:8px;align-items:center}
+.wiersz.szeroki{grid-template-columns:minmax(0,1fr) auto}
+.wiersz:hover .nazwa{text-decoration:underline;text-underline-offset:4px}
+.wiersz small{display:block;color:var(--cichy);font-size:.9375rem}
+.numer{font-weight:700;color:var(--kwiat-ciemny);font-variant-numeric:tabular-nums}
+.stan{font-size:.875rem;color:var(--cichy);display:flex;align-items:center;gap:8px}.stan svg{width:26px;height:26px;flex:none}
+.znaczek{display:inline-block;font-size:.8125rem;border:1px solid var(--ramka);border-radius:99px;padding:0 8px;margin-left:6px;white-space:nowrap}
+
+/* fiszka */
+.scena{perspective:1200px;max-width:560px;width:100%;margin:auto}
+.fiszka{display:grid;min-height:290px;transform-style:preserve-3d;transition:transform .45s;cursor:pointer}
+.fiszka.odwrocona{transform:rotateY(180deg)}
+.strona{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:26px;padding:24px;display:grid;place-content:center;gap:12px;text-align:center;background:var(--karta);border:1px solid var(--linia);min-width:0}
+.strona.tyl{transform:rotateY(180deg);background:var(--grafit);color:var(--na-grafit);border-color:var(--ramka-grafit)}
+.strona.tyl .cichy{color:#c9cad3}
+.slowo{font:600 clamp(1.5rem,6vw,2rem)/1.15 var(--naglowki)}
+.pod-karta{max-width:560px;width:100%;margin:auto;display:grid;gap:12px}
+.oceny{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.oceny .guzik{padding:8px 4px;display:block}
+.oceny small{display:block;font-weight:400}
+.koniec{justify-items:center;text-align:center;padding-top:40px}
+.duzy-kwiat{width:190px;height:190px}
+
+/* konstrukcje */
+.plansza{background:var(--karta);border-radius:26px;padding:24px 18px;display:grid;gap:20px;min-width:0}
+.zdanie{display:flex;flex-wrap:wrap;gap:8px;min-height:74px;align-content:start}
+.klocek{display:grid;justify-items:center;gap:2px;color:#2f3038;border-radius:12px;padding:7px 12px;font-size:1.1875rem;font-weight:600;background:var(--r-reszta)}
+.klocek small{font-size:.75rem;font-weight:400}
+.r-subject{background:var(--r-osoba)}.r-auxiliary,.r-prefix{background:var(--r-posilkowy)}.r-verb,.r-suffix{background:var(--r-czasownik)}.r-trigger{background:var(--r-sygnal)}
+.klocek.blad{outline:3px dashed #9c2f3f;outline-offset:-1px}
+.sklejone{gap:3px}
+.os{position:relative;height:128px;margin:0 6px}
+.os::before{content:"";position:absolute;left:0;right:0;top:62px;height:3px;border-radius:3px;background:var(--linia)}
+.teraz{position:absolute;left:78%;top:22px;height:58px;border-left:3px solid var(--tekst)}
+.teraz span,.podpis{position:absolute;white-space:nowrap;font-size:.875rem;transform:translateX(-50%)}
+.teraz span{top:-24px;font-weight:700}
+.odcinek{position:absolute;top:56px;height:15px;border-radius:9px;background:var(--lisc);transition:left .6s,width .6s,opacity .4s}
+.kropka{position:absolute;top:51px;width:25px;height:25px;margin-left:-12px;border-radius:50%;background:var(--kwiat);border:3px solid #a63a5b;transition:left .6s,opacity .4s}
+.podpis{top:84px;transition:left .6s,opacity .4s}.podpis.nizej{top:104px}
+.objasnienie{font-size:1.125rem;max-width:62ch;min-height:5em}
+.kroki{color:var(--cichy);margin-left:auto;font-variant-numeric:tabular-nums}
+.porownanie{display:grid;gap:4px;padding-left:16px;border-left:4px solid var(--kwiat)}
+.porownanie del,.karta-bledu del{color:var(--zle)}.porownanie strong,.karta-bledu .poprawnie{color:var(--dobrze)}
+.przyklady{list-style:none;padding:0;display:grid;gap:12px}
+
+/* pytania */
+.pytanie{font:600 1.5rem/1.35 var(--naglowki);max-width:34ch;white-space:pre-line}
+.odpowiedzi{display:grid;gap:10px;max-width:620px}
+.odpowiedzi .guzik{justify-content:flex-start;text-align:left;background:var(--karta);font-weight:400}
+.odpowiedzi .guzik.trafna{border-color:var(--dobrze);background:var(--dobrze-tlo);opacity:1}
+.odpowiedzi .guzik.chybiona{border-color:var(--zle);background:var(--zle-tlo);opacity:1}
+.wynik{border-radius:16px;padding:16px 18px;max-width:62ch}
+.wynik.tak{background:var(--dobrze-tlo)}.wynik.nie{background:var(--zle-tlo)}
+.dyktando{display:flex;flex-wrap:wrap;gap:6px 8px;list-style:none;padding:0}
+.dyktando li{padding:2px 8px;border-radius:8px;background:var(--dobrze-tlo)}
+.dyktando .missing{background:var(--r-sygnal);color:var(--ciemny)}.dyktando .extra{background:var(--zle-tlo)}
+.dyktando small{display:block;font-size:.75rem}
+
+/* teksty */
+.tekst{font-size:1.1875rem;line-height:1.75;max-width:62ch;display:grid;gap:1em}
+.luka{display:inline-block;min-width:7em;border-bottom:3px solid var(--kwiat-ciemny);line-height:1.2}
+.wstawione{background:var(--dobrze-tlo);border-radius:4px}
+.dowod{background:var(--r-sygnal);color:var(--ciemny);border-radius:4px}
+.miara{height:12px;border-radius:9px;background:var(--linia);overflow:hidden}.miara i{display:block;height:100%;background:var(--lisc);width:0}
+#praca{min-height:300px}
+.zwroty{list-style:none;padding:0;display:grid;gap:6px}
+
+/* tłumacz */
+.w{border-radius:4px}
+.tl .w{cursor:help}
+.tl .w[data-w]{text-decoration:underline dotted 2px var(--lisc);text-underline-offset:5px}
+.tl .w:hover,.tl .w.otwarte{background:var(--r-sygnal);color:var(--ciemny)}
+.dymek{position:absolute;z-index:6;width:min(300px,calc(100vw - 24px));background:var(--grafit);color:var(--na-grafit);border:1px solid var(--ramka-grafit);border-radius:16px;padding:14px 16px;display:grid;gap:8px}
+.dymek strong{font:600 1.25rem/1.2 var(--naglowki)}
+.dymek button{min-height:44px;border:1px solid var(--ramka-grafit);border-radius:12px;background:none;padding:0 12px;font-size:.9375rem}
+.dymek a{color:var(--kwiat);display:inline-flex;align-items:center;min-height:44px}
+
+@media(min-width:860px){
+  body{padding-left:112px}
+  .skupienie{padding-left:0}
+  .menu{inset:0 auto 0 0;width:112px;flex-direction:column;justify-content:center;gap:8px;padding:12px}
+  .menu a{flex:none;min-height:72px;font-size:.9375rem}
+  .belka{padding:8px 40px}
+  main{padding:0 40px 64px}
+  .ekran{padding-top:44px}
+  .gora{margin:0;padding:20px 36px 24px;border-radius:0 0 36px 36px}
+  .start{padding-top:0}
+  .powitanie{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+  .dwie{grid-template-columns:1fr 1fr;gap:40px}
+  .plansza{padding:36px}
+  .klocek{font-size:1.5rem;padding:10px 16px}
+  .sklejone .klocek{padding-inline:12px}
+  .toast{bottom:24px}
+}
+.rosnie .rozkwit{transform:scale(0);animation:rozkwit .6s cubic-bezier(.3,1.5,.5,1) forwards;animation-delay:calc(.35s + var(--i)*.07s)}
+@keyframes rozkwit{to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+  .rosnie .rozkwit{animation:none;transform:none}
+}
+.wroc-dalej{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600;text-underline-offset:4px;width:fit-content}
+.guzik[aria-current]{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny)}
+.formularz>.punkt{display:flex;justify-content:space-between;align-items:center;gap:16px}.punkt small{display:block}
+.punkt .pole{width:76px;flex:none}
+@media(max-width:480px){.skupienie .guzik-belki:not(.ikona){padding:0 10px;font-size:.875rem;white-space:nowrap}}
+
+/* ekran działu */
+.dzial-gora{display:grid;gap:12px;padding-bottom:24px}
+.dzial-gora .numer,.dzial-gora .stan{color:var(--kwiat)}
+.dzial-tytul{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 16px}.dzial-tytul>*{min-width:0}
+.dzial-gora .stan{font-size:1rem;white-space:nowrap}.dzial-gora .stan svg{width:34px;height:34px}
+.postep{position:relative;height:8px;border-radius:9px;background:#5b5d6b;overflow:hidden}
+.postep i,.postep b{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--kwiat)}.postep b{background:var(--lisc)}
+.sekcja-sesji{display:grid;gap:20px;min-width:0}
+.tytul{font:600 1.375rem/1.2 var(--naglowki)}.grupa .tytul{margin-bottom:14px}
+.kafelki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kafelek{position:relative;display:grid}
+.kafelek input,.segment input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.kafelek>span{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:space-between;gap:10px 6px;min-height:104px;padding:14px 16px;border-radius:20px;background:var(--karta);border:2px solid transparent;transition:background .15s,border-color .15s}
+.kafelek strong{font:600 1.125rem/1.2 var(--naglowki);grid-area:1/1}
+.kafelek small{color:var(--cichy);font-size:.9375rem;grid-area:2/1/3/3}
+.kafelek-ikona{grid-area:1/2;margin:-4px -6px 0 0}.kafelek-ikona svg{width:30px;height:30px;display:block}
+.kafelek:hover>span{border-color:var(--kwiat)}
+.kafelek input:checked+span{background:var(--kwiat);color:var(--ciemny);border-color:var(--kwiat-ciemny)}
+[data-motyw=ciemny] .kafelek input:checked+span{border-color:#fff}
+.kafelek input:checked+span small{color:var(--ciemny)}
+.kafelek input:focus-visible+span,.segment input:focus-visible+span{outline:3px solid var(--kwiat-ciemny);outline-offset:3px}
+.karta-sesji{background:var(--karta);border-radius:26px;padding:22px 18px;display:grid;gap:22px;min-width:0}
+.ustawienia-sesji{display:grid;gap:18px;min-width:0}
+.ustawienie{border:0;padding:0;margin:0;min-width:0}.ustawienie legend{padding:0;margin-bottom:8px;font-size:.9375rem;color:var(--cichy)}
+.segment{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:16px;background:var(--tlo);width:fit-content;max-width:100%}
+.segment label{position:relative;display:grid;flex:1 1 auto;max-width:100%}
+.segment span{min-height:44px;display:grid;place-items:center;padding:0 16px;border-radius:12px;text-align:center}
+.segment label:hover span{background:var(--karta)}
+.segment input:checked+span{background:var(--grafit2);color:#fff;font-weight:600}
+[data-motyw=ciemny] .segment input:checked+span{background:var(--kwiat);color:var(--ciemny)}
+.start-sesji{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny);min-height:56px;font-size:1.125rem;border-radius:16px;width:100%}
+.start-sesji:hover{background:#eda3b6;border-color:#eda3b6}
+.rozwijane{background:var(--karta);border-radius:20px;padding:0 18px}
+.rozwijane summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+.rozwijane summary::-webkit-details-marker{display:none}
+.rozwijane summary::after{content:"";width:9px;height:9px;flex:none;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
+.rozwijane[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.narzedzia{display:grid;gap:20px;padding:4px 0 20px}
+.narzedzia .pole{font-weight:400}.narzedzia .pole::placeholder{color:var(--cichy)}
+.narzedzia .pole,.karta-sesji .pole{border:1px solid var(--ramka)}
+.slowka-lista{list-style:none;padding:0;border-top:1px solid var(--linia)}
+.slowka-lista li{display:flex;justify-content:space-between;align-items:start;gap:12px;padding:14px 0;border-bottom:1px solid var(--linia);min-width:0}
+.slowka-lista li:last-child{border-bottom:0}
+.slowka-lista li>div{display:grid;gap:3px;min-width:0}.slowka-lista strong{font:600 1.1875rem/1.25 var(--naglowki)}
+.dzwiek{width:44px;height:44px;flex:none;border:0;border-radius:50%;background:var(--tlo);display:grid;place-items:center}
+.dzwiek svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dzwiek:hover{background:var(--kwiat);color:var(--ciemny)}
+.tekstowy{border:0;background:none;padding:0;min-height:44px;min-width:44px;text-align:left;width:fit-content;text-decoration:underline;text-underline-offset:4px;color:var(--cichy)}
+@media(min-width:860px){
+  .kafelki{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .karta-sesji{padding:26px 30px}
+  .ustawienia-sesji{display:flex;flex-wrap:wrap;gap:18px 32px}
+  .start-sesji{width:fit-content;min-width:260px}
+  .narzedzia{grid-template-columns:1fr 1fr;gap:32px}
+  .rozwijane{padding:0 30px}
+  .slowka-lista{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .dzial{padding-top:0}
+}
+.dzial{padding-top:0}
+@media(prefers-reduced-motion:reduce){.rozwijane summary::after{transition:none}}
+@media(max-width:859px){
+  .kafelek:first-child{grid-column:1/-1}.kafelek:first-child>span{min-height:76px}
+  .kafelek>span{padding:14px}.kafelek strong{font-size:1.0625rem;hyphens:auto}
+}
+/* Ikona obok liczby kart, żeby długie nazwy grup miały całą szerokość. */
+.kafelek>span{transition:border-color .15s}
+.kafelek strong{grid-area:1/1/2/3}.kafelek small{grid-area:2/1;align-self:center}.kafelek-ikona{grid-area:2/2;margin:0 -6px -4px 0}
+[data-ile] .pole{max-width:140px}
+
+/* wszystkie działy */
+.dzialy{list-style:none;padding:0}.dzialy li{display:grid;min-width:0}
+a.kafelek{color:inherit;text-decoration:none;border-radius:20px}
+.dzialy .kafelek>span{grid-template-rows:auto 1fr auto;min-height:128px;gap:4px 6px}
+.dzialy .numer{grid-area:1/1/2/3;font-size:.9375rem}
+.dzialy .kafelek strong{grid-area:2/1/3/3}
+.dzialy .kafelek small{grid-area:3/1;align-self:end}.dzialy .kafelek-ikona{grid-area:3/2;align-self:end}
+.moje-slowka{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:20px;background:var(--karta);border:2px solid transparent;color:inherit;text-decoration:none}
+.moje-slowka:hover{border-color:var(--kwiat)}
+.moje-slowka strong{display:block;font:600 1.1875rem/1.2 var(--naglowki)}.moje-slowka small{color:var(--cichy);font-size:.9375rem}
+.plus{width:44px;height:44px;flex:none;border-radius:50%;background:linear-gradient(var(--ciemny),var(--ciemny)) center/16px 2px no-repeat,linear-gradient(var(--ciemny),var(--ciemny)) center/2px 16px no-repeat,var(--kwiat)}
+@media(max-width:859px){.dzialy .kafelek:first-child{grid-column:auto}.dzialy .kafelek:first-child>span{min-height:120px}}
+@media(min-width:1200px){.dzialy{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* start: drzewko i skróty */
+.pod-drzewkiem{flex-direction:column}.pod-drzewkiem p{display:grid;gap:2px}
+.pod-drzewkiem strong{font:600 1.25rem/1.2 var(--naglowki);color:var(--kwiat)}
+.na-dzis{display:grid;gap:12px}
+.strzalka{background:var(--kwiat);display:grid;place-items:center}
+.strzalka::before{content:"";width:10px;height:10px;border:solid var(--ciemny);border-width:2px 2px 0 0;transform:translateX(-2px) rotate(45deg)}
+.start .kafelki{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:860px){.na-dzis{grid-template-columns:1fr 1fr;gap:14px}.na-dzis .powtorki,.na-dzis>:nth-child(2):last-child{grid-column:1/-1}}
+
+/* mix działów i „tylko te, których nie umiem” */
+.skroty{display:grid;gap:12px}
+@media(min-width:860px){.skroty{grid-template-columns:1fr 1fr;gap:14px}}
+.segment input:disabled{cursor:default}.segment input:disabled+span{color:var(--cichy);opacity:.75}
+.segment label:has(:disabled):hover span{background:none}
+.grupa .rzad+.kafelki{margin-top:14px}
+.haczyk-kafelka{width:26px;height:26px;border:2px solid var(--cichy);border-radius:8px;display:grid;place-items:center;margin:0!important}
+.kafelek input:checked+span .haczyk-kafelka{background:var(--ciemny);border-color:var(--ciemny)}
+.kafelek input:checked+span .haczyk-kafelka::after{content:"";width:6px;height:12px;border:solid var(--kwiat);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.kafelek input:checked+span .numer{color:var(--ciemny)}
+.start-sesji:disabled{opacity:.6;cursor:default}
+
+/* dział gramatyki */
+.tematy{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tematy a{min-height:44px;display:inline-flex;align-items:center;padding:4px 16px;border-radius:99px;border:1px solid var(--ramka-grafit);color:inherit;text-decoration:none}
+.tematy a:hover{border-color:var(--kwiat)}
+.tematy a[aria-current]{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny);font-weight:600}
+.temat{display:grid;gap:6px;max-width:62ch}.temat h2{font-size:1.625rem}.temat p{font-size:1.125rem}
+.blok{background:var(--karta);border-radius:26px;padding:22px 18px;display:grid;gap:16px;align-content:start;min-width:0}
+.blok h3,.sekcja>h3{font-size:1.25rem}
+.wzor{font-weight:600}
+.formy{display:grid;gap:14px}.formy>div{display:grid;gap:6px}
+.pary{display:grid;gap:12px}.pary h4{margin:0;font:600 1.375rem/1.2 var(--naglowki)}
+.czas{display:inline-block;padding:1px 10px;border-radius:99px;background:var(--r-czasownik);color:var(--ciemny);font-size:.875rem;font-weight:600;margin-right:4px}
+.pary .blok>div+div .czas{background:var(--r-posilkowy)}
+.pary .zdanie-en{font-size:1.125rem}
+.slowa{display:grid;gap:8px}.slowa ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.slowa li{background:var(--r-sygnal);color:var(--ciemny);border-radius:9px;padding:3px 11px;font-weight:600}
+.dwie.bloki{gap:16px}
+.cwicz-temat{display:grid;gap:12px;justify-items:start}.cwicz-temat .guzik:not(.start-sesji){width:100%}
+@media(min-width:860px){
+  .blok{padding:26px 30px}
+  .formy{grid-template-columns:repeat(3,auto);justify-content:start;gap:16px 40px}
+  .pary{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .cwicz-temat{display:flex;flex-wrap:wrap;align-items:center;gap:14px}.cwicz-temat .guzik:not(.start-sesji){width:auto;min-height:56px;border-radius:16px;border-width:1px}
+}
+@media(min-width:860px){.dwie.bloki{display:block;columns:2;column-gap:16px}.bloki .blok{break-inside:avoid;margin-bottom:16px}}
+
+/* gramatyka: scenki */
+.scenki{list-style:none;padding:0;display:grid;gap:12px}
+.scenka{background:var(--karta);border-radius:24px;overflow:hidden;display:grid;align-content:start;min-width:0}
+.scenka>div{padding:16px 18px 20px;display:grid;gap:6px;align-content:start}
+.scenka h3{font:600 .9375rem/1.3 "Atkinson Hyperlegible Next",system-ui,sans-serif;color:var(--kwiat-ciemny)}
+.obrazek{display:block;border:0;padding:0;background:none;width:100%}.obrazek:focus-visible{outline-offset:-5px}
+.scenka-svg{display:block;width:100%;height:auto}
+.mowi{font:600 1.375rem/1.4 var(--naglowki)}
+.mowi mark{color:inherit;border-radius:6px;padding:0 .2em;margin:0 -.05em}
+.m-czasownik{background:var(--r-czasownik)}.m-posilkowy{background:var(--r-posilkowy)}.m-sygnal{background:none;box-shadow:inset 0 -.18em var(--r-sygnal)}
+.mowi .m-czasownik,.mowi .m-posilkowy{color:var(--ciemny)}.mowi .m-sygnal{border-radius:0;padding:0;margin:0}
+.mowi mark .w[data-w]{text-decoration:none}
+.mowi.zle{color:var(--zle)}
+.czemu{margin-top:4px}
+.czas.drugi{background:var(--r-posilkowy)}
+.scenki.bez-obrazka .scenka>div{padding-top:18px}
+.gra .wjazd{animation:wjazd 1s cubic-bezier(.2,.7,.2,1) both}
+.gra .zprawej{animation:zprawej 1s cubic-bezier(.2,.7,.2,1) both}
+.gra .odjazd{animation:odjazd 1.4s ease-in-out both}
+.gra .strzal{animation:strzal .8s .3s cubic-bezier(.3,.5,.4,1) both}
+.gra .pop{transform-box:fill-box;transform-origin:center;animation:pop .4s calc(.3s + var(--i)*.16s) cubic-bezier(.3,1.5,.5,1) both}
+.gra .para{animation:para 1.2s calc(var(--i)*.2s) ease-in-out 2 both}
+.gra .spada{animation:spada .8s calc(.3s + var(--i)*.2s) ease-in 2 both}
+.gra .topnieje{transform-origin:68px 98px;animation:topnieje 2s ease-in-out both}
+@keyframes wjazd{from{transform:translateX(-150px)}}@keyframes zprawej{from{transform:translateX(90px)}}
+@keyframes odjazd{0%,35%{transform:translateX(-14px)}55%{transform:translateX(-20px)}}
+@keyframes strzal{from{transform:translate(-56px,22px)}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+@keyframes para{0%{opacity:0;transform:translateY(8px)}50%{opacity:1}100%{transform:none}}
+@keyframes spada{from{opacity:0;transform:translateY(-10px)}}
+@keyframes topnieje{from{transform:scale(.86,1.5)}}
+@media(min-width:620px){.scenki{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(min-width:1100px){.scenki:not(.bez-obrazka){grid-template-columns:repeat(3,minmax(0,1fr))}.scenki.bez-obrazka{grid-template-columns:repeat(4,minmax(0,1fr))}.bez-obrazka .mowi{font-size:1.1875rem}}
+@media(prefers-reduced-motion:reduce){.gra *{animation:none!important}}
+
+/* ikony menu */
+.menu svg{width:28px;height:28px}
+.menu a{--a:#f6f3f4;--b:#f2b3c3;--c:#8fb39c;--n:var(--grafit)}
+.menu [aria-current]{--a:#2f3038;--b:#a63a5b;--c:#4c7a5d;--n:#f2b3c3}
+.menu .a{fill:var(--a)}.menu .b{fill:var(--b)}.menu .c{fill:var(--c)}.menu .n{fill:var(--n)}
+.menu .kreska{fill:none;stroke:var(--n);stroke-width:2.4;stroke-linecap:round}
+.menu [aria-current] .b{fill:var(--b)}
+.menu a:not([aria-current]):hover{background:var(--grafit2)}
+@media(min-width:860px){.menu svg{width:36px;height:36px}.menu a{gap:5px;min-height:80px}}
+
+/* gramatyka: zwroty */
+.slowa ul.z-tlumaczeniem{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:8px 16px}
+.z-tlumaczeniem li{background:none;padding:0;font-weight:400;color:inherit;display:grid;justify-items:start;gap:2px}
+.z-tlumaczeniem b{background:var(--r-sygnal);color:var(--ciemny);border-radius:9px;padding:2px 10px;font-weight:600}
+.z-tlumaczeniem span{color:var(--cichy);font-size:.9375rem;padding-left:10px}
+.zwroty-grupy{display:grid;gap:26px}.zwroty-grupy h4{margin:0 0 4px;font:600 1rem/1.3 "Atkinson Hyperlegible Next",system-ui,sans-serif;color:var(--kwiat-ciemny)}
+.zwroty-grupy ul{list-style:none;padding:0}
+.zwroty-grupy li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--linia)}
+.zwroty-grupy li:last-child{border-bottom:0}
+.zwroty-grupy li>div{display:grid;gap:2px}.zwroty-grupy li strong{font:600 1.1875rem/1.3 var(--naglowki)}
+.zwroty-grupy .zdanie-en{color:var(--cichy)}
+.dodaj-zwrot{width:44px;height:44px;border:0;border-radius:50%;background:linear-gradient(var(--ciemny),var(--ciemny)) center/14px 2px no-repeat,linear-gradient(var(--ciemny),var(--ciemny)) center/2px 14px no-repeat,var(--kwiat)}
+.dodaj-zwrot.jest{background:var(--dobrze-tlo);cursor:default;display:grid;place-items:center}
+.dodaj-zwrot.jest::before{content:"";width:13px;height:7px;border:solid var(--dobrze);border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg)}
+@media(min-width:1000px){.zwroty-grupy{columns:2;column-gap:48px;display:block}.zwroty-grupy>div{margin-bottom:22px}.zwroty-grupy li{break-inside:avoid}.zwroty-grupy h4{break-after:avoid}}
+
+/* ćwiczenia */
+.pasek{height:8px;border-radius:9px;background:var(--linia);overflow:hidden}.pasek i{display:block;height:100%;border-radius:9px;background:var(--kwiat)}
+.zadanie{background:var(--karta);border-radius:26px;padding:22px 18px;display:grid;gap:20px;min-width:0}
+.zadanie .obrazek{border-radius:18px;overflow:hidden;max-width:440px;width:100%;margin:0 auto}
+.zadanie .odpowiedzi{max-width:none}
+.zadanie .odpowiedzi .guzik{background:var(--tlo);border-color:transparent;min-height:56px;font-size:1.125rem;border-radius:16px}
+.zadanie .odpowiedzi .guzik:not(:disabled):hover{border-color:var(--kwiat)}
+.zadanie .odpowiedzi .guzik.trafna{background:var(--dobrze-tlo);border-color:var(--dobrze)}.zadanie .odpowiedzi .guzik.chybiona{background:var(--zle-tlo);border-color:var(--zle)}
+.czat{display:grid;gap:8px}.czat p{background:var(--tlo);border-radius:20px 20px 20px 5px;padding:11px 16px;width:fit-content;max-width:85%;font-size:1.125rem}
+.czat .ja{justify-self:end;background:var(--kwiat);color:var(--ciemny);border-radius:20px 20px 5px 20px}
+.czat .luka{min-width:5em;border-color:var(--ciemny);height:1.1em;vertical-align:baseline}
+.ukladanka{display:grid;gap:18px}
+.ulozone{display:flex;flex-wrap:wrap;gap:8px;min-height:64px;align-content:start;padding-bottom:10px;border-bottom:3px solid var(--linia)}
+.kafle{display:flex;flex-wrap:wrap;gap:8px;min-height:48px}
+.ulozone button,.kafle button{min-height:48px;min-width:44px;padding:6px 16px;border:0;border-radius:14px;font:600 1.1875rem/1.2 var(--naglowki)}
+.kafle button{background:var(--tlo);box-shadow:0 3px 0 var(--linia)}.kafle button:disabled{opacity:.6;box-shadow:none;cursor:default}
+.ulozone button{background:var(--kwiat);color:var(--ciemny)}
+.slowa-do-klikniecia{display:flex;flex-wrap:wrap;gap:6px}
+.slowa-do-klikniecia button{min-height:48px;min-width:44px;padding:4px 10px;border:0;border-bottom:3px dotted var(--linia);border-radius:10px 10px 0 0;background:none;font:600 1.5rem/1.3 var(--naglowki)}
+.slowa-do-klikniecia button:not(:disabled):hover{background:var(--tlo)}
+.slowa-do-klikniecia button:disabled{color:inherit;cursor:default}
+.slowa-do-klikniecia .to-blad{background:var(--zle-tlo);border-bottom:3px solid var(--zle)}.slowa-do-klikniecia .pudlo{outline:2px dashed var(--ramka);outline-offset:-2px}
+@media(min-width:860px){.zadanie{padding:32px 36px}}
+
+/* zestaw zadań na jednej stronie */
+.zestaw{display:grid;gap:18px}.zestaw:focus,.zadanie:focus{outline:0}
+.zestaw-gora{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px}.zestaw-gora h2{font-size:1.625rem}
+.zestaw-gora .guzik{border-width:1px;background:var(--karta)}
+.licznik{position:sticky;top:60px;z-index:2;display:flex;align-items:center;gap:14px;background:var(--tlo);padding:10px 0;font-variant-numeric:tabular-nums}.licznik .pasek{flex:1}.licznik .pasek i{transition:width .3s}
+.zadania{list-style:none;padding:0;display:grid;gap:14px}
+.zadanie{gap:16px;align-content:start;border:2px solid transparent}
+.zadanie.zrobione{border-color:var(--lisc)}.zadanie.pomylka{border-color:var(--zle)}
+.polecenie{display:flex;gap:12px;align-items:start}.polecenie h3{font:400 1rem/1.45 "Atkinson Hyperlegible Next",system-ui,sans-serif;color:var(--cichy);padding-top:3px}
+.nr{flex:none;min-width:30px;height:30px;border-radius:99px;display:grid;place-items:center;background:var(--kwiat);color:var(--ciemny);font:600 1rem/1 var(--naglowki)}
+.zadanie .pytanie{font-size:1.3125rem}.zadanie form{display:grid;gap:12px}.zadanie .pole{border:1px solid var(--ramka);font-weight:400}
+.drobne{display:flex;flex-wrap:wrap;gap:0 20px}.drobne .tekstowy{display:inline-flex;align-items:center;font-size:.9375rem}
+.koniec-zestawu{justify-items:start}
+.ukryte{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:1000px){.zadania{grid-template-columns:1fr 1fr}.zadanie{padding:26px 28px}}
+/* Cztery karty: jeden równy rząd zamiast trzech i jednej. */
+@media(min-width:1100px){.scenki:not(.bez-obrazka):has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}.scenki:has(>:nth-child(4):last-child) .mowi{font-size:1.1875rem}}
+
+/* Tabele do powtórki (2.25) */
+.tabele-grupa{display:grid;gap:14px}.tabele-tytul{font-size:1.375rem}
+.tabele{display:grid;gap:16px;align-items:start}
+.tabela-karta{--ton:var(--r-posilkowy);background:var(--karta);border-radius:26px;overflow:hidden;min-width:0;display:grid}
+.tabela-karta.ton-teraz{--ton:var(--r-czasownik)}.tabela-karta.ton-dawniej{--ton:var(--r-osoba)}.tabela-karta.ton-potem{--ton:var(--r-sygnal)}
+.tabela-karta header{background:var(--ton);color:var(--ciemny);padding:16px 18px 14px;display:grid;gap:2px}
+.tabela-karta header h3{font-size:1.25rem}.tabela-karta header p{font-size:.9375rem;line-height:1.35}
+.tabela-karta>a{color:var(--kwiat-ciemny);font-weight:600;justify-self:start;padding:6px 18px 18px}
+.tabela{overflow-x:auto;padding:12px 10px 14px}
+.tabela table{width:100%;border-collapse:separate;border-spacing:0 5px;font-size:1rem;line-height:1.35}
+.tabela th,.tabela td{padding:10px 7px;text-align:left;vertical-align:middle}
+.tabela thead th,.tabela thead td{padding-block:2px;color:var(--cichy);font-weight:600;font-size:.875rem;vertical-align:bottom}
+.tabela tbody th{font-weight:600}
+.tabela tbody th,.tabela tbody td{background:var(--tlo)}
+.tabela tbody tr>:first-child{border-radius:13px 0 0 13px;padding-left:9px}.tabela tbody tr>:last-child{border-radius:0 13px 13px 0}
+.tabela b{font-weight:700;color:var(--kwiat-ciemny)}
+.tabela .znak{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ton);color:var(--ciemny);font:700 1.125rem/1 var(--naglowki)}
+.tabela tr:has(.znak)>:first-child{width:42px}
+.tabela .w-tak>*,.tabela .w-nie>*{background:none;padding-block:3px;font-size:.9375rem}
+.tabela .w-tak .znak,.tabela .w-nie .znak{background:none;color:var(--cichy);font-size:1rem;height:22px}
+.zmiana table,.zmiana thead,.zmiana tbody{display:block}
+.zmiana tr{display:grid;grid-template-columns:1fr 1fr;column-gap:30px;align-items:center;border-radius:13px;margin-bottom:6px}
+.zmiana tbody tr{background:var(--tlo);padding:9px 13px;position:relative}.zmiana thead tr{padding:0 13px}
+.zmiana tr>*{background:none!important;padding:0!important;border-radius:0!important;min-width:0}
+.zmiana tbody th{font-weight:400}
+.zmiana td:last-child{position:relative}
+.zmiana tbody td:last-child::before{content:"→";content:"→"/"";position:absolute;left:-25px;color:var(--cichy);font-weight:700}
+.z-podpisem tr>th:first-child{grid-column:1/-1;font-weight:600;font-size:.875rem;color:var(--cichy)}
+.z-podpisem thead th:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.czasowniki{padding:0 0 14px}.czasowniki table{table-layout:fixed}.czasowniki th:first-child{width:42%}
+.czasowniki td,.czasowniki th{overflow-wrap:anywhere}.czasowniki td{font-weight:600}
+.czasowniki small{display:block;color:var(--cichy);font-weight:400;font-size:.875rem}
+.dzial-gora p>a{color:var(--na-grafit);display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:860px){.tabele:not(.jedna){grid-template-columns:1fr 1fr}.tabela-karta header{padding:18px 26px 16px}.tabela{padding:14px 18px 16px}.tabela-karta>a{padding:4px 26px 22px}.czasowniki{padding:0 0 14px}}
+@media(min-width:860px){.tabele.kolumny{display:block;columns:2;column-gap:16px}.kolumny .tabela-karta{break-inside:avoid;margin-bottom:16px}}
+
+/* Paski postępu na starcie */
+.start-paski{display:grid;gap:10px;margin-top:18px}
+.start-postep{display:grid;gap:9px;padding:13px 16px 12px;border-radius:18px;background:var(--grafit2);color:var(--na-grafit);text-decoration:none;border:2px solid transparent}
+.start-postep:hover{border-color:var(--kwiat)}
+.start-postep strong{font:600 1.125rem/1.2 var(--naglowki)}
+.start-postep .postep{display:block;height:12px}
+.start-postep small{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.9375rem}
+.start-podpis::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--kwiat)}
+.start-podpis.utrwalone::before{background:var(--lisc)}
+@media(min-width:860px){.start-paski{grid-template-columns:1fr 1fr;gap:14px}}
+.koniec-zestawu>.sekcja{width:100%;justify-self:stretch}
+
+/* Czytanie jak na maturze */
+.arkusz{display:grid;gap:26px}.arkusz .tekst{background:var(--karta);border-radius:26px;padding:22px 18px;font-size:1.125rem;line-height:1.7;max-width:none}
+.czesc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}.czesc>b,.zdania-do-luk b,.pytania-arkusza .nr{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--r-posilkowy);color:var(--ciemny);font:700 1rem/1 var(--naglowki);flex:none}
+.arkusz-zadania{display:grid;gap:18px;align-content:start;min-width:0}
+.luka-w-tekscie{display:inline;border:0;border-radius:8px;background:var(--r-sygnal);color:var(--ciemny);padding:2px 10px;font:inherit;text-align:left;cursor:pointer}
+.luka-w-tekscie b{font-family:var(--naglowki)}.luka-w-tekscie:not(.pelna){min-width:84px;padding-right:56px}
+.zdania-do-luk{list-style:none;padding:18px;margin:0;display:grid;gap:14px;background:var(--karta);border-radius:22px}.zdania-do-luk li{display:flex;gap:12px}.zdania-do-luk b{background:var(--r-sygnal)}
+.pytania-arkusza{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.pytania-arkusza>li{background:var(--karta);border-radius:22px;padding:18px;display:grid;gap:14px}
+.pyt-gora{display:flex;gap:12px;align-items:flex-start}.pyt-gora p{padding-top:3px;font-weight:600;min-width:0;flex:1}
+.z-luka .pole{display:block;width:100%;margin:8px 0;border:1px solid var(--ramka);font-weight:400}
+.litery{display:flex;gap:8px;flex-wrap:wrap}.litery label,.opcje-arkusza label{position:relative;display:block}
+.litery input,.opcje-arkusza input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.litery span{display:grid;place-items:center;width:52px;height:48px;border-radius:14px;background:var(--tlo);border:2px solid transparent;font:700 1.125rem/1 var(--naglowki)}
+.opcje-arkusza{display:grid;gap:8px}.opcje-arkusza label>span{display:flex;gap:12px;padding:12px 14px;min-height:50px;border-radius:14px;background:var(--tlo);border:2px solid transparent}
+.litery input:hover+span,.opcje-arkusza input:hover+span{border-color:var(--kwiat)}
+.litery input:checked+span,.opcje-arkusza input:checked+span{background:var(--grafit);color:var(--na-grafit);border-color:var(--ramka)}
+.litery input:focus-visible+span,.opcje-arkusza input:focus-visible+span{outline:3px solid var(--kwiat-ciemny);outline-offset:2px}
+.litery .trafna input+span,.opcje-arkusza .trafna input+span{background:var(--dobrze-tlo);border-color:var(--dobrze);color:var(--tekst)}
+.litery .chybiona input+span,.opcje-arkusza .chybiona input+span{background:var(--zle-tlo);border-color:var(--zle);color:var(--tekst)}
+.litery .chybiona span,.opcje-arkusza .chybiona>span{text-decoration:line-through}
+.litery input:disabled,.opcje-arkusza input:disabled{cursor:default}
+.streszczenie{background:var(--karta);border-radius:22px;padding:20px 18px;line-height:1.9;font-size:1.125rem}
+.w-luce{display:flex;align-items:center;gap:8px;margin:6px 0}.w-luce b{font:700 1.125rem/1 var(--naglowki);color:var(--kwiat-ciemny)}.w-luce .pole{flex:1;min-width:0;border:1px solid var(--ramka)}
+.dowod.teraz-ten{outline:3px solid var(--kwiat-ciemny);outline-offset:2px}
+.zestaw-czytania summary strong{display:block;font:600 1.1875rem/1.3 var(--naglowki)}.zestaw-czytania summary small{color:var(--cichy);font-size:.9375rem}.zestaw-czytania summary{min-height:68px}.zestaw-czytania .wiersze{margin-bottom:12px}
+@media(min-width:1000px){.arkusz{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}.arkusz .tekst{padding:30px 34px;position:sticky;top:76px;max-height:calc(100vh - 100px);overflow-y:auto}.arkusz-ekran{max-width:1240px}}
+.pytania-arkusza [data-odzew]:empty,.arkusz-zadania>[data-odzew]:empty{display:none}.streszczenie{display:block}
+
+/* Słuchanie */
+.arkusz-tekst{display:grid;gap:18px;min-width:0;align-content:start}[data-nagrania]{display:grid;gap:12px}
+.nagranie{display:flex;gap:16px;align-items:center;background:var(--karta);border-radius:22px;padding:16px 18px}.nagranie>div{flex:1;display:grid;gap:7px;min-width:0}
+.nagranie strong{font:600 1.1875rem/1.2 var(--naglowki)}.nagranie small{color:var(--cichy);font-size:.9375rem}.nagranie .postep{background:var(--linia)}.nagranie .postep i{background:var(--kwiat-ciemny)}
+.graj{width:60px;height:60px;flex:none;border:0;border-radius:50%;background:var(--kwiat);color:var(--ciemny);display:grid;place-items:center;cursor:pointer}.graj svg{width:28px;height:28px;fill:currentColor}.graj:hover{background:#eda3b6}.graj:disabled{opacity:.45;cursor:default}
+.ostrzezenie ul{margin:8px 0;padding-left:20px}
+.zapis{display:grid;gap:14px}.zapis+.zapis{margin-top:26px}.zapis h3{font-size:1.1875rem}.wypowiedz b{color:var(--kwiat-ciemny)}.wypowiedz span[lang=pl]{display:flex;gap:18px}.wypowiedz .tekstowy{font-size:.9375rem;min-height:36px}
+.naglowek-tekstu{background:none!important;padding:8px 0 0!important}.streszczenie h3{font-size:1.1875rem;margin:10px 0 4px}.streszczenie h3:first-child{margin-top:0}
+@media(min-width:1000px){.arkusz-tekst{position:sticky;top:76px}.arkusz .tekst{position:static}.ze-sluchu .arkusz-tekst{max-height:calc(100vh - 100px);overflow-y:auto}.ze-sluchu .tekst{max-height:none;overflow:visible}}
+
+/* Środki językowe */
+.arkusz.bez-tekstu{grid-template-columns:minmax(0,1fr);max-width:820px}.arkusz-tekst[hidden]{display:none}
+.ramka-slow{list-style:none;margin:0;padding:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;border:2px dashed var(--ramka);border-radius:20px}.ramka-slow li{background:var(--r-sygnal);color:var(--ciemny);border-radius:11px;padding:6px 14px;font:600 1.125rem/1.3 var(--naglowki)}
+.streszczenie p+p{margin-top:.8em}
+.luka-w-tekscie.slowna:not(.pelna){min-width:64px;padding-right:36px}
+.zdania-zadania{flex:1;min-width:0;display:grid;gap:12px;font-size:1.125rem}.zdania-zadania ul{margin:0;padding-left:20px;display:grid;gap:8px}.pyt-gora .zdania-zadania p{font-weight:400}.zdania-zadania .pole{border:1px solid var(--ramka)}
+.klucz{display:inline-block;background:var(--r-posilkowy);color:var(--ciemny);border-radius:8px;padding:0 10px;font-family:var(--naglowki)}
+.naglowek-tekstu p{color:var(--cichy)}
+@media(min-width:520px){.opcje-arkusza.krotkie{grid-template-columns:1fr 1fr}}
+
+
+/* zeszyt błędów */
+.pastylki{display:flex;flex-wrap:wrap;gap:8px}
+.pastylki a{min-height:44px;display:inline-flex;align-items:center;padding:4px 16px;border-radius:99px;background:var(--karta);border:1px solid var(--ramka);color:inherit;text-decoration:none}
+.pastylki a:hover{border-color:var(--kwiat-ciemny)}
+.pastylki a[aria-current]{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny);font-weight:600}
+.karty-bledow{display:grid;gap:14px;align-items:start}
+.karta-bledu{background:var(--karta);border-radius:22px;padding:18px;display:grid;gap:12px;min-width:0}
+.karta-bledu>p>small{display:block;color:var(--cichy);font-size:.875rem}
+.karta-bledu .zdanie-bledu{font:600 1.1875rem/1.4 var(--naglowki)}
+.karta-bledu .cichy{font-size:.9375rem}
+.wiecej summary{min-height:44px;display:inline-flex;align-items:center;padding:0;color:var(--cichy);font-weight:400;text-decoration:underline;text-underline-offset:4px;list-style:none}
+.wiecej summary::-webkit-details-marker{display:none}
+.wiecej>div{display:grid;gap:12px;padding-top:8px}.wiecej .pole{border:1px solid var(--ramka)}
+.karta-bledu-dol{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:flex-start}.karta-bledu-dol .wiecej[open]{flex-basis:100%}
+@media(min-width:860px){.karty-bledow{grid-template-columns:1fr 1fr}}
+
+/* wybór działu w quizie i „Moje słówka” */
+.rozwijane .kafelki{padding:4px 0 18px;margin:0 -8px}.rozwijane .kafelek>span{padding:12px}.rozwijane .kafelek strong{font-size:1rem}.rozwijane .kafelek>span{background:var(--tlo)}.rozwijane .kafelek input:checked+span{background:var(--kwiat)}
+.rozwijane h3{padding:10px 0}.rozwijane form{padding:4px 0 20px;max-width:none}
+.karta-sesji .formularz,.rozwijane .formularz{max-width:640px}.rozwijane .pole{border:1px solid var(--ramka)}
+.formularz .start-sesji{justify-self:start}
+.razem{white-space:nowrap}
+.formularz small[role=alert]{color:var(--zle);font-weight:600}
+@media(max-width:400px){.tabela{padding:12px 6px 14px}.tabela th,.tabela td{padding:9px 4px}.tabela table{font-size:.9375rem}}
+@media(max-width:359px){[data-tekst=najwiekszy] .kafelki,[data-tekst=najwiekszy] .start .kafelki{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:860px){html{scroll-padding:130px 0 32px}}
+
+/* Pisanie */
+.budowa{margin:0;padding-left:22px;display:grid;gap:7px}.budowa ::marker{color:var(--kwiat-ciemny);font-weight:700}
+.temat-pracy{gap:8px}.temat-do-wyboru{display:grid;gap:14px;align-content:space-between}.temat-do-wyboru .guzik{justify-self:start}
+.formy-pisania{list-style:none;padding:0;margin:0}.formy-pisania .kafelek:hover>span{border-color:var(--kwiat)}
+.plan-pracy{padding:6px 0 10px;max-width:none}#praca{min-height:360px}
+.wskazowki{list-style:none;padding:0;margin:0;display:grid;gap:8px}.wskazowki li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start}
+.wskazowki li>span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--r-sygnal);color:var(--ciemny);font-weight:700}.wskazowki .dobra>span{background:var(--r-czasownik)}
+.praca{background:var(--karta);border-radius:26px;padding:24px 18px;display:grid;gap:22px;min-width:0}
+.tytul-pracy{font-size:1.625rem;text-align:center}.tekst-pracy{font-size:1.125rem;line-height:1.7}
+.akapit-pracy{display:grid;gap:12px}.akapit-pracy aside{background:var(--tlo);border-radius:16px;padding:12px 16px;font-size:1rem}.akapit-pracy aside strong{color:var(--kwiat-ciemny)}
+.zwrot-pracy{background:var(--r-sygnal);color:var(--ciemny);border-radius:5px;padding:1px 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.oceny-obok,.poprawki{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.oceny-obok li{background:var(--karta);border-radius:18px;padding:14px 16px;display:grid;gap:8px;border:2px solid var(--kwiat)}.oceny-obok .zgodne{border-color:var(--lisc)}
+.punkty-pary{font-weight:600}.punkty-pary small{display:block;font-weight:400;color:var(--cichy)}
+.poprawki li{display:grid;gap:3px;padding:10px 0;border-bottom:1px solid var(--linia)}.poprawki del{color:var(--zle)}
+.ze-zdan .kafle button,.ze-zdan .ulozone button{font-family:inherit;font-size:1.0625rem;line-height:1.4;font-weight:400;text-align:left;padding:10px 14px;width:100%}
+@media(min-width:860px){.formy-pisania{grid-template-columns:repeat(4,minmax(0,1fr))}.praca{padding:34px 38px}.akapit-pracy{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}.oceny-obok li{grid-template-columns:minmax(0,1fr) 210px;gap:20px}}
+
+/* Próbna matura */
+.arkusze-matury{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.arkusz-matury{display:grid;gap:6px;justify-items:start;background:var(--karta);border-radius:26px;padding:22px 20px;color:inherit;text-decoration:none;border:2px solid transparent;height:100%}.arkusz-matury:hover{border-color:var(--kwiat)}
+.arkusz-matury strong{font:600 1.5rem/1.2 var(--naglowki)}.arkusz-matury small{color:var(--cichy);font-size:1rem}.arkusz-matury .guzik{margin-top:10px;align-self:end}
+.matura-pasek{position:sticky;top:60px;z-index:3;background:var(--tlo);padding:8px 0 10px;display:grid;gap:8px;border-bottom:1px solid var(--linia)}
+.zegar{display:flex;justify-content:space-between;align-items:center;gap:12px}.zegar b{font:600 1.375rem/1 var(--naglowki);font-variant-numeric:tabular-nums}
+.matura-czesci{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.matura-czesci button{min-height:52px;border:1px solid var(--linia);border-radius:14px;background:var(--karta);padding:4px 2px;font-weight:600;font-size:.9375rem;line-height:1.25}
+.matura-czesci small{display:block;font-weight:400;font-size:.8125rem;color:var(--cichy)}
+.matura-czesci [aria-pressed=true]{background:var(--kwiat);border-color:var(--kwiat);color:var(--ciemny)}.matura-czesci [aria-pressed=true] small{color:var(--ciemny)}
+.czesc-matury{display:grid;gap:52px;min-width:0}.czesc-matury>div{min-width:0}.zadanie-matury{display:grid;gap:8px;margin-bottom:18px}.zadanie-matury .formularz{margin-top:14px}.zadanie-matury>h3{margin-top:12px;font-size:1.25rem}
+.razem{font-weight:400;color:var(--cichy);white-space:nowrap}
+.tematy-matury{display:grid;gap:10px;margin-top:8px}.tematy-matury label{position:relative;display:grid}.tematy-matury input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tematy-matury span{display:grid;gap:6px;align-content:start;background:var(--karta);border:2px solid var(--linia);border-radius:20px;padding:16px 18px}.tematy-matury b{color:var(--kwiat-ciemny)}
+.tematy-matury input:checked+span{border-color:var(--kwiat-ciemny)}.tematy-matury input:checked+span b::after{content:" ✓ wybrany"}.tematy-matury input:focus-visible+span{outline:3px solid var(--kwiat-ciemny);outline-offset:3px}
+.wynik-matury{list-style:none;padding:0;margin:0;display:grid;gap:10px}.wynik-matury li{display:grid;grid-template-columns:5.6rem minmax(0,1fr) 5.2rem;gap:12px;align-items:center}.wynik-matury b{text-align:right;font-variant-numeric:tabular-nums}
+.czesc-matury .rozwijane .praca{padding-inline:0}
+@media(min-width:860px){.arkusze-matury,.tematy-matury{grid-template-columns:1fr 1fr}.matura-pasek{grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}.matura-czesci{gap:8px}}
+@media(min-width:1000px){.matura .arkusz-tekst{top:150px}.matura .arkusz .tekst,.matura .ze-sluchu .arkusz-tekst{max-height:calc(100vh - 175px);overflow-y:auto}.matura .ze-sluchu .tekst{max-height:none}}
+.matura>[data-wynik]:empty,.matura>[data-pytanie]:empty{display:none}

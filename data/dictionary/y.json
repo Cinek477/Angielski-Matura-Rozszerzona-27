@@ -1,0 +1,10 @@
+[
+  {"form":"yacht","base":"yacht","pl":"jacht","pos":"word"},
+  {"form":"yesterday","base":"yesterday","pl":"wczoraj","pos":"adverb"},
+  {"form":"yoghurt","base":"yoghurt","pl":"jogurt","pos":"noun"},
+  {"form":"youngsters","base":"youngster","pl":"młodzi ludzie, dzieciaki","pos":"word"},
+  {"form":"youth hostel","base":"youth hostel","pl":"schronisko młodzieżowe","pos":"phrasal"},
+  {"form":"yummy","base":"yummy","pl":"pyszny (potocznie, dziecinnie)","pos":"word"},
+  {"form":"yard","base":"yard","pl":"podwórko","pos":"noun"},
+  {"form":"yet","base":"yet","pl":"jeszcze; już (w pytaniach)","pos":"adverb"}
+]

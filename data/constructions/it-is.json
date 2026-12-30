@@ -1,0 +1,394 @@
+{
+  "id": "it-is",
+  "section": "2.24",
+  "title": "It is…",
+  "why": "Pogoda, czas, odległość i opinie. Po polsku często nie ma tu podmiotu, a po angielsku musi być „it”.",
+  "pattern": "it is + pogoda / godzina / odległość. it is + przymiotnik + (for / of sb) + to. it’s no use + -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Pogoda, czas, odległość",
+        "scene": "upal35",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "35 degrees today.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dziś jest 35 stopni.",
+        "caption": "Po polsku „jest gorąco”, po angielsku zawsze „it is hot”."
+      },
+      {
+        "title": "Miło z twojej strony",
+        "scene": "niesieWalizke",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "kind",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "of him",
+            "role": "trigger"
+          },
+          {
+            "id": "v2",
+            "text": "to help",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "her.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Miło z jego strony, że jej pomógł.",
+        "caption": "Oceniasz osobę: kind, nice, rude, silly + of."
+      },
+      {
+        "title": "Nie ma co",
+        "scene": "nieOdbierze",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It’s no use",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "calling",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Nie ma co do niego dzwonić.",
+        "caption": "It’s no use i it’s no good + -ing."
+      }
+    ]
+  },
+  "extra": {
+    "title": "For czy of?",
+    "steps": [
+      {
+        "title": "For: dla kogo",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "important",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "for us",
+            "role": "trigger"
+          },
+          {
+            "id": "v2",
+            "text": "to be",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "on time.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ważne, żebyśmy byli na czas.",
+        "caption": "Oceniasz sytuację: easy, hard, important."
+      },
+      {
+        "title": "Of: z czyjej strony",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "silly",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "of me",
+            "role": "trigger"
+          },
+          {
+            "id": "v2",
+            "text": "to forget.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Głupio zrobiłam, że zapomniałam.",
+        "caption": "Oceniasz człowieka: kind, silly, rude, clever."
+      },
+      {
+        "title": "It is … that",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "It",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a pity",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "that",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "you can’t come.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Szkoda, że nie możesz przyjść.",
+        "caption": "Po „that” stoi całe zdanie."
+      },
+      {
+        "title": "Pułapka: brak it",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Is",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "very cold today.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Zdanie musi mieć podmiot: It is very cold today."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Kiedy „it”?",
+      "items": [
+        {
+          "label": "Bez tłumaczenia na polski",
+          "words": [
+            {
+              "en": "It’s five o’clock.",
+              "pl": "Jest piąta."
+            },
+            {
+              "en": "It’s raining.",
+              "pl": "Pada."
+            },
+            {
+              "en": "It’s Monday.",
+              "pl": "Jest poniedziałek."
+            },
+            {
+              "en": "It’s 10 km to the sea.",
+              "pl": "Do morza jest 10 km."
+            },
+            {
+              "en": "It’s getting dark.",
+              "pl": "Robi się ciemno."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wyrażenia z „it”",
+      "items": [
+        {
+          "label": "+ to",
+          "words": [
+            {
+              "en": "It’s time to go.",
+              "pl": "Czas iść."
+            },
+            {
+              "en": "It’s nice to see you.",
+              "pl": "Miło cię widzieć."
+            }
+          ]
+        },
+        {
+          "label": "+ -ing",
+          "words": [
+            {
+              "en": "It’s no use crying.",
+              "pl": "Nie ma co płakać."
+            },
+            {
+              "en": "It’s no good complaining.",
+              "pl": "Narzekanie nic nie da."
+            },
+            {
+              "en": "It’s worth trying.",
+              "pl": "Warto spróbować."
+            }
+          ]
+        },
+        {
+          "label": "+ that",
+          "words": [
+            {
+              "en": "It’s a pity that…",
+              "pl": "Szkoda, że…"
+            },
+            {
+              "en": "It’s probable that…",
+              "pl": "To prawdopodobne, że…"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "It’s nice to meet you.",
+          "pl": "Miło cię poznać.",
+          "example": "Hi, I’m Ola. It’s nice to meet you."
+        },
+        {
+          "en": "It’s up to you.",
+          "pl": "To zależy od ciebie.",
+          "example": "Pizza or pasta? It’s up to you."
+        },
+        {
+          "en": "It’s a pity that…",
+          "pl": "Szkoda, że…",
+          "example": "It’s a pity that you can’t stay."
+        },
+        {
+          "en": "It’s not worth it.",
+          "pl": "Nie warto.",
+          "example": "Don’t argue with him. It’s not worth it."
+        },
+        {
+          "en": "It’s no use crying.",
+          "pl": "Nie ma co płakać.",
+          "example": "It’s broken. It’s no use crying."
+        },
+        {
+          "en": "It’s your turn.",
+          "pl": "Twoja kolej.",
+          "example": "I’ve finished. It’s your turn."
+        },
+        {
+          "en": "It takes an hour.",
+          "pl": "To zajmuje godzinę.",
+          "example": "How far is it? It takes an hour by bus."
+        }
+      ]
+    },
+    {
+      "label": "W liście i rozprawce",
+      "items": [
+        {
+          "en": "It is important to…",
+          "pl": "Ważne jest, aby…",
+          "example": "It is important to eat breakfast."
+        },
+        {
+          "en": "It is a good idea to…",
+          "pl": "Dobrym pomysłem jest…",
+          "example": "It is a good idea to book early."
+        },
+        {
+          "en": "It is worth remembering that…",
+          "pl": "Warto pamiętać, że…",
+          "example": "It is worth remembering that sleep is important."
+        },
+        {
+          "en": "It is said that…",
+          "pl": "Mówi się, że…",
+          "example": "It is said that money can’t buy happiness."
+        },
+        {
+          "en": "It was kind of you to…",
+          "pl": "To miłe z twojej strony, że…",
+          "example": "It was kind of you to invite me."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "It’s hard to say.",
+      "pl": "Trudno powiedzieć."
+    },
+    {
+      "en": "It was great that you came.",
+      "pl": "Super, że przyszłaś."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Is cold today.",
+      "right": "It’s cold today.",
+      "why": "Po angielsku musi być podmiot „it”."
+    },
+    {
+      "wrong": "It was nice for you to help me.",
+      "right": "It was nice of you to help me.",
+      "why": "Oceniasz osobę, więc of."
+    }
+  ]
+}

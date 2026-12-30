@@ -1,0 +1,387 @@
+{
+  "id": "relative-prepositions",
+  "section": "2.21",
+  "title": "To whom, all of which",
+  "why": "Gdzie postawić przyimek (to, with, for) i jak powiedzieć „z których wszyscy”.",
+  "pattern": "potocznie: who … to. formalnie: to whom, to which. ilość: all / both / none + of whom / of which",
+  "advanced": true,
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Potocznie: na końcu",
+        "scene": "rozmawiaZ",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The boy",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is talking",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "to",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "is Ben.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Chłopak, z którym rozmawia, to Ben.",
+        "caption": "Przyimek idzie na koniec, a „who” może zniknąć."
+      },
+      {
+        "title": "Formalnie: na początku",
+        "scene": "listFormalny",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "To whom",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "it",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "may concern",
+            "role": "verb"
+          }
+        ],
+        "pl": "Do wszystkich zainteresowanych",
+        "caption": "Po przyimku o ludziach tylko „whom”, o rzeczach tylko „which”."
+      },
+      {
+        "title": "Z których wszyscy",
+        "scene": "trzechKuzynow",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She has three cousins,",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "all of whom",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "boys.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ma trzech kuzynów i wszyscy to chłopcy.",
+        "caption": "O rzeczach: all of which, both of which, none of which."
+      }
+    ]
+  },
+  "extra": {
+    "title": "To samo na dwa sposoby",
+    "steps": [
+      {
+        "title": "Potocznie",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The house",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "live",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "in",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "is old.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dom, w którym mieszkamy, jest stary.",
+        "caption": "Tak mówisz na co dzień."
+      },
+      {
+        "title": "Formalnie",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The house",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "in which",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "live",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "is old.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dom, w którym mieszkamy, jest stary.",
+        "caption": "Zamiast „in which” może być „where”."
+      },
+      {
+        "title": "Pułapka: dwa razy",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The house",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "where",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "we",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "live",
+            "role": "verb"
+          },
+          {
+            "id": "t2",
+            "text": "in",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "r2",
+            "text": "is old.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "„Where” znaczy już „w którym”, więc bez „in”."
+      },
+      {
+        "title": "Pułapka: that",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The man",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "to that",
+            "role": "trigger",
+            "wrong": true
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "spoke",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "was rude.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po przyimku nie ma „that” ani „who”. Poprawnie: to whom."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Ilość + of",
+      "items": [
+        {
+          "label": "O ludziach",
+          "words": [
+            {
+              "en": "all of whom",
+              "pl": "z których wszyscy"
+            },
+            {
+              "en": "some of whom",
+              "pl": "z których niektórzy"
+            },
+            {
+              "en": "both of whom",
+              "pl": "z których oboje"
+            },
+            {
+              "en": "none of whom",
+              "pl": "z których nikt"
+            }
+          ]
+        },
+        {
+          "label": "O rzeczach",
+          "words": [
+            {
+              "en": "all of which",
+              "pl": "z których wszystkie"
+            },
+            {
+              "en": "many of which",
+              "pl": "z których wiele"
+            },
+            {
+              "en": "both of which",
+              "pl": "z których oba"
+            },
+            {
+              "en": "neither of which",
+              "pl": "z których żaden (z dwóch)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Zamiast przyimka",
+      "items": [
+        {
+          "label": "Miejsce i czas",
+          "words": [
+            {
+              "en": "in which → where",
+              "pl": "w którym"
+            },
+            {
+              "en": "on which → when",
+              "pl": "kiedy"
+            },
+            {
+              "en": "during which → when",
+              "pl": "podczas którego"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Potocznie",
+      "items": [
+        {
+          "en": "someone to talk to",
+          "pl": "ktoś, z kim można pogadać",
+          "example": "I need someone to talk to."
+        },
+        {
+          "en": "the person I was with",
+          "pl": "osoba, z którą byłam",
+          "example": "The person I was with is my cousin."
+        },
+        {
+          "en": "the thing I’m looking for",
+          "pl": "rzecz, której szukam",
+          "example": "This isn’t the thing I’m looking for."
+        },
+        {
+          "en": "It’s something I’m proud of.",
+          "pl": "To coś, z czego jestem dumna.",
+          "example": "I passed! It’s something I’m proud of."
+        }
+      ]
+    },
+    {
+      "label": "Formalnie, w liście i rozprawce",
+      "items": [
+        {
+          "en": "To whom it may concern",
+          "pl": "Do wszystkich zainteresowanych",
+          "example": "I started the letter with “To whom it may concern”."
+        },
+        {
+          "en": "the way in which…",
+          "pl": "sposób, w jaki…",
+          "example": "I don’t like the way in which he speaks to us."
+        },
+        {
+          "en": "the reason for which…",
+          "pl": "powód, dla którego…",
+          "example": "The reason for which I am writing is a delayed order."
+        },
+        {
+          "en": "…, most of whom…",
+          "pl": "…, z których większość…",
+          "example": "We asked fifty students, most of whom agreed."
+        },
+        {
+          "en": "…, some of which…",
+          "pl": "…, z których niektóre…",
+          "example": "There are many ideas, some of which are very good."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Who’s the girl you were with?",
+      "pl": "Kim jest dziewczyna, z którą byłaś?"
+    },
+    {
+      "en": "I bought two books, neither of which was good.",
+      "pl": "Kupiłam dwie książki, z których żadna nie była dobra."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The man to who I spoke was rude.",
+      "right": "The man to whom I spoke was rude.",
+      "why": "Po przyimku: whom."
+    },
+    {
+      "wrong": "He has two sons, both of them are tall.",
+      "right": "He has two sons, both of whom are tall.",
+      "why": "Po przecinku łączysz zdania przez „of whom”."
+    }
+  ]
+}

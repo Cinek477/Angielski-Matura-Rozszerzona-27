@@ -1,0 +1,402 @@
+{
+  "id": "modal-deduction-present",
+  "section": "2.6",
+  "title": "Przypuszczenia o teraźniejszości",
+  "why": "Nie wiesz na pewno, ale zgadujesz. Czasownik modalny mówi, jak bardzo jesteś pewna.",
+  "pattern": "must / can’t / may / might / could + czasownik. Teraz w trakcie: + be + -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Na pewno tak",
+        "scene": "swiatlo",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The lights are on.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "at home.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Świeci się światło. Na pewno są w domu.",
+        "caption": "Masz mocny powód, więc prawie pewność."
+      },
+      {
+        "title": "Na pewno nie",
+        "scene": "cien",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Tom. He’s in Spain.",
+            "role": "rest"
+          }
+        ],
+        "pl": "To nie może być Tom. Jest w Hiszpanii.",
+        "caption": "Przeciwieństwo „must” to „can’t”, a nie „mustn’t”."
+      },
+      {
+        "title": "Być może",
+        "scene": "prezent",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "might",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a book.",
+            "role": "rest"
+          }
+        ],
+        "pl": "To może być książka.",
+        "caption": "Nie masz pewności. Tak samo „may” i „could”."
+      },
+      {
+        "title": "Być może właśnie teraz",
+        "scene": "spiOna",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "might be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "sleeping.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Może akurat śpi.",
+        "caption": "Zgadujesz, co dzieje się w tej chwili: be + -ing."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Uwaga na przeczenia",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "mustn’t",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Kate.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "„Mustn’t” to zakaz. Do przypuszczeń się nie nadaje."
+      },
+      {
+        "title": "Na pewno nie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "can’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Kate.",
+            "role": "rest"
+          }
+        ],
+        "pl": "To nie może być Kate.",
+        "caption": "Jesteś pewna, że nie."
+      },
+      {
+        "title": "Może nie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "might not",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "know.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Może nie wiedzieć.",
+        "caption": "Nie jesteś pewna: might not albo may not."
+      },
+      {
+        "title": "Teraz, na pewno",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "must be",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "having",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "lunch.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Na pewno jedzą teraz obiad.",
+        "caption": "Pewność co do trwającej czynności: must be + -ing."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Jak bardzo jesteś pewna?",
+      "items": [
+        {
+          "label": "Tak",
+          "words": [
+            {
+              "en": "must",
+              "pl": "na pewno tak"
+            }
+          ]
+        },
+        {
+          "label": "Nie wiadomo",
+          "words": [
+            {
+              "en": "may",
+              "pl": "być może"
+            },
+            {
+              "en": "might",
+              "pl": "być może"
+            },
+            {
+              "en": "could",
+              "pl": "być może"
+            },
+            {
+              "en": "may not",
+              "pl": "być może nie"
+            },
+            {
+              "en": "might not",
+              "pl": "być może nie"
+            }
+          ]
+        },
+        {
+          "label": "Nie",
+          "words": [
+            {
+              "en": "can’t",
+              "pl": "na pewno nie"
+            },
+            {
+              "en": "couldn’t",
+              "pl": "na pewno nie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "To samo innymi słowami",
+      "items": [
+        {
+          "label": "Przydatne w parafrazach",
+          "words": [
+            {
+              "en": "I’m sure that…",
+              "pl": "jestem pewna, że → must"
+            },
+            {
+              "en": "I’m sure … not…",
+              "pl": "jestem pewna, że nie → can’t"
+            },
+            {
+              "en": "perhaps",
+              "pl": "może → might"
+            },
+            {
+              "en": "it’s possible that",
+              "pl": "możliwe, że → may"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "You must be tired.",
+          "pl": "Na pewno jesteś zmęczona.",
+          "example": "You’ve worked all day. You must be tired."
+        },
+        {
+          "en": "It can’t be true!",
+          "pl": "To nie może być prawda!",
+          "example": "He won a million pounds? It can’t be true!"
+        },
+        {
+          "en": "You can’t be serious!",
+          "pl": "Chyba nie mówisz poważnie!",
+          "example": "You’re leaving school? You can’t be serious!"
+        },
+        {
+          "en": "There must be some mistake.",
+          "pl": "To musi być jakaś pomyłka.",
+          "example": "I didn’t order this. There must be some mistake."
+        },
+        {
+          "en": "You might be right.",
+          "pl": "Możesz mieć rację.",
+          "example": "I’m not sure, but you might be right."
+        },
+        {
+          "en": "It could be worse.",
+          "pl": "Mogłoby być gorzej.",
+          "example": "How are you? It could be worse."
+        }
+      ]
+    },
+    {
+      "label": "Opis ilustracji na ustnej",
+      "items": [
+        {
+          "en": "They must be…",
+          "pl": "Na pewno są…",
+          "example": "They must be tourists because they have cameras."
+        },
+        {
+          "en": "He might be waiting for…",
+          "pl": "Może czeka na…",
+          "example": "He might be waiting for a friend."
+        },
+        {
+          "en": "It can’t be summer because…",
+          "pl": "To nie może być lato, bo…",
+          "example": "It can’t be summer because they’re wearing coats."
+        },
+        {
+          "en": "She looks happy, so she must…",
+          "pl": "Wygląda na szczęśliwą, więc na pewno…",
+          "example": "She looks happy, so she must have good news."
+        },
+        {
+          "en": "The photo may have been taken in…",
+          "pl": "Zdjęcie mogło być zrobione w…",
+          "example": "The photo may have been taken in the mountains."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He may be ill.",
+      "pl": "Może jest chory."
+    },
+    {
+      "en": "That can’t be the right answer.",
+      "pl": "To nie może być dobra odpowiedź."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It mustn’t be Tom.",
+      "right": "It can’t be Tom.",
+      "why": "„Na pewno nie” to „can’t”. „Mustn’t” to zakaz."
+    },
+    {
+      "wrong": "She must to be hungry.",
+      "right": "She must be hungry.",
+      "why": "Po „must” nie ma „to”."
+    }
+  ]
+}

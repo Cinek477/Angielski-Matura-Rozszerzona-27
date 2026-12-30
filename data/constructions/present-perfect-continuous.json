@@ -1,0 +1,498 @@
+{
+  "id": "present-perfect-continuous",
+  "section": "2.2",
+  "title": "Present Perfect Continuous",
+  "why": "Jak długo coś trwa aż do teraz albo co przed chwilą trwało i zostawiło ślad.",
+  "pattern": "have / has + been + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Jak długo to trwa",
+        "scene": "przystanek",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "waiting",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "for two hours.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Czeka od dwóch godzin.",
+        "caption": "Zaczęła dwie godziny temu i nadal czeka."
+      },
+      {
+        "title": "Skąd to widać",
+        "scene": "deszcz",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "He’s wet.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "walking",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "in the rain.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest mokry. Szedł w deszczu.",
+        "caption": "Czynność trwała do przed chwilą i tłumaczy to, co widzisz teraz."
+      },
+      {
+        "title": "Ostatnio w kółko",
+        "scene": "silownia",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "going",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to the gym",
+            "role": "rest"
+          },
+          {
+            "id": "r2",
+            "text": "a lot",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "lately.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Ostatnio często chodzi na siłownię.",
+        "caption": "Powtarza się od pewnego czasu. Częste słowa: lately, recently."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "has",
+          "role": "auxiliary"
+        },
+        {
+          "id": "a2",
+          "text": "been",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "hasn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "a2",
+          "text": "been",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Has",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "a2",
+          "text": "been",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "waiting?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "Trzy części: have lub has, zawsze „been” i czasownik z -ing.",
+  "extra": {
+    "title": "Dzieje się teraz czy od jak dawna?",
+    "steps": [
+      {
+        "title": "Teraz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "painting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the kitchen.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Malujemy kuchnię.",
+        "caption": "Mówisz tylko, co się dzieje: Present Continuous."
+      },
+      {
+        "title": "Od jak dawna",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "a2",
+            "text": "been",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "painting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the kitchen",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "since Monday.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Malujemy kuchnię od poniedziałku.",
+        "caption": "Mówisz też, od kiedy. Po polsku czas się nie zmienia, po angielsku tak."
+      },
+      {
+        "title": "Stan teraz",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Kate.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Znam Kate.",
+        "caption": "Czasownik statyczny, sam fakt: Present Simple."
+      },
+      {
+        "title": "Stan od dawna",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Kate",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Znam Kate od lat.",
+        "caption": "„Know” nie lubi -ing, więc zostaje Present Perfect Simple."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Jak długo",
+          "words": [
+            {
+              "en": "for hours",
+              "pl": "od wielu godzin"
+            },
+            {
+              "en": "all day",
+              "pl": "cały dzień"
+            },
+            {
+              "en": "all morning",
+              "pl": "cały ranek"
+            },
+            {
+              "en": "since this morning",
+              "pl": "od rana"
+            },
+            {
+              "en": "How long…?",
+              "pl": "Od jak dawna…?"
+            }
+          ]
+        },
+        {
+          "label": "Ostatnio",
+          "words": [
+            {
+              "en": "lately",
+              "pl": "ostatnio"
+            },
+            {
+              "en": "recently",
+              "pl": "ostatnio"
+            },
+            {
+              "en": "these last few days",
+              "pl": "przez ostatnie parę dni"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tych czasowników nie używaj z -ing",
+      "items": [
+        {
+          "label": "Statyczne",
+          "words": [
+            {
+              "en": "know",
+              "pl": "znać, wiedzieć"
+            },
+            {
+              "en": "have",
+              "pl": "mieć"
+            },
+            {
+              "en": "be",
+              "pl": "być"
+            },
+            {
+              "en": "like",
+              "pl": "lubić"
+            },
+            {
+              "en": "want",
+              "pl": "chcieć"
+            },
+            {
+              "en": "own",
+              "pl": "posiadać"
+            },
+            {
+              "en": "believe",
+              "pl": "wierzyć"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "How long have you been…?",
+          "pl": "Od jak dawna…?",
+          "example": "How long have you been learning English?"
+        },
+        {
+          "en": "I’ve been meaning to…",
+          "pl": "Od dawna zamierzam…",
+          "example": "I’ve been meaning to call you."
+        },
+        {
+          "en": "I’ve been thinking about…",
+          "pl": "Myślę ostatnio o…",
+          "example": "I’ve been thinking about changing schools."
+        },
+        {
+          "en": "I’ve been looking for you!",
+          "pl": "Szukałam cię!",
+          "example": "There you are! I’ve been looking for you!"
+        },
+        {
+          "en": "What have you been doing?",
+          "pl": "Co robiłaś?",
+          "example": "You’re covered in paint! What have you been doing?"
+        },
+        {
+          "en": "I haven’t been feeling well.",
+          "pl": "Ostatnio źle się czuję.",
+          "example": "I haven’t been feeling well this week."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i liście",
+      "items": [
+        {
+          "en": "I have been learning … for…",
+          "pl": "Uczę się … od…",
+          "example": "I have been learning German for six years."
+        },
+        {
+          "en": "People have been complaining about…",
+          "pl": "Ludzie skarżą się na…",
+          "example": "People have been complaining about the noise."
+        },
+        {
+          "en": "Scientists have been warning us that…",
+          "pl": "Naukowcy ostrzegają nas, że…",
+          "example": "Scientists have been warning us that the climate is changing."
+        },
+        {
+          "en": "The situation has been getting worse.",
+          "pl": "Sytuacja się pogarsza.",
+          "example": "The situation has been getting worse since last year."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "It’s been raining all day.",
+      "pl": "Cały dzień pada."
+    },
+    {
+      "en": "Have you been crying?",
+      "pl": "Płakałaś?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am learning English for ten years.",
+      "right": "I have been learning English for ten years.",
+      "why": "„For ten years” prowadzi od przeszłości do teraz, więc Perfect."
+    },
+    {
+      "wrong": "I have been knowing her for years.",
+      "right": "I have known her for years.",
+      "why": "„Know” to stan, więc bez -ing."
+    }
+  ]
+}

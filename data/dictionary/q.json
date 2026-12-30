@@ -1,0 +1,23 @@
+[
+  {"form":"quail","base":"quail","pl":"przepiórka","pos":"word"},
+  {"form":"qualifications","base":"qualifications","pl":"kwalifikacje","pos":"word"},
+  {"form":"qualified","base":"be qualified","pl":"mieć kwalifikacje","pos":"phrasal"},
+  {"form":"qualify","base":"qualify","pl":"zakwalifikować się","pos":"word"},
+  {"form":"quality paper","base":"quality paper","pl":"poważna gazeta","pos":"phrasal"},
+  {"form":"quarrel","base":"quarrel","pl":"sprzeczka; sprzeczać się","pos":"word"},
+  {"form":"quarrelled","base":"quarrel","pl":"pokłócili się","pos":"word"},
+  {"form":"quarter","base":"quarter","pl":"ćwierć, jedna czwarta","pos":"noun"},
+  {"form":"quarter past","base":"quarter past","pl":"kwadrans po","pos":"phrase"},
+  {"form":"queen","base":"queen","pl":"królowa","pos":"noun"},
+  {"form":"question","base":"question","pl":"pytanie","pos":"noun"},
+  {"form":"queue","base":"queue","pl":"kolejka; stać w kolejce","pos":"word"},
+  {"form":"queuing","base":"queue","pl":"stać w kolejce","pos":"verb"},
+  {"form":"quickly","base":"quickly","pl":"szybko","pos":"adverb"},
+  {"form":"quiet","base":"quiet","pl":"cichy","pos":"adjective"},
+  {"form":"quieter","base":"quiet","pl":"spokojniejszy","pos":"adjective"},
+  {"form":"quit her job","base":"quit your job","pl":"rzucić pracę","pos":"phrasal"},
+  {"form":"quiz","base":"quiz","pl":"quiz","pos":"noun"},
+  {"form":"quantity","base":"quantity","pl":"ilość","pos":"noun"},
+  {"form":"quite","base":"quite","pl":"dość, całkiem","pos":"adverb"},
+  {"form":"quote","base":"quote","pl":"cytat; cytować","pos":"noun"}
+]

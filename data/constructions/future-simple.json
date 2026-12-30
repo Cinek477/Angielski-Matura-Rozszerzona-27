@@ -1,0 +1,478 @@
+{
+  "id": "future-simple",
+  "section": "2.4",
+  "title": "Future Simple: will",
+  "why": "Fakty, przypuszczenia i decyzje podjęte w tej chwili. Także obietnice, prośby i propozycje.",
+  "pattern": "will + czasownik, dla wszystkich osób tak samo",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Fakt w przyszłości",
+        "scene": "tort",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "eighteen",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "next week.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Za tydzień skończy osiemnaście lat.",
+        "caption": "Tak będzie bez względu na plany i chęci."
+      },
+      {
+        "title": "Tak mi się wydaje",
+        "scene": "kula",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "I think",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "famous one day.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Myślę, że kiedyś będziesz sławna.",
+        "caption": "Własna opinia, bez dowodów. Często po I think, I’m sure, I hope."
+      },
+      {
+        "title": "Decyzja w tej chwili",
+        "scene": "dzwonek",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "open",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the door!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ja otworzę!",
+        "caption": "Dzwonek zadzwonił i dopiero teraz postanawiasz. Zwykle skracamy: I’ll."
+      },
+      {
+        "title": "Propozycja, obietnica, prośba",
+        "scene": "pudla",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "help",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "you with those boxes.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pomogę ci z tymi pudłami.",
+        "caption": "Tak samo obietnica (I won’t tell anyone), prośba (Will you help me?) i ostrzeżenie."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "will",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "come.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "won’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "come.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Will",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "come?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "Won’t to skrót od „will not”. Po „will” nie ma „to” ani -s.",
+  "extra": {
+    "title": "Will czy going to?",
+    "steps": [
+      {
+        "title": "Dopiero teraz",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The phone’s ringing.",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "get",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "it!",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dzwoni telefon. Odbiorę!",
+        "caption": "Decyzja w chwili mówienia: will."
+      },
+      {
+        "title": "Już wcześniej",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am going to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "buy",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a new phone.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Zamierzam kupić nowy telefon.",
+        "caption": "Plan był wcześniej: be going to."
+      },
+      {
+        "title": "Moja opinia",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "I think",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "they",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "win.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Myślę, że wygrają.",
+        "caption": "Tak przypuszczasz: will."
+      },
+      {
+        "title": "Widać po znakach",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s 5:0!",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "are going to",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "win.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Jest 5:0! Wygrają.",
+        "caption": "Masz dowód przed oczami: be going to."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Kiedy",
+          "words": [
+            {
+              "en": "tomorrow",
+              "pl": "jutro"
+            },
+            {
+              "en": "next week",
+              "pl": "w przyszłym tygodniu"
+            },
+            {
+              "en": "soon",
+              "pl": "wkrótce"
+            },
+            {
+              "en": "in the future",
+              "pl": "w przyszłości"
+            },
+            {
+              "en": "one day",
+              "pl": "kiedyś, pewnego dnia"
+            },
+            {
+              "en": "in ten years",
+              "pl": "za dziesięć lat"
+            }
+          ]
+        },
+        {
+          "label": "Przypuszczenia",
+          "words": [
+            {
+              "en": "I think",
+              "pl": "myślę, że"
+            },
+            {
+              "en": "I’m sure",
+              "pl": "jestem pewna, że"
+            },
+            {
+              "en": "I hope",
+              "pl": "mam nadzieję, że"
+            },
+            {
+              "en": "probably",
+              "pl": "prawdopodobnie"
+            },
+            {
+              "en": "perhaps",
+              "pl": "może"
+            }
+          ]
+        },
+        {
+          "label": "Uwaga na szyk",
+          "words": [
+            {
+              "en": "will probably",
+              "pl": "She will probably come."
+            },
+            {
+              "en": "probably won’t",
+              "pl": "She probably won’t come."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I’ll be right back.",
+          "pl": "Zaraz wracam.",
+          "example": "Wait here. I’ll be right back."
+        },
+        {
+          "en": "I’ll let you know.",
+          "pl": "Dam ci znać.",
+          "example": "I’m not sure yet. I’ll let you know tomorrow."
+        },
+        {
+          "en": "I’ll think about it.",
+          "pl": "Zastanowię się nad tym.",
+          "example": "It’s an interesting offer. I’ll think about it."
+        },
+        {
+          "en": "Will you do me a favour?",
+          "pl": "Zrobisz mi przysługę?",
+          "example": "Will you do me a favour? I need a lift."
+        },
+        {
+          "en": "I’ll have…",
+          "pl": "Poproszę… (w restauracji)",
+          "example": "I’ll have the soup, please."
+        },
+        {
+          "en": "It won’t take long.",
+          "pl": "To nie potrwa długo.",
+          "example": "Can you help me? It won’t take long."
+        },
+        {
+          "en": "I promise I won’t…",
+          "pl": "Obiecuję, że nie…",
+          "example": "I promise I won’t be late again."
+        }
+      ]
+    },
+    {
+      "label": "Prognozy w wypracowaniu",
+      "items": [
+        {
+          "en": "I believe that in the future…",
+          "pl": "Uważam, że w przyszłości…",
+          "example": "I believe that in the future people will work less."
+        },
+        {
+          "en": "It will probably…",
+          "pl": "Prawdopodobnie…",
+          "example": "It will probably become cheaper."
+        },
+        {
+          "en": "It is likely that … will…",
+          "pl": "Prawdopodobne jest, że…",
+          "example": "It is likely that robots will replace some workers."
+        },
+        {
+          "en": "Sooner or later, …",
+          "pl": "Prędzej czy później…",
+          "example": "Sooner or later, we will run out of oil."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Will you marry me?",
+      "pl": "Wyjdziesz za mnie?"
+    },
+    {
+      "en": "Don’t touch it or you’ll burn yourself.",
+      "pl": "Nie dotykaj, bo się oparzysz."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I will to call you.",
+      "right": "I will call you.",
+      "why": "Po „will” stoi sam czasownik, bez „to”."
+    },
+    {
+      "wrong": "I will can come.",
+      "right": "I will be able to come.",
+      "why": "Po „will” nie może stać „can”. Zastępuje je „be able to”."
+    }
+  ]
+}

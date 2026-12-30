@@ -1,0 +1,456 @@
+{
+  "id": "articles-the-zero",
+  "section": "2.7-2.8",
+  "title": "The czy bez przedimka",
+  "why": "Nazwy geograficzne, instytucje i stałe zwroty: co ma „the”, a co stoi samo.",
+  "pattern": "ogólnie: bez przedimka (Dogs are friendly). Konkretnie: the (The dogs next door…)",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Rzeki tak, miasta nie",
+        "scene": "tamiza",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "The Thames",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "flows",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "through London.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Tamiza płynie przez Londyn.",
+        "caption": "Rzeki, morza i pasma gór mają „the”. Miasta, jeziora i pojedyncze szczyty nie."
+      },
+      {
+        "title": "W szpitalu jako pacjent",
+        "scene": "szpital",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "in hospital.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Leży w szpitalu.",
+        "caption": "Miejsce używane zgodnie z celem: bez „the”. Tak samo at school, in bed, in prison."
+      },
+      {
+        "title": "Instrument i sport",
+        "scene": "skrzypce",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "plays",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "the violin",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "and football.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Gra na skrzypcach i w piłkę nożną.",
+        "caption": "Instrument z „the”, sport bez niczego."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Ogólnie czy konkretnie?",
+    "steps": [
+      {
+        "title": "Ogólnie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Children",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "love",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "toys.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dzieci kochają zabawki.",
+        "caption": "Wszystkie dzieci i zabawki: bez przedimka."
+      },
+      {
+        "title": "Konkretnie",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "The",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "children",
+            "role": "subject"
+          },
+          {
+            "id": "r",
+            "text": "next door",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "are",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "noisy.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dzieci sąsiadów są hałaśliwe.",
+        "caption": "Te określone dzieci: the."
+      },
+      {
+        "title": "Do szkoły na lekcje",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Ola",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "goes",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to school",
+            "role": "rest"
+          },
+          {
+            "id": "r2",
+            "text": "by bus.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ola jeździ do szkoły autobusem.",
+        "caption": "Jako uczennica, więc bez „the”. „By bus” też bez."
+      },
+      {
+        "title": "Do budynku szkoły",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "Her mum",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "went",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "to",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "the school.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jej mama poszła do szkoły.",
+        "caption": "Nie na lekcje, tylko do budynku, np. na zebranie: the."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Z „the”",
+      "items": [
+        {
+          "label": "Woda i góry",
+          "words": [
+            {
+              "en": "the Thames",
+              "pl": "Tamiza"
+            },
+            {
+              "en": "the Baltic Sea",
+              "pl": "Morze Bałtyckie"
+            },
+            {
+              "en": "the Atlantic",
+              "pl": "Atlantyk"
+            },
+            {
+              "en": "the Alps",
+              "pl": "Alpy"
+            },
+            {
+              "en": "the Sahara",
+              "pl": "Sahara"
+            }
+          ]
+        },
+        {
+          "label": "Kraje złożone i w liczbie mnogiej",
+          "words": [
+            {
+              "en": "the USA",
+              "pl": "USA"
+            },
+            {
+              "en": "the UK",
+              "pl": "Wielka Brytania"
+            },
+            {
+              "en": "the Netherlands",
+              "pl": "Holandia"
+            },
+            {
+              "en": "the Czech Republic",
+              "pl": "Czechy"
+            }
+          ]
+        },
+        {
+          "label": "Inne",
+          "words": [
+            {
+              "en": "the Browns",
+              "pl": "państwo Brown"
+            },
+            {
+              "en": "the 1990s",
+              "pl": "lata 90."
+            },
+            {
+              "en": "the flu",
+              "pl": "grypa"
+            },
+            {
+              "en": "the violin",
+              "pl": "skrzypce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bez przedimka",
+      "items": [
+        {
+          "label": "Miejsca",
+          "words": [
+            {
+              "en": "Poland",
+              "pl": "Polska"
+            },
+            {
+              "en": "Asia",
+              "pl": "Azja"
+            },
+            {
+              "en": "Lake Victoria",
+              "pl": "Jezioro Wiktorii"
+            },
+            {
+              "en": "Mount Everest",
+              "pl": "Mount Everest"
+            }
+          ]
+        },
+        {
+          "label": "Na co dzień",
+          "words": [
+            {
+              "en": "breakfast",
+              "pl": "śniadanie"
+            },
+            {
+              "en": "chess",
+              "pl": "szachy"
+            },
+            {
+              "en": "biology",
+              "pl": "biologia"
+            },
+            {
+              "en": "English",
+              "pl": "angielski"
+            },
+            {
+              "en": "by train",
+              "pl": "pociągiem"
+            }
+          ]
+        },
+        {
+          "label": "Stałe zwroty",
+          "words": [
+            {
+              "en": "at work",
+              "pl": "w pracy"
+            },
+            {
+              "en": "at home",
+              "pl": "w domu"
+            },
+            {
+              "en": "on holiday",
+              "pl": "na wakacjach"
+            },
+            {
+              "en": "on fire",
+              "pl": "w ogniu"
+            },
+            {
+              "en": "in danger",
+              "pl": "w niebezpieczeństwie"
+            },
+            {
+              "en": "out of order",
+              "pl": "nieczynny"
+            },
+            {
+              "en": "in debt",
+              "pl": "zadłużony"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I’m on my way.",
+          "pl": "Jestem w drodze.",
+          "example": "Don’t start without me. I’m on my way."
+        },
+        {
+          "en": "on foot",
+          "pl": "pieszo",
+          "example": "We went there on foot."
+        },
+        {
+          "en": "by accident",
+          "pl": "przez przypadek",
+          "example": "I deleted the file by accident."
+        },
+        {
+          "en": "by mistake",
+          "pl": "przez pomyłkę",
+          "example": "I took your coat by mistake."
+        },
+        {
+          "en": "at night",
+          "pl": "w nocy",
+          "example": "I can’t sleep at night."
+        },
+        {
+          "en": "in the evening",
+          "pl": "wieczorem",
+          "example": "What do you do in the evening?"
+        },
+        {
+          "en": "It’s out of order.",
+          "pl": "Nie działa. (urządzenie)",
+          "example": "Don’t use the lift. It’s out of order."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "in general",
+          "pl": "ogólnie",
+          "example": "In general, people live longer now."
+        },
+        {
+          "en": "in fact",
+          "pl": "w rzeczywistości",
+          "example": "In fact, the problem is much bigger."
+        },
+        {
+          "en": "in conclusion",
+          "pl": "podsumowując",
+          "example": "In conclusion, I think that travel is important."
+        },
+        {
+          "en": "in my opinion",
+          "pl": "moim zdaniem",
+          "example": "In my opinion, health is more important than money."
+        },
+        {
+          "en": "the environment",
+          "pl": "środowisko naturalne",
+          "example": "We should protect the environment."
+        },
+        {
+          "en": "at first sight",
+          "pl": "na pierwszy rzut oka",
+          "example": "At first sight, it looks easy."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Life is beautiful.",
+      "pl": "Życie jest piękne."
+    },
+    {
+      "en": "We had lunch at one.",
+      "pl": "Zjedliśmy obiad o pierwszej."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The life is beautiful.",
+      "right": "Life is beautiful.",
+      "why": "Pojęcie ogólne, więc bez „the”."
+    },
+    {
+      "wrong": "She lives in Netherlands.",
+      "right": "She lives in the Netherlands.",
+      "why": "Kraj w liczbie mnogiej ma „the”."
+    }
+  ]
+}

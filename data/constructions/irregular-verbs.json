@@ -1,0 +1,215 @@
+{
+  "id": "irregular-verbs",
+  "section": "2.25",
+  "title": "Czasowniki nieregularne",
+  "why": "II forma do Past Simple, III forma do czasów Perfect i strony biernej. Łatwiej uczyć się ich grupami, które brzmią podobnie.",
+  "pattern": "II forma: yesterday I went. III forma: I have gone, it was stolen",
+  "verbTable": true,
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Trzy różne",
+        "scene": "piesCiasto",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "The dog",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "ate",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the cake.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pies zjadł ciasto.",
+        "caption": "Eat, ate, eaten."
+      },
+      {
+        "title": "Trzy takie same",
+        "scene": "skaleczyl",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "He",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "cut",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "himself.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Skaleczył się.",
+        "caption": "Cut, cut, cut."
+      },
+      {
+        "title": "Druga i trzecia taka sama",
+        "scene": "kluczeWczoraj",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "lost",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "my keys yesterday.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wczoraj zgubiłam klucze.",
+        "caption": "Lose, lost, lost."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Kiedy która forma?",
+      "items": [
+        {
+          "label": "II forma",
+          "words": [
+            {
+              "en": "I saw him yesterday.",
+              "pl": "Past Simple"
+            },
+            {
+              "en": "If I saw him, …",
+              "pl": "drugi tryb warunkowy"
+            }
+          ]
+        },
+        {
+          "label": "III forma",
+          "words": [
+            {
+              "en": "I have seen him.",
+              "pl": "Perfect"
+            },
+            {
+              "en": "It was stolen.",
+              "pl": "strona bierna"
+            },
+            {
+              "en": "If I had seen him, …",
+              "pl": "trzeci tryb warunkowy"
+            }
+          ]
+        },
+        {
+          "label": "I forma",
+          "words": [
+            {
+              "en": "Did you see him?",
+              "pl": "po did"
+            },
+            {
+              "en": "I didn’t see him.",
+              "pl": "po didn’t"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Łatwo pomylić",
+      "items": [
+        {
+          "label": "lie i lay",
+          "words": [
+            {
+              "en": "lie, lay, lain",
+              "pl": "leżeć"
+            },
+            {
+              "en": "lay, laid, laid",
+              "pl": "położyć"
+            },
+            {
+              "en": "lie, lied, lied",
+              "pl": "kłamać"
+            }
+          ]
+        },
+        {
+          "label": "fall i feel",
+          "words": [
+            {
+              "en": "fall, fell, fallen",
+              "pl": "upadać"
+            },
+            {
+              "en": "feel, felt, felt",
+              "pl": "czuć"
+            }
+          ]
+        },
+        {
+          "label": "rise i raise",
+          "words": [
+            {
+              "en": "rise, rose, risen",
+              "pl": "wzrastać"
+            },
+            {
+              "en": "raise, raised, raised",
+              "pl": "podnosić"
+            }
+          ]
+        },
+        {
+          "label": "find i found",
+          "words": [
+            {
+              "en": "find, found, found",
+              "pl": "znaleźć"
+            },
+            {
+              "en": "found, founded, founded",
+              "pl": "założyć (firmę)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "She has worn this coat for years.",
+      "pl": "Nosi ten płaszcz od lat."
+    },
+    {
+      "en": "We drove all night.",
+      "pl": "Jechaliśmy całą noc."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have went there.",
+      "right": "I have gone there.",
+      "why": "Po „have” III forma."
+    },
+    {
+      "wrong": "She teached us French.",
+      "right": "She taught us French.",
+      "why": "Teach, taught, taught."
+    }
+  ]
+}

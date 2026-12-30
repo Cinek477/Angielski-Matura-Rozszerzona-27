@@ -1,0 +1,408 @@
+{
+  "id": "articles-a-the",
+  "section": "2.7-2.8",
+  "title": "A, an czy the",
+  "why": "„A” wprowadza coś nowego. „The” wskazuje na coś, co obie strony już znają.",
+  "pattern": "a / an: jeden z wielu, pierwszy raz. the: ten konkretny, jedyny",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Pierwszy raz i znowu",
+        "scene": "kot",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There’s",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "a cat",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "on the roof.",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "The cat",
+            "role": "trigger"
+          },
+          {
+            "id": "r3",
+            "text": "is black.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Na dachu jest kot. Ten kot jest czarny.",
+        "caption": "Najpierw „a”, a gdy już wiadomo, o którym mowa, „the”."
+      },
+      {
+        "title": "Zawód",
+        "scene": "lekarka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My aunt",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "a doctor.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Moja ciocia jest lekarką.",
+        "caption": "Przed nazwą zawodu zawsze „a” lub „an”."
+      },
+      {
+        "title": "Jedyny taki",
+        "scene": "ziemia",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "The Moon",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "goes",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "around",
+            "role": "rest"
+          },
+          {
+            "id": "t2",
+            "text": "the Earth.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Księżyc krąży wokół Ziemi.",
+        "caption": "Jest tylko jeden, więc „the”. Tak samo: the best, the first."
+      }
+    ]
+  },
+  "extra": {
+    "title": "A czy an?",
+    "steps": [
+      {
+        "title": "Liczy się wymowa",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "has",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "an umbrella.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Ma parasol.",
+        "caption": "Przed samogłoską w wymowie: an."
+      },
+      {
+        "title": "Nieme h",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It takes",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "an hour.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "To trwa godzinę.",
+        "caption": "„H” w „hour” i „honest” się nie wymawia, więc „an”."
+      },
+      {
+        "title": "Brzmi jak „ju”",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "goes to",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "a university.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Chodzi na uniwersytet.",
+        "caption": "„University”, „uniform” i „European” zaczynają się w wymowie od „j”, więc „a”."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It takes",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "a hour.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "Nie patrz na literę, tylko na dźwięk."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Zawsze z „a / an”",
+      "items": [
+        {
+          "label": "Jak często, jak szybko",
+          "words": [
+            {
+              "en": "twice a week",
+              "pl": "dwa razy w tygodniu"
+            },
+            {
+              "en": "50 km an hour",
+              "pl": "50 km na godzinę"
+            }
+          ]
+        },
+        {
+          "label": "Dolegliwości",
+          "words": [
+            {
+              "en": "have a headache",
+              "pl": "mieć ból głowy"
+            },
+            {
+              "en": "have a temperature",
+              "pl": "mieć gorączkę"
+            }
+          ]
+        },
+        {
+          "label": "Stałe zwroty",
+          "words": [
+            {
+              "en": "go for a walk",
+              "pl": "iść na spacer"
+            },
+            {
+              "en": "take a shower",
+              "pl": "wziąć prysznic"
+            },
+            {
+              "en": "have a break",
+              "pl": "zrobić przerwę"
+            },
+            {
+              "en": "give sb a lift",
+              "pl": "podwieźć kogoś"
+            },
+            {
+              "en": "half an hour",
+              "pl": "pół godziny"
+            },
+            {
+              "en": "a hundred",
+              "pl": "sto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Zawsze z „the”",
+      "items": [
+        {
+          "label": "Jedyne i najlepsze",
+          "words": [
+            {
+              "en": "the best",
+              "pl": "najlepszy"
+            },
+            {
+              "en": "the first",
+              "pl": "pierwszy"
+            },
+            {
+              "en": "the same",
+              "pl": "taki sam"
+            },
+            {
+              "en": "the only",
+              "pl": "jedyny"
+            }
+          ]
+        },
+        {
+          "label": "Miejsca i pory",
+          "words": [
+            {
+              "en": "in the morning",
+              "pl": "rano"
+            },
+            {
+              "en": "at the cinema",
+              "pl": "w kinie"
+            },
+            {
+              "en": "in the kitchen",
+              "pl": "w kuchni"
+            },
+            {
+              "en": "in the middle",
+              "pl": "na środku"
+            },
+            {
+              "en": "in the countryside",
+              "pl": "na wsi"
+            },
+            {
+              "en": "in the rain",
+              "pl": "w deszczu"
+            }
+          ]
+        },
+        {
+          "label": "Grupy ludzi",
+          "words": [
+            {
+              "en": "the rich",
+              "pl": "bogaci"
+            },
+            {
+              "en": "the poor",
+              "pl": "biedni"
+            },
+            {
+              "en": "the young",
+              "pl": "młodzi"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "What a surprise!",
+          "pl": "Co za niespodzianka!",
+          "example": "Tom! What a surprise!"
+        },
+        {
+          "en": "Have a nice day!",
+          "pl": "Miłego dnia!",
+          "example": "Here’s your coffee. Have a nice day!"
+        },
+        {
+          "en": "Let’s have a break.",
+          "pl": "Zróbmy przerwę.",
+          "example": "I’m tired. Let’s have a break."
+        },
+        {
+          "en": "to tell you the truth",
+          "pl": "prawdę mówiąc",
+          "example": "To tell you the truth, I didn’t like it."
+        },
+        {
+          "en": "What’s the matter?",
+          "pl": "Co się stało?",
+          "example": "You look sad. What’s the matter?"
+        },
+        {
+          "en": "It’s a pity that…",
+          "pl": "Szkoda, że…",
+          "example": "It’s a pity that you can’t come."
+        },
+        {
+          "en": "at the last minute",
+          "pl": "w ostatniej chwili",
+          "example": "She cancelled at the last minute."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu i na ustnej",
+      "items": [
+        {
+          "en": "On the one hand, … on the other hand, …",
+          "pl": "Z jednej strony … z drugiej …",
+          "example": "On the one hand, it’s cheap. On the other hand, it’s slow."
+        },
+        {
+          "en": "in the end",
+          "pl": "w końcu, ostatecznie",
+          "example": "In the end, everything went well."
+        },
+        {
+          "en": "in the background",
+          "pl": "w tle",
+          "example": "In the background, there is a lake."
+        },
+        {
+          "en": "as a result",
+          "pl": "w rezultacie",
+          "example": "He trained hard. As a result, he won."
+        },
+        {
+          "en": "The main advantage is…",
+          "pl": "Główną zaletą jest…",
+          "example": "The main advantage is the price."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He’s an honest man.",
+      "pl": "To uczciwy człowiek."
+    },
+    {
+      "en": "It’s the best film I’ve ever seen.",
+      "pl": "To najlepszy film, jaki widziałam."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She is doctor.",
+      "right": "She is a doctor.",
+      "why": "Przed zawodem musi stać „a” lub „an”."
+    },
+    {
+      "wrong": "It was a best day of my life.",
+      "right": "It was the best day of my life.",
+      "why": "Najlepszy jest jeden, więc „the”."
+    }
+  ]
+}

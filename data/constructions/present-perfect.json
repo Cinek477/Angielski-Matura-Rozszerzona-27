@@ -1,0 +1,610 @@
+{
+  "id": "present-perfect",
+  "section": "2.2",
+  "title": "Present Perfect",
+  "why": "Coś z przeszłości, co łączy się z „teraz”: widać skutek, liczy się doświadczenie albo to nadal trwa.",
+  "pattern": "have / has + III forma",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Skutek widać teraz",
+        "scene": "gips",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "My brother",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "broken",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "his arm.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mój brat złamał rękę.",
+        "caption": "Nieważne kiedy. Ważne, że teraz ma gips."
+      },
+      {
+        "title": "Doświadczenie",
+        "scene": "balon",
+        "tokens": [
+          {
+            "id": "a",
+            "text": "Have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "t",
+            "text": "ever",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "flown",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "in a balloon?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Leciałaś kiedyś balonem?",
+        "caption": "Kiedykolwiek w życiu, bez podawania daty. W odpowiedzi często „never”."
+      },
+      {
+        "title": "Już, właśnie, jeszcze nie",
+        "scene": "pakowanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "haven’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "found",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "my passport",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "yet.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jeszcze nie znalazłam paszportu.",
+        "caption": "„Already” i „just” stoją przed III formą, „yet” na końcu pytania lub przeczenia."
+      },
+      {
+        "title": "Jak dotąd",
+        "scene": "ksiazka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "read",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "eighty pages",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "so far.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Jak dotąd przeczytała osiemdziesiąt stron.",
+        "caption": "Liczysz to, co zrobione do teraz. Może być więcej."
+      },
+      {
+        "title": "Stan, który trwa",
+        "scene": "przyjaciele",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "They",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "been",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "friends",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "since 2014.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Przyjaźnią się od 2014 roku.",
+        "caption": "Zaczęło się dawniej i nadal jest prawdą. Po polsku mówimy to w czasie teraźniejszym."
+      },
+      {
+        "title": "Pierwszy raz",
+        "scene": "snieg",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It’s the first time",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "has",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "snow.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pierwszy raz widzi śnieg.",
+        "caption": "Po „It’s the first / second / third time” zawsze Present Perfect."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "has",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "finished.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "She",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "hasn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "finished.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Has",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "she",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "finished?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "He, she, it: has. I, you, we, they: have. III forma to końcówka -ed albo trzecia kolumna czasowników nieregularnych.",
+  "extra": {
+    "title": "For czy since?",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "since five years.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "„Since” nie łączy się z długością czasu."
+      },
+      {
+        "title": "For: jak długo",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "for five years.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Znam ją od pięciu lat.",
+        "caption": "Po „for” stoi długość: two days, three weeks, a long time."
+      },
+      {
+        "title": "Since: od kiedy",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "since 2021.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Znam ją od 2021 roku.",
+        "caption": "Po „since” stoi początek: Monday, June, last summer."
+      },
+      {
+        "title": "Since + zdanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "have",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "known",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "her",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "since we were kids.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Znam ją, odkąd byłyśmy dziećmi.",
+        "caption": "Początkiem może być całe zdanie. Jest w Past Simple."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Przed III formą",
+          "words": [
+            {
+              "en": "just",
+              "pl": "właśnie"
+            },
+            {
+              "en": "already",
+              "pl": "już"
+            },
+            {
+              "en": "ever",
+              "pl": "kiedykolwiek"
+            },
+            {
+              "en": "never",
+              "pl": "nigdy"
+            },
+            {
+              "en": "always",
+              "pl": "zawsze"
+            }
+          ]
+        },
+        {
+          "label": "Na końcu zdania",
+          "words": [
+            {
+              "en": "yet",
+              "pl": "już? / jeszcze nie"
+            },
+            {
+              "en": "so far",
+              "pl": "jak dotąd"
+            },
+            {
+              "en": "recently",
+              "pl": "ostatnio"
+            },
+            {
+              "en": "lately",
+              "pl": "ostatnio"
+            },
+            {
+              "en": "before",
+              "pl": "wcześniej"
+            }
+          ]
+        },
+        {
+          "label": "Od kiedy, jak długo",
+          "words": [
+            {
+              "en": "since Friday",
+              "pl": "od piątku"
+            },
+            {
+              "en": "for ages",
+              "pl": "od wieków"
+            },
+            {
+              "en": "for a long time",
+              "pl": "od dawna"
+            },
+            {
+              "en": "all my life",
+              "pl": "całe życie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Been czy gone?",
+      "items": [
+        {
+          "label": "Była i wróciła",
+          "words": [
+            {
+              "en": "She has been to Rome.",
+              "pl": "Była w Rzymie."
+            }
+          ]
+        },
+        {
+          "label": "Pojechała i nadal tam jest",
+          "words": [
+            {
+              "en": "She has gone to Rome.",
+              "pl": "Pojechała do Rzymu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trzecia forma, którą łatwo pomylić",
+      "items": [
+        {
+          "label": "Najczęstsze pomyłki",
+          "words": [
+            "see → seen",
+            "eat → eaten",
+            "go → gone",
+            "write → written",
+            "break → broken",
+            "take → taken",
+            "speak → spoken",
+            "drink → drunk"
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Have you ever been to…?",
+          "pl": "Byłaś kiedyś w…?",
+          "example": "Have you ever been to Ireland?"
+        },
+        {
+          "en": "I haven’t decided yet.",
+          "pl": "Jeszcze nie zdecydowałam.",
+          "example": "What are you doing on Saturday? I haven’t decided yet."
+        },
+        {
+          "en": "I’ve never heard of it.",
+          "pl": "Nigdy o tym nie słyszałam.",
+          "example": "Is that a new band? I’ve never heard of it."
+        },
+        {
+          "en": "Long time no see!",
+          "pl": "Kopę lat!",
+          "example": "Long time no see! How have you been?"
+        },
+        {
+          "en": "What have you been up to?",
+          "pl": "Co u ciebie słychać?",
+          "example": "Hi, Tom! What have you been up to?"
+        },
+        {
+          "en": "I’ve changed my mind.",
+          "pl": "Zmieniłam zdanie.",
+          "example": "I’ve changed my mind. Let’s stay at home."
+        },
+        {
+          "en": "I’ve had enough of…",
+          "pl": "Mam dość…",
+          "example": "I’ve had enough of this weather."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Technology has changed the way we…",
+          "pl": "Technologia zmieniła to, jak…",
+          "example": "Technology has changed the way we learn."
+        },
+        {
+          "en": "In recent years, … has become…",
+          "pl": "W ostatnich latach … stało się…",
+          "example": "In recent years, cycling has become very popular."
+        },
+        {
+          "en": "Many people have already…",
+          "pl": "Wiele osób już…",
+          "example": "Many people have already stopped using plastic bags."
+        },
+        {
+          "en": "This problem has existed for…",
+          "pl": "Ten problem istnieje od…",
+          "example": "This problem has existed for decades."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Has the postman been yet?",
+      "pl": "Czy listonosz już był?"
+    },
+    {
+      "en": "We’ve just moved in.",
+      "pl": "Właśnie się wprowadziliśmy."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have saw this film.",
+      "right": "I have seen this film.",
+      "why": "Po „have” stoi III forma, a nie II."
+    },
+    {
+      "wrong": "I know her since 2021.",
+      "right": "I have known her since 2021.",
+      "why": "Zaczęło się w 2021 i trwa, więc Perfect, choć po polsku mówimy „znam”."
+    }
+  ]
+}

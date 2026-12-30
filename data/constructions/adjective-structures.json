@@ -1,0 +1,371 @@
+{
+  "id": "adjective-structures",
+  "section": "2.13",
+  "title": "As … as, too, enough, so, such",
+  "why": "Tak samo, za bardzo, wystarczająco, tak bardzo, że…",
+  "pattern": "as tall as. too small. big enough. so tired that. such a long day that",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Tak samo",
+        "scene": "blizniaczki",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "as tall as",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "her sister.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Jest tak samo wysoka jak jej siostra.",
+        "caption": "Między „as” a „as” zwykły przymiotnik, bez -er."
+      },
+      {
+        "title": "Za bardzo",
+        "scene": "swetrMaly",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The jumper",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "too small",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "for him.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Sweter jest na niego za mały.",
+        "caption": "To samo inaczej: It isn’t big enough. „Enough” stoi po przymiotniku."
+      },
+      {
+        "title": "Tak bardzo, że",
+        "scene": "zasnela",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "so tired",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "that she fell asleep.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Była tak zmęczona, że zasnęła.",
+        "caption": "So + przymiotnik. Przed rzeczownikiem: such a long day."
+      }
+    ]
+  },
+  "extra": {
+    "title": "So czy such?",
+    "steps": [
+      {
+        "title": "So + przymiotnik",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The film",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "so good",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "that I saw it twice.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Film był tak dobry, że widziałam go dwa razy.",
+        "caption": "Po „so” nie ma rzeczownika."
+      },
+      {
+        "title": "Such a + rzeczownik",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "such a good film",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "that I saw it twice.",
+            "role": "rest"
+          }
+        ],
+        "pl": "To był tak dobry film, że widziałam go dwa razy.",
+        "caption": "Policzalny w liczbie pojedynczej: such a."
+      },
+      {
+        "title": "Such bez „a”",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "such bad weather",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "that we stayed in.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Była tak zła pogoda, że zostaliśmy w domu.",
+        "caption": "Niepoliczalne i liczba mnoga: samo „such”."
+      },
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "so a good film.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "„So” nie łączy się z „a” i rzeczownikiem."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Gdzie stoi „enough”?",
+      "items": [
+        {
+          "label": "Po przymiotniku",
+          "words": [
+            {
+              "en": "old enough",
+              "pl": "wystarczająco stary"
+            },
+            {
+              "en": "not big enough",
+              "pl": "niewystarczająco duży"
+            }
+          ]
+        },
+        {
+          "label": "Przed rzeczownikiem",
+          "words": [
+            {
+              "en": "enough time",
+              "pl": "wystarczająco dużo czasu"
+            },
+            {
+              "en": "enough chairs",
+              "pl": "dość krzeseł"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Porównania z „as … as”",
+      "items": [
+        {
+          "label": "W zdaniach",
+          "words": [
+            {
+              "en": "not as good as",
+              "pl": "nie tak dobry jak"
+            },
+            {
+              "en": "twice as big as",
+              "pl": "dwa razy większy niż"
+            },
+            {
+              "en": "half as expensive as",
+              "pl": "o połowę tańszy niż"
+            }
+          ]
+        },
+        {
+          "label": "Powiedzenia",
+          "words": [
+            {
+              "en": "as cold as ice",
+              "pl": "zimny jak lód"
+            },
+            {
+              "en": "as light as a feather",
+              "pl": "lekki jak piórko"
+            },
+            {
+              "en": "as quiet as a mouse",
+              "pl": "cichy jak myszka"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "It’s too late.",
+          "pl": "Jest za późno.",
+          "example": "We can’t stop him now. It’s too late."
+        },
+        {
+          "en": "That’s enough!",
+          "pl": "Wystarczy!",
+          "example": "Stop fighting! That’s enough!"
+        },
+        {
+          "en": "not as bad as I thought",
+          "pl": "nie tak źle, jak myślałam",
+          "example": "The exam was not as bad as I thought."
+        },
+        {
+          "en": "as soon as possible",
+          "pl": "jak najszybciej",
+          "example": "Call me back as soon as possible."
+        },
+        {
+          "en": "I’m so glad that…",
+          "pl": "Tak się cieszę, że…",
+          "example": "I’m so glad that you came."
+        },
+        {
+          "en": "It’s such a shame that…",
+          "pl": "Taka szkoda, że…",
+          "example": "It’s such a shame that you can’t stay."
+        },
+        {
+          "en": "as far as I’m concerned",
+          "pl": "jeśli o mnie chodzi",
+          "example": "As far as I’m concerned, we can go now."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "It is too expensive for…",
+          "pl": "Jest za drogie dla…",
+          "example": "It is too expensive for most students."
+        },
+        {
+          "en": "There isn’t enough…",
+          "pl": "Nie ma dość…",
+          "example": "There isn’t enough green space in cities."
+        },
+        {
+          "en": "… is as important as…",
+          "pl": "… jest tak samo ważne jak…",
+          "example": "Sleep is as important as exercise."
+        },
+        {
+          "en": "so popular that…",
+          "pl": "tak popularne, że…",
+          "example": "The app is so popular that everyone uses it."
+        },
+        {
+          "en": "such a serious problem that…",
+          "pl": "tak poważny problem, że…",
+          "example": "It is such a serious problem that we must act now."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He isn’t old enough to vote.",
+      "pl": "Nie jest wystarczająco dorosły, żeby głosować."
+    },
+    {
+      "en": "The soup was too hot to eat.",
+      "pl": "Zupa była za gorąca, żeby ją zjeść."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She is enough old.",
+      "right": "She is old enough.",
+      "why": "„Enough” stoi po przymiotniku."
+    },
+    {
+      "wrong": "It was so a nice day.",
+      "right": "It was such a nice day.",
+      "why": "Przed rzeczownikiem „such a”."
+    }
+  ]
+}

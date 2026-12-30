@@ -1,0 +1,355 @@
+{
+  "id": "reported-statements",
+  "section": "2.15",
+  "title": "Zdania w mowie zależnej",
+  "why": "Opowiadasz, co ktoś powiedział. Po „said” czas cofa się o krok.",
+  "pattern": "said (that)… / told somebody (that)… + czas cofnięty o jeden",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Czas się cofa",
+        "scene": "mowilaZmeczona",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "said",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "she",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "tired.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedziała, że jest zmęczona.",
+        "caption": "„I’m tired” → she was tired. Po polsku czas się nie zmienia, po angielsku tak."
+      },
+      {
+        "title": "Will → would",
+        "scene": "nastepnegoDnia",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "said",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "he",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "would call",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "the next day.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Powiedział, że zadzwoni następnego dnia.",
+        "caption": "Zmienia się też określenie czasu: tomorrow → the next day."
+      },
+      {
+        "title": "Have → had",
+        "scene": "zgubilaKlucze",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "told",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me she",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "had lost",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "her keys.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedziała mi, że zgubiła klucze.",
+        "caption": "„I’ve lost my keys” → she had lost her keys. Zmieniają się też „I” i „my”."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Say, tell i wyjątki",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "said",
+            "role": "verb",
+            "wrong": true
+          },
+          {
+            "id": "r",
+            "text": "me that she was ill.",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Po „say” nie ma od razu osoby."
+      },
+      {
+        "title": "Tell + osoba",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "told",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "me that she was ill.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedziała mi, że jest chora.",
+        "caption": "Say something, ale tell somebody something."
+      },
+      {
+        "title": "He says: bez zmian",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "says",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "he",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "busy.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mówi, że jest zajęty.",
+        "caption": "Czasownik wprowadzający w teraźniejszości: czas się nie cofa."
+      },
+      {
+        "title": "Zawsze prawda",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "said",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "that ice",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "melts",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "at 0°C.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiedziała, że lód topi się w 0°C.",
+        "caption": "Prawa przyrody mogą zostać w Present Simple."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Co na co się zmienia?",
+      "items": [
+        {
+          "label": "Czasy",
+          "words": [
+            "am / is → was",
+            "do → did",
+            "am doing → was doing",
+            "have done → had done",
+            "did → had done"
+          ]
+        },
+        {
+          "label": "Czasowniki modalne",
+          "words": [
+            "will → would",
+            "can → could",
+            "may → might",
+            "must → had to",
+            "should → should"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Czas i miejsce",
+      "items": [
+        {
+          "label": "Zmiana punktu widzenia",
+          "words": [
+            "now → then",
+            "today → that day",
+            "tomorrow → the next day",
+            "yesterday → the day before",
+            "last week → the week before",
+            "next week → the following week",
+            "ago → before",
+            "here → there",
+            "this → that"
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Opowiadanie, co ktoś mówił",
+      "items": [
+        {
+          "en": "She said that…",
+          "pl": "Powiedziała, że…",
+          "example": "She said that she loved the film."
+        },
+        {
+          "en": "He told me that…",
+          "pl": "Powiedział mi, że…",
+          "example": "He told me that he was moving to Berlin."
+        },
+        {
+          "en": "I was told that…",
+          "pl": "Powiedziano mi, że…",
+          "example": "I was told that the shop was closed."
+        },
+        {
+          "en": "They promised that…",
+          "pl": "Obiecali, że…",
+          "example": "They promised that they would write."
+        },
+        {
+          "en": "as I said before",
+          "pl": "jak już mówiłam",
+          "example": "As I said before, I can’t come."
+        },
+        {
+          "en": "I didn’t say that!",
+          "pl": "Nie powiedziałam tego!",
+          "example": "You don’t like my hair? I didn’t say that!"
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Experts say that…",
+          "pl": "Eksperci mówią, że…",
+          "example": "Experts say that we should sleep eight hours."
+        },
+        {
+          "en": "According to…",
+          "pl": "Według…",
+          "example": "According to scientists, the planet is getting warmer."
+        },
+        {
+          "en": "It has been reported that…",
+          "pl": "Poinformowano, że…",
+          "example": "It has been reported that prices will go up."
+        },
+        {
+          "en": "Some people claim that…",
+          "pl": "Niektórzy twierdzą, że…",
+          "example": "Some people claim that school is too easy."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "He said he couldn’t swim.",
+      "pl": "Powiedział, że nie umie pływać."
+    },
+    {
+      "en": "They said they had to go.",
+      "pl": "Powiedzieli, że muszą iść."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He said me that he was busy.",
+      "right": "He told me that he was busy.",
+      "why": "Z osobą zaraz po czasowniku: tell."
+    },
+    {
+      "wrong": "She said she will come.",
+      "right": "She said she would come.",
+      "why": "Po „said”: will → would."
+    }
+  ]
+}

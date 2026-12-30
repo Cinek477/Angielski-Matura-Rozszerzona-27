@@ -1,0 +1,216 @@
+{
+  "id": "present-simple-continuous",
+  "section": "2.1",
+  "title": "Simple czy Continuous?",
+  "why": "Simple mówi, jak jest zwykle. Continuous mówi, co trwa teraz albo tylko przez jakiś czas.",
+  "pattern": "Simple: osoba + czasownik (he/she/it: -s). Continuous: am / is / are + czasownik z -ing",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "works",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "in a café",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "every weekend.",
+            "role": "trigger"
+          }
+        ],
+        "caption": "Powtarza się: był zeszły weekend, będzie następny.",
+        "title": "Zwykle",
+        "pl": "Ona pracuje w kawiarni w każdy weekend.",
+        "scene": "kawaWeekend",
+        "tense": "Simple"
+      },
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "working",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "right now.",
+            "role": "trigger"
+          }
+        ],
+        "caption": "Zaczęła i jeszcze nie skończyła.",
+        "title": "Teraz",
+        "pl": "Ona właśnie teraz pracuje.",
+        "scene": "kawaTeraz",
+        "tense": "Continuous"
+      },
+      {
+        "tokens": [
+          {
+            "id": "s",
+            "text": "She",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "working",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "in a café",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "this month.",
+            "role": "trigger"
+          }
+        ],
+        "caption": "W tej chwili może spać, ale ta praca trwa tylko w tym miesiącu.",
+        "title": "Tylko przez jakiś czas",
+        "pl": "W tym miesiącu ona pracuje w kawiarni.",
+        "scene": "kawaMiesiac",
+        "tense": "Continuous"
+      },
+      {
+        "title": "Przyszłość z rozkładu",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The film",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "starts",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "at eight.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Film zaczyna się o ósmej.",
+        "caption": "Godzinę ustala kino, a nie Ty.",
+        "scene": "bilet",
+        "tense": "Simple"
+      },
+      {
+        "title": "Przyszłość umówiona",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "am",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "meeting",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "Ola",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "at eight.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "O ósmej spotykam się z Olą.",
+        "caption": "Ta sama godzina, ale to Wasza umowa.",
+        "scene": "spotkanieOsma",
+        "tense": "Continuous"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "en": "I usually walk, but today I’m taking the bus.",
+      "pl": "Zwykle chodzę pieszo, ale dziś jadę autobusem."
+    },
+    {
+      "en": "I’m reading a great book at the moment.",
+      "pl": "Czytam teraz świetną książkę."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She is working here every weekend.",
+      "right": "She works here every weekend.",
+      "why": "„Every weekend” to coś, co się powtarza, więc Simple."
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Podobne pytania, inne znaczenie",
+      "items": [
+        {
+          "en": "What do you do?",
+          "pl": "Czym się zajmujesz?",
+          "example": "What do you do? I’m a student."
+        },
+        {
+          "en": "What are you doing?",
+          "pl": "Co teraz robisz?",
+          "example": "What are you doing? I’m looking for my keys."
+        },
+        {
+          "en": "Where do you live?",
+          "pl": "Gdzie mieszkasz?",
+          "example": "Where do you live? In a small town near Lublin."
+        },
+        {
+          "en": "Where are you staying?",
+          "pl": "Gdzie się zatrzymałaś?",
+          "example": "Where are you staying? At a hotel by the sea."
+        },
+        {
+          "en": "What does she look like?",
+          "pl": "Jak ona wygląda?",
+          "example": "What does she look like? She’s tall and slim."
+        },
+        {
+          "en": "What is she looking at?",
+          "pl": "Na co ona patrzy?",
+          "example": "What is she looking at? A photo of her grandparents."
+        }
+      ]
+    }
+  ]
+}

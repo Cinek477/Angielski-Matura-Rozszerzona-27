@@ -1,0 +1,370 @@
+{
+  "id": "passive-special",
+  "section": "2.10",
+  "title": "I was given, was made to, is said to",
+  "why": "Trzy konstrukcje bierne, które na maturze pojawiają się w parafrazach.",
+  "pattern": "osoba + was given. osoba + was made to do. osoba + is said to do",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Dostałam",
+        "scene": "prezentDla",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "given",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a present.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Dostałam prezent.",
+        "caption": "Give somebody something: na początku może stać osoba. Drugi sposób: A present was given to me."
+      },
+      {
+        "title": "Kazano mu",
+        "scene": "zamiatanie",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "was",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "made to sweep",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "the floor.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kazano mu zamieść podłogę.",
+        "caption": "W stronie biernej po „made” wraca „to”."
+      },
+      {
+        "title": "Mówi się, że",
+        "scene": "gazeta",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "said to be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "a millionaire.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mówi się, że jest milionerem.",
+        "caption": "Ogólna opinia: is said to, is believed to, is thought to."
+      }
+    ]
+  },
+  "extra": {
+    "title": "„Mówi się, że jest bogaty” na trzy sposoby",
+    "steps": [
+      {
+        "title": "Strona czynna",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "People",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "say",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "that he is rich.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ludzie mówią, że jest bogaty.",
+        "caption": "Zdanie wyjściowe w parafrazie."
+      },
+      {
+        "title": "It is said that",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "It",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "said",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "that he is rich.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mówi się, że jest bogaty.",
+        "caption": "Po „that” zwykłe zdanie."
+      },
+      {
+        "title": "He is said to",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "said to be",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "rich.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mówi się, że jest bogaty.",
+        "caption": "Zaczynasz od osoby, więc dalej „to”."
+      },
+      {
+        "title": "Kiedyś, dawniej",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "He",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "is",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "said to have been",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "rich.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Mówi się, że był bogaty.",
+        "caption": "Opinia dzisiejsza, a fakt z przeszłości: to have + III forma."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Które czasowniki?",
+      "items": [
+        {
+          "label": "Komuś coś",
+          "words": [
+            {
+              "en": "give",
+              "pl": "dawać"
+            },
+            {
+              "en": "send",
+              "pl": "wysyłać"
+            },
+            {
+              "en": "offer",
+              "pl": "proponować"
+            },
+            {
+              "en": "show",
+              "pl": "pokazywać"
+            },
+            {
+              "en": "tell",
+              "pl": "mówić"
+            },
+            {
+              "en": "teach",
+              "pl": "uczyć"
+            },
+            {
+              "en": "pay",
+              "pl": "płacić"
+            }
+          ]
+        },
+        {
+          "label": "Mówi się, że",
+          "words": [
+            {
+              "en": "it is said",
+              "pl": "mówi się"
+            },
+            {
+              "en": "it is believed",
+              "pl": "uważa się"
+            },
+            {
+              "en": "it is thought",
+              "pl": "sądzi się"
+            },
+            {
+              "en": "it is known",
+              "pl": "wiadomo"
+            },
+            {
+              "en": "it is claimed",
+              "pl": "twierdzi się"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Let nie ma strony biernej",
+      "items": [
+        {
+          "label": "Zamiast tego",
+          "words": [
+            "they let me go → I was allowed to go"
+          ],
+          "note": "Pozwolono mi pójść."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Na co dzień",
+      "items": [
+        {
+          "en": "I was told to…",
+          "pl": "Kazano mi…",
+          "example": "I was told to wait here."
+        },
+        {
+          "en": "I was given…",
+          "pl": "Dostałam…",
+          "example": "I was given a second chance."
+        },
+        {
+          "en": "I was asked to…",
+          "pl": "Poproszono mnie, żebym…",
+          "example": "I was asked to help with the show."
+        },
+        {
+          "en": "We were made to…",
+          "pl": "Kazano nam…",
+          "example": "We were made to wait for two hours."
+        },
+        {
+          "en": "I wasn’t allowed to…",
+          "pl": "Nie pozwolono mi…",
+          "example": "I wasn’t allowed to use my phone."
+        },
+        {
+          "en": "I was offered…",
+          "pl": "Zaproponowano mi…",
+          "example": "I was offered a job in a café."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "It is said that…",
+          "pl": "Mówi się, że…",
+          "example": "It is said that money can’t buy happiness."
+        },
+        {
+          "en": "It is widely believed that…",
+          "pl": "Powszechnie uważa się, że…",
+          "example": "It is widely believed that sport is good for you."
+        },
+        {
+          "en": "It is well known that…",
+          "pl": "Powszechnie wiadomo, że…",
+          "example": "It is well known that smoking is harmful."
+        },
+        {
+          "en": "Teenagers are often said to…",
+          "pl": "O nastolatkach często się mówi, że…",
+          "example": "Teenagers are often said to be lazy."
+        },
+        {
+          "en": "Children should be taught…",
+          "pl": "Dzieci powinno się uczyć…",
+          "example": "Children should be taught how to cook."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "She was taught to swim by her dad.",
+      "pl": "Pływać nauczył ją tata."
+    },
+    {
+      "en": "The house is believed to be 300 years old.",
+      "pl": "Uważa się, że ten dom ma 300 lat."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I was made wait.",
+      "right": "I was made to wait.",
+      "why": "W stronie biernej po „made” jest „to”."
+    },
+    {
+      "wrong": "He is said that he is rich.",
+      "right": "He is said to be rich.",
+      "why": "Zaczynasz od osoby, więc „to”, a nie „that”."
+    }
+  ]
+}

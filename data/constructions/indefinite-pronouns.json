@@ -1,0 +1,379 @@
+{
+  "id": "indefinite-pronouns",
+  "section": "2.23",
+  "title": "Someone, anything, nowhere",
+  "why": "Ktoś, coś, gdzieś, nikt, cokolwiek. Gdy nie wiesz albo nie mówisz dokładnie, kto lub co.",
+  "pattern": "some-: zdania twierdzące, propozycje. any-: pytania i przeczenia. no-: przeczenie z czasownikiem bez not. every-: wszyscy, wszystko",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Some-: ktoś, coś",
+        "scene": "ktosPuka",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Someone",
+            "role": "trigger"
+          },
+          {
+            "id": "v",
+            "text": "is knocking",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "at the door.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Ktoś puka do drzwi.",
+        "caption": "Zdanie twierdzące. Czasownik w liczbie pojedynczej: is."
+      },
+      {
+        "title": "No-: nikt, nic",
+        "scene": "pustaLodowka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There’s",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "nothing",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "in the fridge.",
+            "role": "rest"
+          }
+        ],
+        "pl": "W lodówce nic nie ma.",
+        "caption": "W „nothing” jest już przeczenie, więc czasownik bez „not”."
+      },
+      {
+        "title": "Any-: w przeczeniu",
+        "scene": "nikogo",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "There",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "isn’t",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "anyone",
+            "role": "trigger"
+          },
+          {
+            "id": "r2",
+            "text": "in the classroom.",
+            "role": "rest"
+          }
+        ],
+        "pl": "W klasie nikogo nie ma.",
+        "caption": "Gdy jest „not”, używasz any-."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Tylko jedno przeczenie",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "don’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "nothing.",
+            "role": "trigger",
+            "wrong": true
+          }
+        ],
+        "pl": "",
+        "caption": "Po polsku są dwa przeczenia, po angielsku jedno."
+      },
+      {
+        "title": "Pierwszy sposób",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "don’t",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "anything.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Nic nie wiem.",
+        "caption": "Not + any-."
+      },
+      {
+        "title": "Drugi sposób",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "know",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "nothing.",
+            "role": "trigger"
+          }
+        ],
+        "pl": "Nic nie wiem.",
+        "caption": "No- i czasownik bez „not”. Tak samo na początku: Nobody knows."
+      },
+      {
+        "title": "Any- w zdaniu „tak”",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "Anyone",
+            "role": "trigger"
+          },
+          {
+            "id": "a",
+            "text": "can",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "do",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "it.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Każdy może to zrobić.",
+        "caption": "Tu any- znaczy ktokolwiek, cokolwiek, gdziekolwiek."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Tabela słów",
+      "items": [
+        {
+          "label": "Ludzie",
+          "words": [
+            {
+              "en": "someone",
+              "pl": "ktoś"
+            },
+            {
+              "en": "anyone",
+              "pl": "ktokolwiek, nikt (z not)"
+            },
+            {
+              "en": "no one",
+              "pl": "nikt"
+            },
+            {
+              "en": "everyone",
+              "pl": "wszyscy, każdy"
+            }
+          ]
+        },
+        {
+          "label": "Rzeczy",
+          "words": [
+            {
+              "en": "something",
+              "pl": "coś"
+            },
+            {
+              "en": "anything",
+              "pl": "cokolwiek, nic (z not)"
+            },
+            {
+              "en": "nothing",
+              "pl": "nic"
+            },
+            {
+              "en": "everything",
+              "pl": "wszystko"
+            }
+          ]
+        },
+        {
+          "label": "Miejsca",
+          "words": [
+            {
+              "en": "somewhere",
+              "pl": "gdzieś"
+            },
+            {
+              "en": "anywhere",
+              "pl": "gdziekolwiek, nigdzie (z not)"
+            },
+            {
+              "en": "nowhere",
+              "pl": "nigdzie"
+            },
+            {
+              "en": "everywhere",
+              "pl": "wszędzie"
+            }
+          ]
+        },
+        {
+          "label": "-body znaczy to samo co -one",
+          "words": [
+            "somebody = someone",
+            "nobody = no one"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Some- w pytaniu",
+      "items": [
+        {
+          "label": "Gdy proponujesz lub prosisz",
+          "words": [
+            {
+              "en": "Would you like something to drink?",
+              "pl": "Napijesz się czegoś?"
+            },
+            {
+              "en": "Can someone help me?",
+              "pl": "Czy ktoś może mi pomóc?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "Anything else?",
+          "pl": "Coś jeszcze?",
+          "example": "One coffee, please. Anything else?"
+        },
+        {
+          "en": "Nothing special.",
+          "pl": "Nic szczególnego.",
+          "example": "What did you do? Nothing special."
+        },
+        {
+          "en": "Is anybody there?",
+          "pl": "Jest tam kto?",
+          "example": "Hello! Is anybody there?"
+        },
+        {
+          "en": "It’s nothing.",
+          "pl": "To nic takiego.",
+          "example": "Are you crying? It’s nothing."
+        },
+        {
+          "en": "or something",
+          "pl": "czy coś takiego",
+          "example": "Let’s have some tea or something."
+        },
+        {
+          "en": "somewhere else",
+          "pl": "gdzie indziej",
+          "example": "It’s too loud here. Let’s go somewhere else."
+        },
+        {
+          "en": "Anyone can do it.",
+          "pl": "Każdy to potrafi.",
+          "example": "It’s easy! Anyone can do it."
+        }
+      ]
+    },
+    {
+      "label": "W wypracowaniu",
+      "items": [
+        {
+          "en": "Everyone knows that…",
+          "pl": "Wszyscy wiedzą, że…",
+          "example": "Everyone knows that sport is healthy."
+        },
+        {
+          "en": "Nobody likes…",
+          "pl": "Nikt nie lubi…",
+          "example": "Nobody likes waiting."
+        },
+        {
+          "en": "Something must be done.",
+          "pl": "Trzeba coś zrobić.",
+          "example": "The river is dirty. Something must be done."
+        },
+        {
+          "en": "There is nothing better than…",
+          "pl": "Nie ma nic lepszego niż…",
+          "example": "There is nothing better than a good book."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Everybody is here.",
+      "pl": "Wszyscy już są."
+    },
+    {
+      "en": "I can’t find my phone anywhere.",
+      "pl": "Nigdzie nie mogę znaleźć telefonu."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Nobody didn’t come.",
+      "right": "Nobody came.",
+      "why": "Nobody to już przeczenie."
+    },
+    {
+      "wrong": "Everyone are happy.",
+      "right": "Everyone is happy.",
+      "why": "Po everyone liczba pojedyncza."
+    }
+  ]
+}

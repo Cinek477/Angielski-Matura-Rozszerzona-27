@@ -1,0 +1,486 @@
+{
+  "id": "past-perfect",
+  "section": "2.3",
+  "title": "Past Perfect",
+  "why": "Opowiadasz o przeszłości i cofasz się jeszcze dalej: do tego, co było wcześniej.",
+  "pattern": "had + III forma, dla wszystkich osób tak samo",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Stało się wcześniej",
+        "scene": "pociag",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "When",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "she",
+            "role": "rest"
+          },
+          {
+            "id": "v",
+            "text": "got",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "to the station,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "the train",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v2",
+            "text": "left.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Kiedy dotarła na stację, pociąg już odjechał.",
+        "caption": "Dwa momenty w przeszłości. Ten wcześniejszy dostaje „had”."
+      },
+      {
+        "title": "Gotowe przed daną godziną",
+        "scene": "kolacjaGotowa",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "By seven",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "finished",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "cooking.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Do siódmej skończył gotować.",
+        "caption": "„By” znaczy „do, najpóźniej o”. O siódmej było już po wszystkim."
+      },
+      {
+        "title": "Wcześniejszy powód",
+        "scene": "egzamin",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "She was happy because",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "passed",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the exam.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Była szczęśliwa, bo zdała egzamin.",
+        "caption": "Najpierw zdała, potem się cieszyła."
+      },
+      {
+        "title": "To był pierwszy raz",
+        "scene": "morze",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "It was the first time",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "seen",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "the sea.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Pierwszy raz widział morze.",
+        "caption": "„It is the first time” łączy się z has seen, a „it was” z had seen."
+      }
+    ]
+  },
+  "forms": [
+    {
+      "label": "Zdanie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "They",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "had",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "left.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Przeczenie",
+      "tokens": [
+        {
+          "id": "s",
+          "text": "They",
+          "role": "subject"
+        },
+        {
+          "id": "a",
+          "text": "hadn’t",
+          "role": "auxiliary"
+        },
+        {
+          "id": "v",
+          "text": "left.",
+          "role": "verb"
+        }
+      ]
+    },
+    {
+      "label": "Pytanie",
+      "tokens": [
+        {
+          "id": "a",
+          "text": "Had",
+          "role": "auxiliary"
+        },
+        {
+          "id": "s",
+          "text": "they",
+          "role": "subject"
+        },
+        {
+          "id": "v",
+          "text": "left?",
+          "role": "verb"
+        }
+      ]
+    }
+  ],
+  "formsNote": "Skrót to ’d: I’d seen, she’d left.",
+  "extra": {
+    "title": "Który czas po before, after i when?",
+    "steps": [
+      {
+        "title": "After: wcześniejsze",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "After",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "sold",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "his bike, he bought a car.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Kiedy sprzedał rower, kupił samochód.",
+        "caption": "Po „after” stoi to, co było pierwsze."
+      },
+      {
+        "title": "Before: późniejsze",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "The film",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "started",
+            "role": "verb"
+          },
+          {
+            "id": "t",
+            "text": "before",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "we got there.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Film zaczął się, zanim dotarliśmy.",
+        "caption": "„Had” dostaje to, co stało się przed „before”."
+      },
+      {
+        "title": "When zmienia sens",
+        "tokens": [
+          {
+            "id": "t",
+            "text": "When",
+            "role": "trigger"
+          },
+          {
+            "id": "r",
+            "text": "I arrived,",
+            "role": "rest"
+          },
+          {
+            "id": "s",
+            "text": "they",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "had",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "eaten.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Kiedy przyszłam, było już po jedzeniu.",
+        "caption": "Bez „had” (they ate) usiedli do jedzenia dopiero, gdy przyszłam."
+      },
+      {
+        "title": "Kolejność jest jasna",
+        "tokens": [
+          {
+            "id": "s",
+            "text": "I",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "got up",
+            "role": "verb"
+          },
+          {
+            "id": "r",
+            "text": "and",
+            "role": "rest"
+          },
+          {
+            "id": "v2",
+            "text": "had",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "breakfast.",
+            "role": "rest"
+          }
+        ],
+        "pl": "Wstałam i zjadłam śniadanie.",
+        "caption": "Gdy opowiadasz po kolei, wystarczy Past Simple."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Słowa, które podpowiadają ten czas",
+      "items": [
+        {
+          "label": "Łączniki",
+          "words": [
+            {
+              "en": "by the time",
+              "pl": "zanim, do czasu gdy"
+            },
+            {
+              "en": "before",
+              "pl": "zanim"
+            },
+            {
+              "en": "after",
+              "pl": "po tym, jak"
+            },
+            {
+              "en": "until",
+              "pl": "dopóki nie"
+            },
+            {
+              "en": "as soon as",
+              "pl": "gdy tylko"
+            },
+            {
+              "en": "when",
+              "pl": "kiedy"
+            }
+          ]
+        },
+        {
+          "label": "Z „had”",
+          "words": [
+            {
+              "en": "already",
+              "pl": "już"
+            },
+            {
+              "en": "never … before",
+              "pl": "nigdy wcześniej"
+            },
+            {
+              "en": "just",
+              "pl": "dopiero co"
+            },
+            {
+              "en": "by then",
+              "pl": "do tego czasu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "W rozmowie",
+      "items": [
+        {
+          "en": "I’d never seen … before.",
+          "pl": "Nigdy wcześniej nie widziałam…",
+          "example": "I’d never seen so many people before."
+        },
+        {
+          "en": "I thought you had…",
+          "pl": "Myślałam, że już…",
+          "example": "I thought you had left."
+        },
+        {
+          "en": "If only I had known!",
+          "pl": "Gdybym tylko wiedziała!",
+          "example": "You were ill? If only I had known!"
+        },
+        {
+          "en": "I hadn’t realised that…",
+          "pl": "Nie zdawałam sobie sprawy, że…",
+          "example": "I hadn’t realised that it was so late."
+        }
+      ]
+    },
+    {
+      "label": "W opowiadaniu i wypracowaniu",
+      "items": [
+        {
+          "en": "By the time we got there, …",
+          "pl": "Zanim tam dotarliśmy, …",
+          "example": "By the time we got there, everyone had gone home."
+        },
+        {
+          "en": "It was the first time I had ever…",
+          "pl": "Po raz pierwszy w życiu…",
+          "example": "It was the first time I had ever travelled alone."
+        },
+        {
+          "en": "It was the best day I had ever had.",
+          "pl": "To był najlepszy dzień w moim życiu.",
+          "example": "We danced until midnight. It was the best day I had ever had."
+        },
+        {
+          "en": "as I had expected",
+          "pl": "tak jak się spodziewałam",
+          "example": "The test was difficult, as I had expected."
+        },
+        {
+          "en": "nobody had expected that…",
+          "pl": "nikt się nie spodziewał, że…",
+          "example": "Nobody had expected that she would win."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "I had never seen the sea before that trip.",
+      "pl": "Przed tą wycieczką nigdy nie widziałam morza."
+    },
+    {
+      "en": "Had you met him before?",
+      "pl": "Poznałaś go wcześniej?"
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When we got to the station, the train has left.",
+      "right": "When we got to the station, the train had left.",
+      "why": "„Has left” łączy się z „teraz”, a tu punktem odniesienia jest przeszłość."
+    },
+    {
+      "wrong": "She had forgot her keys.",
+      "right": "She had forgotten her keys.",
+      "why": "Po „had” stoi III forma: forget, forgot, forgotten."
+    }
+  ]
+}

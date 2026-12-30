@@ -1,0 +1,400 @@
+{
+  "id": "indirect-questions",
+  "section": "2.16",
+  "title": "Pytania pośrednie",
+  "why": "Pytasz grzeczniej: najpierw uprzejmy zwrot, potem zwykły szyk zdania, bez „do” i „did”.",
+  "pattern": "Could you tell me / Do you know / I wonder + where, when, if… + osoba + czasownik",
+  "animation": {
+    "type": "scenes",
+    "steps": [
+      {
+        "title": "Ze słówkiem pytającym",
+        "scene": "gdzieStacja",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Could you tell me",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "where",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "the station",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is?",
+            "role": "verb"
+          }
+        ],
+        "pl": "Czy może mi pan powiedzieć, gdzie jest dworzec?",
+        "caption": "„Where is the station?” → where the station is. Czasownik wędruje na koniec."
+      },
+      {
+        "title": "Pytanie na tak lub nie",
+        "scene": "czyOtwarte",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Do you know",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "if",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "the museum",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "open?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Czy wiesz, czy muzeum jest otwarte?",
+        "caption": "Polskie „czy” to „if” albo „whether”."
+      },
+      {
+        "title": "Zastanawiam się",
+        "scene": "czemuPlacze",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "I wonder",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "why",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "she",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "is crying.",
+            "role": "verb"
+          }
+        ],
+        "pl": "Zastanawiam się, dlaczego płacze.",
+        "caption": "„I wonder” to zdanie, więc na końcu jest kropka."
+      }
+    ]
+  },
+  "extra": {
+    "title": "Co znika, co się zmienia",
+    "steps": [
+      {
+        "title": "Pułapka",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Do you know where",
+            "role": "rest"
+          },
+          {
+            "id": "a",
+            "text": "does",
+            "role": "auxiliary",
+            "wrong": true
+          },
+          {
+            "id": "r2",
+            "text": "he live?",
+            "role": "rest"
+          }
+        ],
+        "pl": "",
+        "caption": "Pytanie jest już na początku, więc drugiego nie robisz."
+      },
+      {
+        "title": "Znika „does”",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Do you know",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "where",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "he",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "lives?",
+            "role": "verb"
+          }
+        ],
+        "pl": "Wiesz, gdzie on mieszka?",
+        "caption": "„Does” zabiera końcówkę -s, więc bez niego -s wraca."
+      },
+      {
+        "title": "Znika „did”",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Do you remember",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "they",
+            "role": "subject"
+          },
+          {
+            "id": "v",
+            "text": "left?",
+            "role": "verb"
+          }
+        ],
+        "pl": "Pamiętasz, kiedy wyszli?",
+        "caption": "Bez „did” czasownik ma II formę."
+      },
+      {
+        "title": "Szyk się odwraca",
+        "tokens": [
+          {
+            "id": "r",
+            "text": "Can you tell me",
+            "role": "rest"
+          },
+          {
+            "id": "t",
+            "text": "when",
+            "role": "trigger"
+          },
+          {
+            "id": "s",
+            "text": "you",
+            "role": "subject"
+          },
+          {
+            "id": "a",
+            "text": "will",
+            "role": "auxiliary"
+          },
+          {
+            "id": "v",
+            "text": "be",
+            "role": "verb"
+          },
+          {
+            "id": "r2",
+            "text": "ready?",
+            "role": "rest"
+          }
+        ],
+        "pl": "Powiesz mi, kiedy będziesz gotowa?",
+        "caption": "„Will you be” → you will be. Czas się nie cofa, inaczej niż w mowie zależnej."
+      }
+    ]
+  },
+  "boxes": [
+    {
+      "title": "Jak zacząć?",
+      "items": [
+        {
+          "label": "Na końcu znak zapytania",
+          "words": [
+            {
+              "en": "Can you tell me…?",
+              "pl": "Powiesz mi…?"
+            },
+            {
+              "en": "Could you tell me…?",
+              "pl": "Czy może mi pan powiedzieć…?"
+            },
+            {
+              "en": "Would you mind telling me…?",
+              "pl": "Czy mogłabyś mi powiedzieć…?"
+            },
+            {
+              "en": "Do you know…?",
+              "pl": "Czy wiesz…?"
+            },
+            {
+              "en": "Do you remember…?",
+              "pl": "Czy pamiętasz…?"
+            },
+            {
+              "en": "Have you got any idea…?",
+              "pl": "Masz pojęcie…?"
+            }
+          ]
+        },
+        {
+          "label": "Na końcu kropka",
+          "words": [
+            {
+              "en": "I wonder…",
+              "pl": "Zastanawiam się…"
+            },
+            {
+              "en": "I’d like to know…",
+              "pl": "Chciałabym wiedzieć…"
+            },
+            {
+              "en": "I want to know…",
+              "pl": "Chcę wiedzieć…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Od pytania wprost do pośredniego",
+      "items": [
+        {
+          "label": "Przykłady",
+          "words": [
+            "Is he at home? → if he is at home",
+            "Can she swim? → if she can swim",
+            "What does it mean? → what it means",
+            "Where did you buy it? → where you bought it",
+            "Have they left? → if they have left"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wyjątek: do you think",
+      "items": [
+        {
+          "label": "Pytajnik idzie na początek",
+          "words": [
+            {
+              "en": "Where do you think he is?",
+              "pl": "Jak myślisz, gdzie on jest?"
+            },
+            {
+              "en": "What do you think it means?",
+              "pl": "Jak myślisz, co to znaczy?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "label": "Uprzejme pytania",
+      "items": [
+        {
+          "en": "Could you tell me where…?",
+          "pl": "Czy może mi pan powiedzieć, gdzie…?",
+          "example": "Excuse me, could you tell me where the toilets are?"
+        },
+        {
+          "en": "Do you know if…?",
+          "pl": "Czy wiesz, czy…?",
+          "example": "Do you know if this bus goes to the centre?"
+        },
+        {
+          "en": "Do you know what time…?",
+          "pl": "Wiesz, o której…?",
+          "example": "Do you know what time the shop closes?"
+        },
+        {
+          "en": "Can you tell me how to…?",
+          "pl": "Powiesz mi, jak…?",
+          "example": "Can you tell me how to get to the station?"
+        },
+        {
+          "en": "Have you got any idea why…?",
+          "pl": "Masz pojęcie, dlaczego…?",
+          "example": "Have you got any idea why he’s late?"
+        },
+        {
+          "en": "I wonder what happened.",
+          "pl": "Ciekawe, co się stało.",
+          "example": "The street is full of people. I wonder what happened."
+        },
+        {
+          "en": "I was wondering if you could…",
+          "pl": "Czy mogłabyś może… (bardzo grzecznie)",
+          "example": "I was wondering if you could help me."
+        }
+      ]
+    },
+    {
+      "label": "W liście formalnym i na ustnej",
+      "items": [
+        {
+          "en": "I would like to know whether…",
+          "pl": "Chciałabym wiedzieć, czy…",
+          "example": "I would like to know whether there are any places left."
+        },
+        {
+          "en": "Could you please let me know…?",
+          "pl": "Czy mogliby Państwo dać mi znać…?",
+          "example": "Could you please let me know when the course starts?"
+        },
+        {
+          "en": "I would be grateful if you could tell me…",
+          "pl": "Byłabym wdzięczna za informację…",
+          "example": "I would be grateful if you could tell me how much it costs."
+        },
+        {
+          "en": "I’m not sure if…",
+          "pl": "Nie jestem pewna, czy…",
+          "example": "I’m not sure if they are friends or family."
+        },
+        {
+          "en": "I can’t tell what…",
+          "pl": "Nie widać, co…",
+          "example": "I can’t tell what he is holding."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "en": "Do you know how much it costs?",
+      "pl": "Wiesz, ile to kosztuje?"
+    },
+    {
+      "en": "I’d like to know if you are coming.",
+      "pl": "Chciałabym wiedzieć, czy przyjdziesz."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Do you know where is the bank?",
+      "right": "Do you know where the bank is?",
+      "why": "W drugiej części zwykły szyk: najpierw rzecz, potem „is”."
+    },
+    {
+      "wrong": "Can you tell me what time does it start?",
+      "right": "Can you tell me what time it starts?",
+      "why": "„Does” znika, a czasownik dostaje -s."
+    }
+  ]
+}
