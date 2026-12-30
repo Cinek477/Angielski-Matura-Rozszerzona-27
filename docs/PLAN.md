@@ -4,7 +4,7 @@ Status: `[ ]` do zrobienia, `[x]` gotowe i sprawdzone w przeglądarce.
 Powiązane: [DZIALY.md](DZIALY.md) (jej plan i książka), [WYMAGANIA.md](WYMAGANIA.md) (CKE), [WYGLAD.md](WYGLAD.md), [TRESCI.md](TRESCI.md), [FISZKI.md](FISZKI.md).
 
 ## Gdzie jesteśmy
-**Stan na 2026-12-30:** jest działający prototyp aplikacji (`index.html`), na prawdziwym zapisie postępów. Sprawdzony w przeglądarce na 375 px i na komputerze, jeszcze nie na jej telefonie. Kod jest w publicznym repozytorium: https://github.com/Cinek477/Angielski-Matura-Rozszerzona-27. GitHub Pages nie jest jeszcze włączone.
+**Stan na 2026-12-30:** jest działający prototyp aplikacji (`index.html`), na prawdziwym zapisie postępów. Sprawdzony w przeglądarce na 375 px i na komputerze, jeszcze nie na jej telefonie. Kod jest w publicznym repozytorium: https://github.com/Cinek477/Angielski-Matura-Rozszerzona-27. Strona działa na GitHub Pages: https://cinek477.github.io/Angielski-Matura-Rozszerzona-27/ (każdy push na `main` ją aktualizuje).
 
 Uruchomienie: `npx http-server -c-1`, sprawdzenie treści: `node tools/sprawdz.mjs`, sprawdzenie oceniania: `node tools/test-oceniania.mjs`.
 
@@ -192,7 +192,8 @@ Zasada: każdy etap daje coś, z czego można się od razu uczyć. Treści dodaj
 - [x] Zeszyt błędów
 - [ ] Drugie sprawdzenie treści
 - [x] Czcionki w `css/fonts/` zamiast z Google
-- [ ] Publikacja i test na jej telefonie
+- [x] Publikacja na GitHub Pages
+- [ ] Test na jej telefonie
 
 ### Etap 2: styczeń i luty
 - [ ] Reszta treści stycznia, potem lutego
@@ -290,9 +291,10 @@ docs/  makieta/
 - 2026-12-30: w ćwiczeniach komunikaty pojawiają się u góry, bo na dole są przyciski oceny, a zmiana ekranu je zamyka. Kiełek ma niższe pole, więc powtórki widać od razu.
 
 - 2026-12-30: repozytorium jest publiczne i zawiera wszystko, także `CLAUDE.md`, `docs/` i `makieta/` (decyzja właściciela). Commity mają anonimowy adres GitHuba.
+- 2026-12-30: hosting to GitHub Pages z gałęzi `main`.
 
 ## Do ustalenia
 - Jej opinia o makiecie.
 - Telefon czy komputer: na czym będzie się uczyć częściej.
-- Hosting i synchronizacja: właściciel odłożył na później. Propozycja: GitHub Pages, a potem Firebase do synchronizacji telefonu z komputerem. Alternatywa: ChatGPT Sites (właściciel ma płatny plan), ale strona zależy wtedy od abonamentu, a od lutego 2027 mogą dojść opłaty.
+- Synchronizacja telefonu z komputerem: właściciel odłożył na później. Propozycja: Firebase.
 - Czy progi „opanowany” są dobre.
